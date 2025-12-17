@@ -1,0 +1,45 @@
+[0.201s] Invoking command in '/home/kenukadc/ros2_ws/build/ros2_control_demo_example_7': CMAKE_PREFIX_PATH=/home/kenukadc/ros2_ws/install/ros2_control_demo_description:/home/kenukadc/ros2_ws/install/ros2_control_demos:/home/kenukadc/ros2_ws/install/ros2_control_demo_example_7:/home/kenukadc/ros2_ws/install/micro_ros_setup:/home/kenukadc/ros2_ws/install/micro_ros_agent:/home/kenukadc/ros2_ws/install/micro_ros_msgs:/opt/ros/humble /usr/bin/cmake --build /home/kenukadc/ros2_ws/build/ros2_control_demo_example_7 -- -j8 -l8
+[0.294s] [35m[1mConsolidate compiler generated dependencies of target ros2_control_demo_example_7[0m
+[0.324s] [ 20%] [32mBuilding CXX object CMakeFiles/send_trajectory.dir/reference_generator/send_trajectory.cpp.o[0m
+[0.340s] [ 80%] Built target ros2_control_demo_example_7
+[9.958s] [100%] [32m[1mLinking CXX executable send_trajectory[0m
+[10.737s] [100%] Built target send_trajectory
+[10.757s] Invoked command in '/home/kenukadc/ros2_ws/build/ros2_control_demo_example_7' returned '0': CMAKE_PREFIX_PATH=/home/kenukadc/ros2_ws/install/ros2_control_demo_description:/home/kenukadc/ros2_ws/install/ros2_control_demos:/home/kenukadc/ros2_ws/install/ros2_control_demo_example_7:/home/kenukadc/ros2_ws/install/micro_ros_setup:/home/kenukadc/ros2_ws/install/micro_ros_agent:/home/kenukadc/ros2_ws/install/micro_ros_msgs:/opt/ros/humble /usr/bin/cmake --build /home/kenukadc/ros2_ws/build/ros2_control_demo_example_7 -- -j8 -l8
+[10.761s] Invoking command in '/home/kenukadc/ros2_ws/build/ros2_control_demo_example_7': CMAKE_PREFIX_PATH=/home/kenukadc/ros2_ws/install/ros2_control_demo_description:/home/kenukadc/ros2_ws/install/ros2_control_demos:/home/kenukadc/ros2_ws/install/ros2_control_demo_example_7:/home/kenukadc/ros2_ws/install/micro_ros_setup:/home/kenukadc/ros2_ws/install/micro_ros_agent:/home/kenukadc/ros2_ws/install/micro_ros_msgs:/opt/ros/humble /usr/bin/cmake --install /home/kenukadc/ros2_ws/build/ros2_control_demo_example_7
+[10.773s] -- Install configuration: ""
+[10.775s] -- Execute custom install script
+[10.776s] -- Up-to-date symlink: /home/kenukadc/ros2_ws/install/ros2_control_demo_example_7/share/ros2_control_demo_example_7//ros2_control_demo_example_7.xml
+[10.776s] -- Up-to-date symlink: /home/kenukadc/ros2_ws/install/ros2_control_demo_example_7/share/ros2_control_demo_example_7//ros2_control_demo_example_7.xml
+[10.777s] -- Up-to-date symlink: /home/kenukadc/ros2_ws/install/ros2_control_demo_example_7/include/ros2_control_demo_example_7/ros2_control_demo_example_7/r6bot_hardware.hpp
+[10.778s] -- Up-to-date symlink: /home/kenukadc/ros2_ws/install/ros2_control_demo_example_7/share/ros2_control_demo_example_7/launch/view_r6bot.launch.py
+[10.780s] -- Up-to-date symlink: /home/kenukadc/ros2_ws/install/ros2_control_demo_example_7/share/ros2_control_demo_example_7/ros2_control/r6bot.ros2_control.xacro
+[10.781s] -- Up-to-date symlink: /home/kenukadc/ros2_ws/install/ros2_control_demo_example_7/share/ros2_control_demo_example_7/urdf/r6bot.urdf.xacro
+[10.782s] -- Up-to-date symlink: /home/kenukadc/ros2_ws/install/ros2_control_demo_example_7/share/ros2_control_demo_example_7/launch/r6bot_controller.launch.py
+[10.782s] -- Up-to-date symlink: /home/kenukadc/ros2_ws/install/ros2_control_demo_example_7/share/ros2_control_demo_example_7/launch/send_trajectory.launch.py
+[10.783s] -- Up-to-date symlink: /home/kenukadc/ros2_ws/install/ros2_control_demo_example_7/share/ros2_control_demo_example_7/config/r6bot_controller.yaml
+[10.784s] -- Up-to-date symlink: /home/kenukadc/ros2_ws/install/ros2_control_demo_example_7/lib/ros2_control_demo_example_7/send_trajectory
+[10.784s] -- Up-to-date symlink: /home/kenukadc/ros2_ws/install/ros2_control_demo_example_7/share/ros2_control_demo_example_7/environment/library_path.sh
+[10.784s] -- Up-to-date symlink: /home/kenukadc/ros2_ws/install/ros2_control_demo_example_7/share/ros2_control_demo_example_7/environment/library_path.dsv
+[10.785s] -- Up-to-date symlink: /home/kenukadc/ros2_ws/install/ros2_control_demo_example_7/share/ament_index/resource_index/package_run_dependencies/ros2_control_demo_example_7
+[10.785s] -- Up-to-date symlink: /home/kenukadc/ros2_ws/install/ros2_control_demo_example_7/share/ament_index/resource_index/parent_prefix_path/ros2_control_demo_example_7
+[10.785s] -- Up-to-date symlink: /home/kenukadc/ros2_ws/install/ros2_control_demo_example_7/share/ros2_control_demo_example_7/environment/ament_prefix_path.sh
+[10.785s] -- Up-to-date symlink: /home/kenukadc/ros2_ws/install/ros2_control_demo_example_7/share/ros2_control_demo_example_7/environment/ament_prefix_path.dsv
+[10.786s] -- Up-to-date symlink: /home/kenukadc/ros2_ws/install/ros2_control_demo_example_7/share/ros2_control_demo_example_7/environment/path.sh
+[10.786s] -- Up-to-date symlink: /home/kenukadc/ros2_ws/install/ros2_control_demo_example_7/share/ros2_control_demo_example_7/environment/path.dsv
+[10.787s] -- Up-to-date symlink: /home/kenukadc/ros2_ws/install/ros2_control_demo_example_7/share/ros2_control_demo_example_7/local_setup.bash
+[10.787s] -- Up-to-date symlink: /home/kenukadc/ros2_ws/install/ros2_control_demo_example_7/share/ros2_control_demo_example_7/local_setup.sh
+[10.787s] -- Up-to-date symlink: /home/kenukadc/ros2_ws/install/ros2_control_demo_example_7/share/ros2_control_demo_example_7/local_setup.zsh
+[10.788s] -- Up-to-date symlink: /home/kenukadc/ros2_ws/install/ros2_control_demo_example_7/share/ros2_control_demo_example_7/local_setup.dsv
+[10.788s] -- Symlinking: /home/kenukadc/ros2_ws/install/ros2_control_demo_example_7/share/ros2_control_demo_example_7/package.dsv
+[10.805s] -- Up-to-date symlink: /home/kenukadc/ros2_ws/install/ros2_control_demo_example_7/share/ament_index/resource_index/packages/ros2_control_demo_example_7
+[10.805s] -- Up-to-date symlink: /home/kenukadc/ros2_ws/install/ros2_control_demo_example_7/share/ament_index/resource_index/hardware_interface__pluginlib__plugin/ros2_control_demo_example_7
+[10.806s] -- Up-to-date symlink: /home/kenukadc/ros2_ws/install/ros2_control_demo_example_7/share/ament_index/resource_index/controller_interface__pluginlib__plugin/ros2_control_demo_example_7
+[10.807s] -- Up-to-date symlink: /home/kenukadc/ros2_ws/install/ros2_control_demo_example_7/share/ros2_control_demo_example_7/cmake/ament_cmake_export_targets-extras.cmake
+[10.807s] -- Up-to-date symlink: /home/kenukadc/ros2_ws/install/ros2_control_demo_example_7/share/ros2_control_demo_example_7/cmake/ament_cmake_export_dependencies-extras.cmake
+[10.807s] -- Up-to-date symlink: /home/kenukadc/ros2_ws/install/ros2_control_demo_example_7/share/ros2_control_demo_example_7/cmake/ros2_control_demo_example_7Config.cmake
+[10.807s] -- Up-to-date symlink: /home/kenukadc/ros2_ws/install/ros2_control_demo_example_7/share/ros2_control_demo_example_7/cmake/ros2_control_demo_example_7Config-version.cmake
+[10.808s] -- Up-to-date symlink: /home/kenukadc/ros2_ws/install/ros2_control_demo_example_7/share/ros2_control_demo_example_7/package.xml
+[10.808s] -- Up-to-date: /home/kenukadc/ros2_ws/install/ros2_control_demo_example_7/lib/libros2_control_demo_example_7.so
+[10.809s] -- Up-to-date: /home/kenukadc/ros2_ws/install/ros2_control_demo_example_7/share/ros2_control_demo_example_7/cmake/export_ros2_control_demo_example_7Export.cmake
+[10.809s] -- Up-to-date: /home/kenukadc/ros2_ws/install/ros2_control_demo_example_7/share/ros2_control_demo_example_7/cmake/export_ros2_control_demo_example_7Export-noconfig.cmake
+[10.815s] Invoked command in '/home/kenukadc/ros2_ws/build/ros2_control_demo_example_7' returned '0': CMAKE_PREFIX_PATH=/home/kenukadc/ros2_ws/install/ros2_control_demo_description:/home/kenukadc/ros2_ws/install/ros2_control_demos:/home/kenukadc/ros2_ws/install/ros2_control_demo_example_7:/home/kenukadc/ros2_ws/install/micro_ros_setup:/home/kenukadc/ros2_ws/install/micro_ros_agent:/home/kenukadc/ros2_ws/install/micro_ros_msgs:/opt/ros/humble /usr/bin/cmake --install /home/kenukadc/ros2_ws/build/ros2_control_demo_example_7

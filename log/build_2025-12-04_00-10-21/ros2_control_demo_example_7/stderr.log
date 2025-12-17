@@ -1,0 +1,10 @@
+[01m[K/home/kenukadc/ros2_ws/src/example_7/reference_generator/send_trajectory.cpp:[m[K In function ‘[01m[Kint main(int, char**)[m[K’:
+[01m[K/home/kenukadc/ros2_ws/src/example_7/reference_generator/send_trajectory.cpp:87:15:[m[K [01;31m[Kerror: [m[Kinvalid use of member function ‘[01m[Kvoid KDL::Vector::z(double)[m[K’ (did you forget the ‘[01m[K()[m[K’ ?)
+   87 |     [01;31m[Ktwist.vel.z[m[K = 0.0;
+      |     [01;31m[K~~~~~~~~~~^[m[K
+[01m[K/home/kenukadc/ros2_ws/src/example_7/reference_generator/send_trajectory.cpp:88:43:[m[K [01;31m[Kerror: [m[Kinvalid use of member function ‘[01m[Kvoid KDL::Vector::z(double)[m[K’ (did you forget the ‘[01m[K()[m[K’ ?)
+   88 |     twist.rot.x = twist.rot.y = [01;31m[Ktwist.rot.z[m[K = 0.0;
+      |                                 [01;31m[K~~~~~~~~~~^[m[K
+gmake[2]: *** [CMakeFiles/send_trajectory.dir/build.make:76: CMakeFiles/send_trajectory.dir/reference_generator/send_trajectory.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:139: CMakeFiles/send_trajectory.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

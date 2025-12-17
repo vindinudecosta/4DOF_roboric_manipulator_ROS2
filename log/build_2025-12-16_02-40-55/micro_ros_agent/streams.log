@@ -1,0 +1,25 @@
+[2.277s] Invoking command in '/home/kenukadc/ros2_ws/build/micro_ros_agent': AMENT_PREFIX_PATH=/home/kenukadc/ros2_ws/install/micro_ros_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/kenukadc/ros2_ws/install/micro_ros_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/kenukadc/ros2_ws/install/micro_ros_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/kenukadc/ros2_ws/install/micro_ros_msgs/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/kenukadc/ros2_ws/build/micro_ros_agent -- -j8 -l8
+[3.195s] [100%] Built target micro_ros_agent
+[3.436s] Invoked command in '/home/kenukadc/ros2_ws/build/micro_ros_agent' returned '0': AMENT_PREFIX_PATH=/home/kenukadc/ros2_ws/install/micro_ros_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/kenukadc/ros2_ws/install/micro_ros_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/kenukadc/ros2_ws/install/micro_ros_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/kenukadc/ros2_ws/install/micro_ros_msgs/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/kenukadc/ros2_ws/build/micro_ros_agent -- -j8 -l8
+[3.444s] Invoking command in '/home/kenukadc/ros2_ws/build/micro_ros_agent': AMENT_PREFIX_PATH=/home/kenukadc/ros2_ws/install/micro_ros_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/kenukadc/ros2_ws/install/micro_ros_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/kenukadc/ros2_ws/install/micro_ros_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/kenukadc/ros2_ws/install/micro_ros_msgs/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake --install /home/kenukadc/ros2_ws/build/micro_ros_agent
+[3.590s] -- Install configuration: ""
+[3.604s] -- Execute custom install script
+[3.618s] -- Up-to-date symlink: /home/kenukadc/ros2_ws/install/micro_ros_agent/share/ament_index/resource_index/package_run_dependencies/micro_ros_agent
+[3.621s] -- Up-to-date symlink: /home/kenukadc/ros2_ws/install/micro_ros_agent/share/ament_index/resource_index/parent_prefix_path/micro_ros_agent
+[3.623s] -- Up-to-date symlink: /home/kenukadc/ros2_ws/install/micro_ros_agent/share/micro_ros_agent/environment/ament_prefix_path.sh
+[3.635s] -- Up-to-date symlink: /home/kenukadc/ros2_ws/install/micro_ros_agent/share/micro_ros_agent/environment/ament_prefix_path.dsv
+[3.637s] -- Up-to-date symlink: /home/kenukadc/ros2_ws/install/micro_ros_agent/share/micro_ros_agent/environment/path.sh
+[3.641s] -- Up-to-date symlink: /home/kenukadc/ros2_ws/install/micro_ros_agent/share/micro_ros_agent/environment/path.dsv
+[3.641s] -- Up-to-date symlink: /home/kenukadc/ros2_ws/install/micro_ros_agent/share/micro_ros_agent/local_setup.bash
+[3.650s] -- Up-to-date symlink: /home/kenukadc/ros2_ws/install/micro_ros_agent/share/micro_ros_agent/local_setup.sh
+[3.651s] -- Up-to-date symlink: /home/kenukadc/ros2_ws/install/micro_ros_agent/share/micro_ros_agent/local_setup.zsh
+[3.652s] -- Up-to-date symlink: /home/kenukadc/ros2_ws/install/micro_ros_agent/share/micro_ros_agent/local_setup.dsv
+[3.653s] -- Symlinking: /home/kenukadc/ros2_ws/install/micro_ros_agent/share/micro_ros_agent/package.dsv
+[3.861s] -- Up-to-date symlink: /home/kenukadc/ros2_ws/install/micro_ros_agent/share/ament_index/resource_index/packages/micro_ros_agent
+[3.862s] -- Up-to-date symlink: /home/kenukadc/ros2_ws/install/micro_ros_agent/share/micro_ros_agent/cmake/ament_cmake_export_dependencies-extras.cmake
+[3.864s] -- Up-to-date symlink: /home/kenukadc/ros2_ws/install/micro_ros_agent/share/micro_ros_agent/cmake/micro_ros_agentConfig.cmake
+[3.865s] -- Up-to-date symlink: /home/kenukadc/ros2_ws/install/micro_ros_agent/share/micro_ros_agent/cmake/micro_ros_agentConfig-version.cmake
+[3.886s] -- Up-to-date symlink: /home/kenukadc/ros2_ws/install/micro_ros_agent/share/micro_ros_agent/package.xml
+[3.888s] -- Up-to-date symlink: /home/kenukadc/ros2_ws/install/micro_ros_agent/lib/micro_ros_agent/micro_ros_agent
+[3.894s] -- Up-to-date symlink: /home/kenukadc/ros2_ws/install/micro_ros_agent/share/micro_ros_agent/launch/micro_ros_agent_launch.py
+[3.931s] Invoked command in '/home/kenukadc/ros2_ws/build/micro_ros_agent' returned '0': AMENT_PREFIX_PATH=/home/kenukadc/ros2_ws/install/micro_ros_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/kenukadc/ros2_ws/install/micro_ros_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/kenukadc/ros2_ws/install/micro_ros_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/kenukadc/ros2_ws/install/micro_ros_msgs/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake --install /home/kenukadc/ros2_ws/build/micro_ros_agent

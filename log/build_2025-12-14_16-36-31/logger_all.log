@@ -1,0 +1,561 @@
+[0.561s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build']
+[0.562s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=8, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, verb_parser=<colcon_defaults.argument_parser.defaults.DefaultArgumentsDecorator object at 0x72e6b6e50970>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x72e6b6f61d80>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x72e6b6f61d80>>)
+[0.888s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.888s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.888s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.888s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.888s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.888s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.888s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/kenukadc/ros2_ws'
+[0.889s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.889s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.889s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.889s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.889s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.889s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.889s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.889s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.889s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.919s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.919s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.919s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.919s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.919s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.920s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.920s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.920s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.921s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.921s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.921s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.921s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.922s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.922s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.922s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.922s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.922s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.923s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.923s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.923s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.923s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.923s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.923s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.923s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.923s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.923s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.924s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.924s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.924s] Level 1:colcon.colcon_core.package_identification:_identify(src/example_7) by extensions ['ignore', 'ignore_ament_install']
+[0.924s] Level 1:colcon.colcon_core.package_identification:_identify(src/example_7) by extension 'ignore'
+[0.924s] Level 1:colcon.colcon_core.package_identification:_identify(src/example_7) by extension 'ignore_ament_install'
+[0.924s] Level 1:colcon.colcon_core.package_identification:_identify(src/example_7) by extensions ['colcon_pkg']
+[0.924s] Level 1:colcon.colcon_core.package_identification:_identify(src/example_7) by extension 'colcon_pkg'
+[0.925s] Level 1:colcon.colcon_core.package_identification:_identify(src/example_7) by extensions ['colcon_meta']
+[0.925s] Level 1:colcon.colcon_core.package_identification:_identify(src/example_7) by extension 'colcon_meta'
+[0.925s] Level 1:colcon.colcon_core.package_identification:_identify(src/example_7) by extensions ['ros']
+[0.925s] Level 1:colcon.colcon_core.package_identification:_identify(src/example_7) by extension 'ros'
+[0.931s] DEBUG:colcon.colcon_core.package_identification:Package 'src/example_7' with type 'ros.ament_cmake' and name 'ros2_control_demo_example_7'
+[0.931s] Level 1:colcon.colcon_core.package_identification:_identify(src/micro_ros_setup) by extensions ['ignore', 'ignore_ament_install']
+[0.932s] Level 1:colcon.colcon_core.package_identification:_identify(src/micro_ros_setup) by extension 'ignore'
+[0.932s] Level 1:colcon.colcon_core.package_identification:_identify(src/micro_ros_setup) by extension 'ignore_ament_install'
+[0.932s] Level 1:colcon.colcon_core.package_identification:_identify(src/micro_ros_setup) by extensions ['colcon_pkg']
+[0.932s] Level 1:colcon.colcon_core.package_identification:_identify(src/micro_ros_setup) by extension 'colcon_pkg'
+[0.932s] Level 1:colcon.colcon_core.package_identification:_identify(src/micro_ros_setup) by extensions ['colcon_meta']
+[0.932s] Level 1:colcon.colcon_core.package_identification:_identify(src/micro_ros_setup) by extension 'colcon_meta'
+[0.932s] Level 1:colcon.colcon_core.package_identification:_identify(src/micro_ros_setup) by extensions ['ros']
+[0.932s] Level 1:colcon.colcon_core.package_identification:_identify(src/micro_ros_setup) by extension 'ros'
+[0.934s] DEBUG:colcon.colcon_core.package_identification:Package 'src/micro_ros_setup' with type 'ros.ament_cmake' and name 'micro_ros_setup'
+[0.935s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_control_demo_description) by extensions ['ignore', 'ignore_ament_install']
+[0.935s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_control_demo_description) by extension 'ignore'
+[0.935s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_control_demo_description) by extension 'ignore_ament_install'
+[0.935s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_control_demo_description) by extensions ['colcon_pkg']
+[0.935s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_control_demo_description) by extension 'colcon_pkg'
+[0.935s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_control_demo_description) by extensions ['colcon_meta']
+[0.936s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_control_demo_description) by extension 'colcon_meta'
+[0.936s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_control_demo_description) by extensions ['ros']
+[0.936s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_control_demo_description) by extension 'ros'
+[0.936s] DEBUG:colcon.colcon_core.package_identification:Package 'src/ros2_control_demo_description' with type 'ros.ament_cmake' and name 'ros2_control_demo_description'
+[0.937s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_control_demos) by extensions ['ignore', 'ignore_ament_install']
+[0.938s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_control_demos) by extension 'ignore'
+[0.938s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_control_demos) by extension 'ignore_ament_install'
+[0.939s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_control_demos) by extensions ['colcon_pkg']
+[0.939s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_control_demos) by extension 'colcon_pkg'
+[0.939s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_control_demos) by extensions ['colcon_meta']
+[0.939s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_control_demos) by extension 'colcon_meta'
+[0.939s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_control_demos) by extensions ['ros']
+[0.939s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_control_demos) by extension 'ros'
+[0.940s] DEBUG:colcon.colcon_core.package_identification:Package 'src/ros2_control_demos' with type 'ros.ament_cmake' and name 'ros2_control_demos'
+[0.941s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros) by extensions ['ignore', 'ignore_ament_install']
+[0.941s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros) by extension 'ignore'
+[0.941s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros) by extension 'ignore_ament_install'
+[0.941s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros) by extensions ['colcon_pkg']
+[0.941s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros) by extension 'colcon_pkg'
+[0.942s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros) by extensions ['colcon_meta']
+[0.942s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros) by extension 'colcon_meta'
+[0.942s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros) by extensions ['ros']
+[0.942s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros) by extension 'ros'
+[0.942s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros) by extensions ['cmake', 'python']
+[0.942s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros) by extension 'cmake'
+[0.942s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros) by extension 'python'
+[0.942s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros) by extensions ['python_setup_py']
+[0.942s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros) by extension 'python_setup_py'
+[0.942s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro-ROS-Agent) by extensions ['ignore', 'ignore_ament_install']
+[0.943s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro-ROS-Agent) by extension 'ignore'
+[0.943s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro-ROS-Agent) by extension 'ignore_ament_install'
+[0.943s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro-ROS-Agent) by extensions ['colcon_pkg']
+[0.943s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro-ROS-Agent) by extension 'colcon_pkg'
+[0.943s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro-ROS-Agent) by extensions ['colcon_meta']
+[0.943s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro-ROS-Agent) by extension 'colcon_meta'
+[0.944s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro-ROS-Agent) by extensions ['ros']
+[0.944s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro-ROS-Agent) by extension 'ros'
+[0.944s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro-ROS-Agent) by extensions ['cmake', 'python']
+[0.944s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro-ROS-Agent) by extension 'cmake'
+[0.944s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro-ROS-Agent) by extension 'python'
+[0.944s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro-ROS-Agent) by extensions ['python_setup_py']
+[0.944s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro-ROS-Agent) by extension 'python_setup_py'
+[0.944s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro-ROS-Agent/micro_ros_agent) by extensions ['ignore', 'ignore_ament_install']
+[0.945s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro-ROS-Agent/micro_ros_agent) by extension 'ignore'
+[0.945s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro-ROS-Agent/micro_ros_agent) by extension 'ignore_ament_install'
+[0.945s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro-ROS-Agent/micro_ros_agent) by extensions ['colcon_pkg']
+[0.945s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro-ROS-Agent/micro_ros_agent) by extension 'colcon_pkg'
+[0.945s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro-ROS-Agent/micro_ros_agent) by extensions ['colcon_meta']
+[0.945s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro-ROS-Agent/micro_ros_agent) by extension 'colcon_meta'
+[0.945s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro-ROS-Agent/micro_ros_agent) by extensions ['ros']
+[0.945s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro-ROS-Agent/micro_ros_agent) by extension 'ros'
+[0.947s] DEBUG:colcon.colcon_core.package_identification:Package 'src/uros/micro-ROS-Agent/micro_ros_agent' with type 'ros.ament_cmake' and name 'micro_ros_agent'
+[0.947s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro-ROS-Agent/snap) by extensions ['ignore', 'ignore_ament_install']
+[0.947s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro-ROS-Agent/snap) by extension 'ignore'
+[0.947s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro-ROS-Agent/snap) by extension 'ignore_ament_install'
+[0.948s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro-ROS-Agent/snap) by extensions ['colcon_pkg']
+[0.948s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro-ROS-Agent/snap) by extension 'colcon_pkg'
+[0.948s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro-ROS-Agent/snap) by extensions ['colcon_meta']
+[0.948s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro-ROS-Agent/snap) by extension 'colcon_meta'
+[0.948s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro-ROS-Agent/snap) by extensions ['ros']
+[0.948s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro-ROS-Agent/snap) by extension 'ros'
+[0.948s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro-ROS-Agent/snap) by extensions ['cmake', 'python']
+[0.948s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro-ROS-Agent/snap) by extension 'cmake'
+[0.948s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro-ROS-Agent/snap) by extension 'python'
+[0.948s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro-ROS-Agent/snap) by extensions ['python_setup_py']
+[0.948s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro-ROS-Agent/snap) by extension 'python_setup_py'
+[0.949s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro-ROS-Agent/snap/hooks) by extensions ['ignore', 'ignore_ament_install']
+[0.949s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro-ROS-Agent/snap/hooks) by extension 'ignore'
+[0.949s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro-ROS-Agent/snap/hooks) by extension 'ignore_ament_install'
+[0.949s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro-ROS-Agent/snap/hooks) by extensions ['colcon_pkg']
+[0.949s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro-ROS-Agent/snap/hooks) by extension 'colcon_pkg'
+[0.950s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro-ROS-Agent/snap/hooks) by extensions ['colcon_meta']
+[0.950s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro-ROS-Agent/snap/hooks) by extension 'colcon_meta'
+[0.950s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro-ROS-Agent/snap/hooks) by extensions ['ros']
+[0.950s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro-ROS-Agent/snap/hooks) by extension 'ros'
+[0.950s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro-ROS-Agent/snap/hooks) by extensions ['cmake', 'python']
+[0.950s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro-ROS-Agent/snap/hooks) by extension 'cmake'
+[0.950s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro-ROS-Agent/snap/hooks) by extension 'python'
+[0.950s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro-ROS-Agent/snap/hooks) by extensions ['python_setup_py']
+[0.950s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro-ROS-Agent/snap/hooks) by extension 'python_setup_py'
+[0.950s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro-ROS-Agent/snap/local) by extensions ['ignore', 'ignore_ament_install']
+[0.951s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro-ROS-Agent/snap/local) by extension 'ignore'
+[0.951s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro-ROS-Agent/snap/local) by extension 'ignore_ament_install'
+[0.951s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro-ROS-Agent/snap/local) by extensions ['colcon_pkg']
+[0.951s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro-ROS-Agent/snap/local) by extension 'colcon_pkg'
+[0.951s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro-ROS-Agent/snap/local) by extensions ['colcon_meta']
+[0.951s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro-ROS-Agent/snap/local) by extension 'colcon_meta'
+[0.951s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro-ROS-Agent/snap/local) by extensions ['ros']
+[0.951s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro-ROS-Agent/snap/local) by extension 'ros'
+[0.951s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro-ROS-Agent/snap/local) by extensions ['cmake', 'python']
+[0.951s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro-ROS-Agent/snap/local) by extension 'cmake'
+[0.951s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro-ROS-Agent/snap/local) by extension 'python'
+[0.951s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro-ROS-Agent/snap/local) by extensions ['python_setup_py']
+[0.951s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro-ROS-Agent/snap/local) by extension 'python_setup_py'
+[0.952s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro_ros_msgs) by extensions ['ignore', 'ignore_ament_install']
+[0.952s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro_ros_msgs) by extension 'ignore'
+[0.952s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro_ros_msgs) by extension 'ignore_ament_install'
+[0.952s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro_ros_msgs) by extensions ['colcon_pkg']
+[0.952s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro_ros_msgs) by extension 'colcon_pkg'
+[0.952s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro_ros_msgs) by extensions ['colcon_meta']
+[0.952s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro_ros_msgs) by extension 'colcon_meta'
+[0.952s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro_ros_msgs) by extensions ['ros']
+[0.952s] Level 1:colcon.colcon_core.package_identification:_identify(src/uros/micro_ros_msgs) by extension 'ros'
+[0.955s] DEBUG:colcon.colcon_core.package_identification:Package 'src/uros/micro_ros_msgs' with type 'ros.ament_cmake' and name 'micro_ros_msgs'
+[0.956s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.956s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.956s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.956s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.956s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[1.025s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[1.025s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[1.029s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 6 installed packages in /home/kenukadc/ros2_ws/install
+[1.032s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 337 installed packages in /opt/ros/humble
+[1.037s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[1.196s] Level 5:colcon.colcon_core.verb:set package 'micro_ros_msgs' build argument 'cmake_args' from command line to 'None'
+[1.196s] Level 5:colcon.colcon_core.verb:set package 'micro_ros_msgs' build argument 'cmake_target' from command line to 'None'
+[1.196s] Level 5:colcon.colcon_core.verb:set package 'micro_ros_msgs' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.196s] Level 5:colcon.colcon_core.verb:set package 'micro_ros_msgs' build argument 'cmake_clean_cache' from command line to 'False'
+[1.196s] Level 5:colcon.colcon_core.verb:set package 'micro_ros_msgs' build argument 'cmake_clean_first' from command line to 'False'
+[1.196s] Level 5:colcon.colcon_core.verb:set package 'micro_ros_msgs' build argument 'cmake_force_configure' from command line to 'False'
+[1.196s] Level 5:colcon.colcon_core.verb:set package 'micro_ros_msgs' build argument 'ament_cmake_args' from command line to 'None'
+[1.196s] Level 5:colcon.colcon_core.verb:set package 'micro_ros_msgs' build argument 'catkin_cmake_args' from command line to 'None'
+[1.197s] Level 5:colcon.colcon_core.verb:set package 'micro_ros_msgs' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.197s] DEBUG:colcon.colcon_core.verb:Building package 'micro_ros_msgs' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/kenukadc/ros2_ws/build/micro_ros_msgs', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/kenukadc/ros2_ws/install/micro_ros_msgs', 'merge_install': False, 'path': '/home/kenukadc/ros2_ws/src/uros/micro_ros_msgs', 'symlink_install': False, 'test_result_base': None}
+[1.197s] Level 5:colcon.colcon_core.verb:set package 'micro_ros_setup' build argument 'cmake_args' from command line to 'None'
+[1.197s] Level 5:colcon.colcon_core.verb:set package 'micro_ros_setup' build argument 'cmake_target' from command line to 'None'
+[1.197s] Level 5:colcon.colcon_core.verb:set package 'micro_ros_setup' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.197s] Level 5:colcon.colcon_core.verb:set package 'micro_ros_setup' build argument 'cmake_clean_cache' from command line to 'False'
+[1.197s] Level 5:colcon.colcon_core.verb:set package 'micro_ros_setup' build argument 'cmake_clean_first' from command line to 'False'
+[1.197s] Level 5:colcon.colcon_core.verb:set package 'micro_ros_setup' build argument 'cmake_force_configure' from command line to 'False'
+[1.198s] Level 5:colcon.colcon_core.verb:set package 'micro_ros_setup' build argument 'ament_cmake_args' from command line to 'None'
+[1.198s] Level 5:colcon.colcon_core.verb:set package 'micro_ros_setup' build argument 'catkin_cmake_args' from command line to 'None'
+[1.198s] Level 5:colcon.colcon_core.verb:set package 'micro_ros_setup' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.198s] DEBUG:colcon.colcon_core.verb:Building package 'micro_ros_setup' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/kenukadc/ros2_ws/build/micro_ros_setup', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/kenukadc/ros2_ws/install/micro_ros_setup', 'merge_install': False, 'path': '/home/kenukadc/ros2_ws/src/micro_ros_setup', 'symlink_install': False, 'test_result_base': None}
+[1.198s] Level 5:colcon.colcon_core.verb:set package 'ros2_control_demo_description' build argument 'cmake_args' from command line to 'None'
+[1.198s] Level 5:colcon.colcon_core.verb:set package 'ros2_control_demo_description' build argument 'cmake_target' from command line to 'None'
+[1.198s] Level 5:colcon.colcon_core.verb:set package 'ros2_control_demo_description' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.198s] Level 5:colcon.colcon_core.verb:set package 'ros2_control_demo_description' build argument 'cmake_clean_cache' from command line to 'False'
+[1.198s] Level 5:colcon.colcon_core.verb:set package 'ros2_control_demo_description' build argument 'cmake_clean_first' from command line to 'False'
+[1.198s] Level 5:colcon.colcon_core.verb:set package 'ros2_control_demo_description' build argument 'cmake_force_configure' from command line to 'False'
+[1.199s] Level 5:colcon.colcon_core.verb:set package 'ros2_control_demo_description' build argument 'ament_cmake_args' from command line to 'None'
+[1.199s] Level 5:colcon.colcon_core.verb:set package 'ros2_control_demo_description' build argument 'catkin_cmake_args' from command line to 'None'
+[1.199s] Level 5:colcon.colcon_core.verb:set package 'ros2_control_demo_description' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.199s] DEBUG:colcon.colcon_core.verb:Building package 'ros2_control_demo_description' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/kenukadc/ros2_ws/build/ros2_control_demo_description', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/kenukadc/ros2_ws/install/ros2_control_demo_description', 'merge_install': False, 'path': '/home/kenukadc/ros2_ws/src/ros2_control_demo_description', 'symlink_install': False, 'test_result_base': None}
+[1.199s] Level 5:colcon.colcon_core.verb:set package 'micro_ros_agent' build argument 'cmake_args' from command line to 'None'
+[1.199s] Level 5:colcon.colcon_core.verb:set package 'micro_ros_agent' build argument 'cmake_target' from command line to 'None'
+[1.199s] Level 5:colcon.colcon_core.verb:set package 'micro_ros_agent' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.200s] Level 5:colcon.colcon_core.verb:set package 'micro_ros_agent' build argument 'cmake_clean_cache' from command line to 'False'
+[1.200s] Level 5:colcon.colcon_core.verb:set package 'micro_ros_agent' build argument 'cmake_clean_first' from command line to 'False'
+[1.200s] Level 5:colcon.colcon_core.verb:set package 'micro_ros_agent' build argument 'cmake_force_configure' from command line to 'False'
+[1.200s] Level 5:colcon.colcon_core.verb:set package 'micro_ros_agent' build argument 'ament_cmake_args' from command line to 'None'
+[1.200s] Level 5:colcon.colcon_core.verb:set package 'micro_ros_agent' build argument 'catkin_cmake_args' from command line to 'None'
+[1.200s] Level 5:colcon.colcon_core.verb:set package 'micro_ros_agent' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.200s] DEBUG:colcon.colcon_core.verb:Building package 'micro_ros_agent' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/kenukadc/ros2_ws/build/micro_ros_agent', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/kenukadc/ros2_ws/install/micro_ros_agent', 'merge_install': False, 'path': '/home/kenukadc/ros2_ws/src/uros/micro-ROS-Agent/micro_ros_agent', 'symlink_install': False, 'test_result_base': None}
+[1.200s] Level 5:colcon.colcon_core.verb:set package 'ros2_control_demo_example_7' build argument 'cmake_args' from command line to 'None'
+[1.200s] Level 5:colcon.colcon_core.verb:set package 'ros2_control_demo_example_7' build argument 'cmake_target' from command line to 'None'
+[1.200s] Level 5:colcon.colcon_core.verb:set package 'ros2_control_demo_example_7' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.200s] Level 5:colcon.colcon_core.verb:set package 'ros2_control_demo_example_7' build argument 'cmake_clean_cache' from command line to 'False'
+[1.200s] Level 5:colcon.colcon_core.verb:set package 'ros2_control_demo_example_7' build argument 'cmake_clean_first' from command line to 'False'
+[1.200s] Level 5:colcon.colcon_core.verb:set package 'ros2_control_demo_example_7' build argument 'cmake_force_configure' from command line to 'False'
+[1.200s] Level 5:colcon.colcon_core.verb:set package 'ros2_control_demo_example_7' build argument 'ament_cmake_args' from command line to 'None'
+[1.200s] Level 5:colcon.colcon_core.verb:set package 'ros2_control_demo_example_7' build argument 'catkin_cmake_args' from command line to 'None'
+[1.200s] Level 5:colcon.colcon_core.verb:set package 'ros2_control_demo_example_7' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.200s] DEBUG:colcon.colcon_core.verb:Building package 'ros2_control_demo_example_7' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/kenukadc/ros2_ws/build/ros2_control_demo_example_7', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/kenukadc/ros2_ws/install/ros2_control_demo_example_7', 'merge_install': False, 'path': '/home/kenukadc/ros2_ws/src/example_7', 'symlink_install': False, 'test_result_base': None}
+[1.201s] Level 5:colcon.colcon_core.verb:set package 'ros2_control_demos' build argument 'cmake_args' from command line to 'None'
+[1.201s] Level 5:colcon.colcon_core.verb:set package 'ros2_control_demos' build argument 'cmake_target' from command line to 'None'
+[1.201s] Level 5:colcon.colcon_core.verb:set package 'ros2_control_demos' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.201s] Level 5:colcon.colcon_core.verb:set package 'ros2_control_demos' build argument 'cmake_clean_cache' from command line to 'False'
+[1.201s] Level 5:colcon.colcon_core.verb:set package 'ros2_control_demos' build argument 'cmake_clean_first' from command line to 'False'
+[1.201s] Level 5:colcon.colcon_core.verb:set package 'ros2_control_demos' build argument 'cmake_force_configure' from command line to 'False'
+[1.201s] Level 5:colcon.colcon_core.verb:set package 'ros2_control_demos' build argument 'ament_cmake_args' from command line to 'None'
+[1.201s] Level 5:colcon.colcon_core.verb:set package 'ros2_control_demos' build argument 'catkin_cmake_args' from command line to 'None'
+[1.201s] Level 5:colcon.colcon_core.verb:set package 'ros2_control_demos' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.201s] DEBUG:colcon.colcon_core.verb:Building package 'ros2_control_demos' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/kenukadc/ros2_ws/build/ros2_control_demos', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/kenukadc/ros2_ws/install/ros2_control_demos', 'merge_install': False, 'path': '/home/kenukadc/ros2_ws/src/ros2_control_demos', 'symlink_install': False, 'test_result_base': None}
+[1.202s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[1.205s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[1.206s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/kenukadc/ros2_ws/src/ros2_control_demo_description' with build type 'ament_cmake'
+[1.207s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/kenukadc/ros2_ws/src/ros2_control_demo_description'
+[1.216s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[1.216s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.216s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.224s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/kenukadc/ros2_ws/src/uros/micro_ros_msgs' with build type 'ament_cmake'
+[1.225s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/kenukadc/ros2_ws/src/uros/micro_ros_msgs'
+[1.226s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.226s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.233s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/kenukadc/ros2_ws/src/micro_ros_setup' with build type 'ament_cmake'
+[1.233s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/kenukadc/ros2_ws/src/micro_ros_setup'
+[1.234s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.235s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.262s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/kenukadc/ros2_ws/build/ros2_control_demo_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/kenukadc/ros2_ws/build/ros2_control_demo_description -- -j8 -l8
+[1.276s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/kenukadc/ros2_ws/build/micro_ros_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/kenukadc/ros2_ws/build/micro_ros_msgs -- -j8 -l8
+[1.288s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/kenukadc/ros2_ws/build/micro_ros_setup': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/kenukadc/ros2_ws/build/micro_ros_setup -- -j8 -l8
+[1.463s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/kenukadc/ros2_ws/build/ros2_control_demo_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/kenukadc/ros2_ws/build/ros2_control_demo_description -- -j8 -l8
+[1.496s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/kenukadc/ros2_ws/build/ros2_control_demo_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/kenukadc/ros2_ws/build/ros2_control_demo_description
+[1.500s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/kenukadc/ros2_ws/build/micro_ros_setup' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/kenukadc/ros2_ws/build/micro_ros_setup -- -j8 -l8
+[1.508s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/kenukadc/ros2_ws/build/micro_ros_setup': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/kenukadc/ros2_ws/build/micro_ros_setup
+[1.984s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(micro_ros_setup)
+[1.991s] Level 1:colcon.colcon_core.environment:checking '/home/kenukadc/ros2_ws/install/micro_ros_setup' for CMake module files
+[1.992s] Level 1:colcon.colcon_core.environment:checking '/home/kenukadc/ros2_ws/install/micro_ros_setup' for CMake config files
+[1.997s] Level 1:colcon.colcon_core.shell:create_environment_hook('micro_ros_setup', 'cmake_prefix_path')
+[1.997s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kenukadc/ros2_ws/install/micro_ros_setup/share/micro_ros_setup/hook/cmake_prefix_path.ps1'
+[2.000s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/kenukadc/ros2_ws/install/micro_ros_setup/share/micro_ros_setup/hook/cmake_prefix_path.dsv'
+[2.001s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kenukadc/ros2_ws/install/micro_ros_setup/share/micro_ros_setup/hook/cmake_prefix_path.sh'
+[2.002s] Level 1:colcon.colcon_core.environment:checking '/home/kenukadc/ros2_ws/install/micro_ros_setup/lib'
+[2.002s] Level 1:colcon.colcon_core.environment:checking '/home/kenukadc/ros2_ws/install/micro_ros_setup/bin'
+[2.002s] Level 1:colcon.colcon_core.environment:checking '/home/kenukadc/ros2_ws/install/micro_ros_setup/lib/pkgconfig/micro_ros_setup.pc'
+[2.002s] Level 1:colcon.colcon_core.environment:checking '/home/kenukadc/ros2_ws/install/micro_ros_setup/lib/python3.10/site-packages'
+[2.003s] Level 1:colcon.colcon_core.environment:checking '/home/kenukadc/ros2_ws/install/micro_ros_setup/bin'
+[2.003s] INFO:colcon.colcon_core.shell:Creating package script '/home/kenukadc/ros2_ws/install/micro_ros_setup/share/micro_ros_setup/package.ps1'
+[2.004s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/kenukadc/ros2_ws/install/micro_ros_setup/share/micro_ros_setup/package.dsv'
+[2.106s] INFO:colcon.colcon_core.shell:Creating package script '/home/kenukadc/ros2_ws/install/micro_ros_setup/share/micro_ros_setup/package.sh'
+[2.108s] INFO:colcon.colcon_core.shell:Creating package script '/home/kenukadc/ros2_ws/install/micro_ros_setup/share/micro_ros_setup/package.bash'
+[2.110s] INFO:colcon.colcon_core.shell:Creating package script '/home/kenukadc/ros2_ws/install/micro_ros_setup/share/micro_ros_setup/package.zsh'
+[2.111s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/kenukadc/ros2_ws/install/micro_ros_setup/share/colcon-core/packages/micro_ros_setup)
+[2.113s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(micro_ros_setup)
+[2.114s] Level 1:colcon.colcon_core.environment:checking '/home/kenukadc/ros2_ws/install/micro_ros_setup' for CMake module files
+[2.115s] Level 1:colcon.colcon_core.environment:checking '/home/kenukadc/ros2_ws/install/micro_ros_setup' for CMake config files
+[2.117s] Level 1:colcon.colcon_core.shell:create_environment_hook('micro_ros_setup', 'cmake_prefix_path')
+[2.118s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kenukadc/ros2_ws/install/micro_ros_setup/share/micro_ros_setup/hook/cmake_prefix_path.ps1'
+[2.141s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/kenukadc/ros2_ws/build/micro_ros_setup' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/kenukadc/ros2_ws/build/micro_ros_setup
+[2.273s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/kenukadc/ros2_ws/install/micro_ros_setup/share/micro_ros_setup/hook/cmake_prefix_path.dsv'
+[2.285s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kenukadc/ros2_ws/install/micro_ros_setup/share/micro_ros_setup/hook/cmake_prefix_path.sh'
+[2.296s] Level 1:colcon.colcon_core.environment:checking '/home/kenukadc/ros2_ws/install/micro_ros_setup/lib'
+[2.297s] Level 1:colcon.colcon_core.environment:checking '/home/kenukadc/ros2_ws/install/micro_ros_setup/bin'
+[2.297s] Level 1:colcon.colcon_core.environment:checking '/home/kenukadc/ros2_ws/install/micro_ros_setup/lib/pkgconfig/micro_ros_setup.pc'
+[2.297s] Level 1:colcon.colcon_core.environment:checking '/home/kenukadc/ros2_ws/install/micro_ros_setup/lib/python3.10/site-packages'
+[2.298s] Level 1:colcon.colcon_core.environment:checking '/home/kenukadc/ros2_ws/install/micro_ros_setup/bin'
+[2.298s] INFO:colcon.colcon_core.shell:Creating package script '/home/kenukadc/ros2_ws/install/micro_ros_setup/share/micro_ros_setup/package.ps1'
+[2.308s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/kenukadc/ros2_ws/install/micro_ros_setup/share/micro_ros_setup/package.dsv'
+[2.309s] INFO:colcon.colcon_core.shell:Creating package script '/home/kenukadc/ros2_ws/install/micro_ros_setup/share/micro_ros_setup/package.sh'
+[2.450s] INFO:colcon.colcon_core.shell:Creating package script '/home/kenukadc/ros2_ws/install/micro_ros_setup/share/micro_ros_setup/package.bash'
+[2.460s] INFO:colcon.colcon_core.shell:Creating package script '/home/kenukadc/ros2_ws/install/micro_ros_setup/share/micro_ros_setup/package.zsh'
+[2.471s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/kenukadc/ros2_ws/install/micro_ros_setup/share/colcon-core/packages/micro_ros_setup)
+[2.483s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(ros2_control_demo_description)
+[2.483s] Level 1:colcon.colcon_core.environment:checking '/home/kenukadc/ros2_ws/install/ros2_control_demo_description' for CMake module files
+[2.484s] Level 1:colcon.colcon_core.environment:checking '/home/kenukadc/ros2_ws/install/ros2_control_demo_description' for CMake config files
+[2.487s] Level 1:colcon.colcon_core.shell:create_environment_hook('ros2_control_demo_description', 'cmake_prefix_path')
+[2.488s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kenukadc/ros2_ws/install/ros2_control_demo_description/share/ros2_control_demo_description/hook/cmake_prefix_path.ps1'
+[2.489s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/kenukadc/ros2_ws/build/ros2_control_demo_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/kenukadc/ros2_ws/build/ros2_control_demo_description
+[2.491s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/kenukadc/ros2_ws/install/ros2_control_demo_description/share/ros2_control_demo_description/hook/cmake_prefix_path.dsv'
+[2.492s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kenukadc/ros2_ws/install/ros2_control_demo_description/share/ros2_control_demo_description/hook/cmake_prefix_path.sh'
+[2.493s] Level 1:colcon.colcon_core.environment:checking '/home/kenukadc/ros2_ws/install/ros2_control_demo_description/bin'
+[2.493s] Level 1:colcon.colcon_core.environment:checking '/home/kenukadc/ros2_ws/install/ros2_control_demo_description/lib/pkgconfig/ros2_control_demo_description.pc'
+[2.493s] Level 1:colcon.colcon_core.environment:checking '/home/kenukadc/ros2_ws/install/ros2_control_demo_description/lib/python3.10/site-packages'
+[2.493s] Level 1:colcon.colcon_core.environment:checking '/home/kenukadc/ros2_ws/install/ros2_control_demo_description/bin'
+[2.494s] INFO:colcon.colcon_core.shell:Creating package script '/home/kenukadc/ros2_ws/install/ros2_control_demo_description/share/ros2_control_demo_description/package.ps1'
+[2.494s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/kenukadc/ros2_ws/install/ros2_control_demo_description/share/ros2_control_demo_description/package.dsv'
+[2.570s] INFO:colcon.colcon_core.shell:Creating package script '/home/kenukadc/ros2_ws/install/ros2_control_demo_description/share/ros2_control_demo_description/package.sh'
+[2.571s] INFO:colcon.colcon_core.shell:Creating package script '/home/kenukadc/ros2_ws/install/ros2_control_demo_description/share/ros2_control_demo_description/package.bash'
+[2.576s] INFO:colcon.colcon_core.shell:Creating package script '/home/kenukadc/ros2_ws/install/ros2_control_demo_description/share/ros2_control_demo_description/package.zsh'
+[2.578s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/kenukadc/ros2_ws/install/ros2_control_demo_description/share/colcon-core/packages/ros2_control_demo_description)
+[2.581s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(ros2_control_demo_description)
+[2.582s] Level 1:colcon.colcon_core.environment:checking '/home/kenukadc/ros2_ws/install/ros2_control_demo_description' for CMake module files
+[2.583s] Level 1:colcon.colcon_core.environment:checking '/home/kenukadc/ros2_ws/install/ros2_control_demo_description' for CMake config files
+[2.584s] Level 1:colcon.colcon_core.shell:create_environment_hook('ros2_control_demo_description', 'cmake_prefix_path')
+[2.584s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kenukadc/ros2_ws/install/ros2_control_demo_description/share/ros2_control_demo_description/hook/cmake_prefix_path.ps1'
+[3.485s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/kenukadc/ros2_ws/install/ros2_control_demo_description/share/ros2_control_demo_description/hook/cmake_prefix_path.dsv'
+[3.487s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kenukadc/ros2_ws/install/ros2_control_demo_description/share/ros2_control_demo_description/hook/cmake_prefix_path.sh'
+[3.490s] Level 1:colcon.colcon_core.environment:checking '/home/kenukadc/ros2_ws/install/ros2_control_demo_description/bin'
+[3.491s] Level 1:colcon.colcon_core.environment:checking '/home/kenukadc/ros2_ws/install/ros2_control_demo_description/lib/pkgconfig/ros2_control_demo_description.pc'
+[3.492s] Level 1:colcon.colcon_core.environment:checking '/home/kenukadc/ros2_ws/install/ros2_control_demo_description/lib/python3.10/site-packages'
+[3.493s] Level 1:colcon.colcon_core.environment:checking '/home/kenukadc/ros2_ws/install/ros2_control_demo_description/bin'
+[3.494s] INFO:colcon.colcon_core.shell:Creating package script '/home/kenukadc/ros2_ws/install/ros2_control_demo_description/share/ros2_control_demo_description/package.ps1'
+[3.499s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/kenukadc/ros2_ws/install/ros2_control_demo_description/share/ros2_control_demo_description/package.dsv'
+[3.504s] INFO:colcon.colcon_core.shell:Creating package script '/home/kenukadc/ros2_ws/install/ros2_control_demo_description/share/ros2_control_demo_description/package.sh'
+[3.507s] INFO:colcon.colcon_core.shell:Creating package script '/home/kenukadc/ros2_ws/install/ros2_control_demo_description/share/ros2_control_demo_description/package.bash'
+[3.509s] INFO:colcon.colcon_core.shell:Creating package script '/home/kenukadc/ros2_ws/install/ros2_control_demo_description/share/ros2_control_demo_description/package.zsh'
+[3.511s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/kenukadc/ros2_ws/install/ros2_control_demo_description/share/colcon-core/packages/ros2_control_demo_description)
+[3.512s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/kenukadc/ros2_ws/src/example_7' with build type 'ament_cmake'
+[3.513s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/kenukadc/ros2_ws/src/example_7'
+[3.514s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[3.514s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[3.938s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/kenukadc/ros2_ws/build/micro_ros_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/kenukadc/ros2_ws/build/micro_ros_msgs -- -j8 -l8
+[3.944s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/kenukadc/ros2_ws/build/micro_ros_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/kenukadc/ros2_ws/build/micro_ros_msgs
+[4.125s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/kenukadc/ros2_ws/build/ros2_control_demo_example_7': CMAKE_PREFIX_PATH=/home/kenukadc/ros2_ws/install/ros2_control_demo_description:/home/kenukadc/ros2_ws/install/ros2_control_demos:/home/kenukadc/ros2_ws/install/ros2_control_demo_example_7:/home/kenukadc/ros2_ws/install/micro_ros_setup:/home/kenukadc/ros2_ws/install/micro_ros_agent:/home/kenukadc/ros2_ws/install/micro_ros_msgs:/opt/ros/humble /usr/bin/cmake --build /home/kenukadc/ros2_ws/build/ros2_control_demo_example_7 -- -j8 -l8
+[4.672s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(micro_ros_msgs)
+[4.674s] Level 1:colcon.colcon_core.environment:checking '/home/kenukadc/ros2_ws/install/micro_ros_msgs' for CMake module files
+[4.676s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/kenukadc/ros2_ws/build/micro_ros_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/kenukadc/ros2_ws/build/micro_ros_msgs
+[4.678s] Level 1:colcon.colcon_core.environment:checking '/home/kenukadc/ros2_ws/install/micro_ros_msgs' for CMake config files
+[4.680s] Level 1:colcon.colcon_core.shell:create_environment_hook('micro_ros_msgs', 'cmake_prefix_path')
+[4.680s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kenukadc/ros2_ws/install/micro_ros_msgs/share/micro_ros_msgs/hook/cmake_prefix_path.ps1'
+[4.681s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/kenukadc/ros2_ws/install/micro_ros_msgs/share/micro_ros_msgs/hook/cmake_prefix_path.dsv'
+[4.682s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kenukadc/ros2_ws/install/micro_ros_msgs/share/micro_ros_msgs/hook/cmake_prefix_path.sh'
+[4.683s] Level 1:colcon.colcon_core.environment:checking '/home/kenukadc/ros2_ws/install/micro_ros_msgs/lib'
+[4.684s] Level 1:colcon.colcon_core.shell:create_environment_hook('micro_ros_msgs', 'ld_library_path_lib')
+[4.684s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kenukadc/ros2_ws/install/micro_ros_msgs/share/micro_ros_msgs/hook/ld_library_path_lib.ps1'
+[4.685s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/kenukadc/ros2_ws/install/micro_ros_msgs/share/micro_ros_msgs/hook/ld_library_path_lib.dsv'
+[4.686s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kenukadc/ros2_ws/install/micro_ros_msgs/share/micro_ros_msgs/hook/ld_library_path_lib.sh'
+[4.686s] Level 1:colcon.colcon_core.environment:checking '/home/kenukadc/ros2_ws/install/micro_ros_msgs/bin'
+[4.686s] Level 1:colcon.colcon_core.environment:checking '/home/kenukadc/ros2_ws/install/micro_ros_msgs/lib/pkgconfig/micro_ros_msgs.pc'
+[4.687s] Level 1:colcon.colcon_core.environment:checking '/home/kenukadc/ros2_ws/install/micro_ros_msgs/lib/python3.10/site-packages'
+[4.687s] Level 1:colcon.colcon_core.shell:create_environment_hook('micro_ros_msgs', 'pythonpath')
+[4.688s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kenukadc/ros2_ws/install/micro_ros_msgs/share/micro_ros_msgs/hook/pythonpath.ps1'
+[4.688s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/kenukadc/ros2_ws/install/micro_ros_msgs/share/micro_ros_msgs/hook/pythonpath.dsv'
+[4.689s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kenukadc/ros2_ws/install/micro_ros_msgs/share/micro_ros_msgs/hook/pythonpath.sh'
+[4.690s] Level 1:colcon.colcon_core.environment:checking '/home/kenukadc/ros2_ws/install/micro_ros_msgs/bin'
+[4.691s] INFO:colcon.colcon_core.shell:Creating package script '/home/kenukadc/ros2_ws/install/micro_ros_msgs/share/micro_ros_msgs/package.ps1'
+[4.692s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/kenukadc/ros2_ws/install/micro_ros_msgs/share/micro_ros_msgs/package.dsv'
+[4.694s] INFO:colcon.colcon_core.shell:Creating package script '/home/kenukadc/ros2_ws/install/micro_ros_msgs/share/micro_ros_msgs/package.sh'
+[4.696s] INFO:colcon.colcon_core.shell:Creating package script '/home/kenukadc/ros2_ws/install/micro_ros_msgs/share/micro_ros_msgs/package.bash'
+[4.696s] INFO:colcon.colcon_core.shell:Creating package script '/home/kenukadc/ros2_ws/install/micro_ros_msgs/share/micro_ros_msgs/package.zsh'
+[4.697s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/kenukadc/ros2_ws/install/micro_ros_msgs/share/colcon-core/packages/micro_ros_msgs)
+[4.698s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(micro_ros_msgs)
+[4.698s] Level 1:colcon.colcon_core.environment:checking '/home/kenukadc/ros2_ws/install/micro_ros_msgs' for CMake module files
+[4.699s] Level 1:colcon.colcon_core.environment:checking '/home/kenukadc/ros2_ws/install/micro_ros_msgs' for CMake config files
+[4.700s] Level 1:colcon.colcon_core.shell:create_environment_hook('micro_ros_msgs', 'cmake_prefix_path')
+[4.700s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kenukadc/ros2_ws/install/micro_ros_msgs/share/micro_ros_msgs/hook/cmake_prefix_path.ps1'
+[4.701s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/kenukadc/ros2_ws/install/micro_ros_msgs/share/micro_ros_msgs/hook/cmake_prefix_path.dsv'
+[4.701s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kenukadc/ros2_ws/install/micro_ros_msgs/share/micro_ros_msgs/hook/cmake_prefix_path.sh'
+[4.702s] Level 1:colcon.colcon_core.environment:checking '/home/kenukadc/ros2_ws/install/micro_ros_msgs/lib'
+[4.702s] Level 1:colcon.colcon_core.shell:create_environment_hook('micro_ros_msgs', 'ld_library_path_lib')
+[4.702s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kenukadc/ros2_ws/install/micro_ros_msgs/share/micro_ros_msgs/hook/ld_library_path_lib.ps1'
+[4.703s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/kenukadc/ros2_ws/install/micro_ros_msgs/share/micro_ros_msgs/hook/ld_library_path_lib.dsv'
+[4.703s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kenukadc/ros2_ws/install/micro_ros_msgs/share/micro_ros_msgs/hook/ld_library_path_lib.sh'
+[4.704s] Level 1:colcon.colcon_core.environment:checking '/home/kenukadc/ros2_ws/install/micro_ros_msgs/bin'
+[4.704s] Level 1:colcon.colcon_core.environment:checking '/home/kenukadc/ros2_ws/install/micro_ros_msgs/lib/pkgconfig/micro_ros_msgs.pc'
+[4.705s] Level 1:colcon.colcon_core.environment:checking '/home/kenukadc/ros2_ws/install/micro_ros_msgs/lib/python3.10/site-packages'
+[4.705s] Level 1:colcon.colcon_core.shell:create_environment_hook('micro_ros_msgs', 'pythonpath')
+[4.705s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kenukadc/ros2_ws/install/micro_ros_msgs/share/micro_ros_msgs/hook/pythonpath.ps1'
+[4.706s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/kenukadc/ros2_ws/install/micro_ros_msgs/share/micro_ros_msgs/hook/pythonpath.dsv'
+[4.707s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kenukadc/ros2_ws/install/micro_ros_msgs/share/micro_ros_msgs/hook/pythonpath.sh'
+[4.708s] Level 1:colcon.colcon_core.environment:checking '/home/kenukadc/ros2_ws/install/micro_ros_msgs/bin'
+[4.710s] INFO:colcon.colcon_core.shell:Creating package script '/home/kenukadc/ros2_ws/install/micro_ros_msgs/share/micro_ros_msgs/package.ps1'
+[4.715s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/kenukadc/ros2_ws/install/micro_ros_msgs/share/micro_ros_msgs/package.dsv'
+[4.715s] INFO:colcon.colcon_core.shell:Creating package script '/home/kenukadc/ros2_ws/install/micro_ros_msgs/share/micro_ros_msgs/package.sh'
+[4.716s] INFO:colcon.colcon_core.shell:Creating package script '/home/kenukadc/ros2_ws/install/micro_ros_msgs/share/micro_ros_msgs/package.bash'
+[4.717s] INFO:colcon.colcon_core.shell:Creating package script '/home/kenukadc/ros2_ws/install/micro_ros_msgs/share/micro_ros_msgs/package.zsh'
+[4.717s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/kenukadc/ros2_ws/install/micro_ros_msgs/share/colcon-core/packages/micro_ros_msgs)
+[4.718s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/kenukadc/ros2_ws/src/uros/micro-ROS-Agent/micro_ros_agent' with build type 'ament_cmake'
+[4.718s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/kenukadc/ros2_ws/src/uros/micro-ROS-Agent/micro_ros_agent'
+[4.719s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[4.719s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[5.197s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/kenukadc/ros2_ws/build/micro_ros_agent': CMAKE_PREFIX_PATH=/home/kenukadc/ros2_ws/install/micro_ros_msgs:/home/kenukadc/ros2_ws/install/ros2_control_demos:/home/kenukadc/ros2_ws/install/ros2_control_demo_example_7:/home/kenukadc/ros2_ws/install/ros2_control_demo_description:/home/kenukadc/ros2_ws/install/micro_ros_setup:/home/kenukadc/ros2_ws/install/micro_ros_agent:/opt/ros/humble LD_LIBRARY_PATH=/home/kenukadc/ros2_ws/install/micro_ros_msgs/lib:/home/kenukadc/ros2_ws/install/ros2_control_demo_example_7/lib:/home/kenukadc/ros2_ws/install/micro_ros_agent/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --build /home/kenukadc/ros2_ws/build/micro_ros_agent -- -j8 -l8
+[5.396s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/kenukadc/ros2_ws/build/micro_ros_agent' returned '0': CMAKE_PREFIX_PATH=/home/kenukadc/ros2_ws/install/micro_ros_msgs:/home/kenukadc/ros2_ws/install/ros2_control_demos:/home/kenukadc/ros2_ws/install/ros2_control_demo_example_7:/home/kenukadc/ros2_ws/install/ros2_control_demo_description:/home/kenukadc/ros2_ws/install/micro_ros_setup:/home/kenukadc/ros2_ws/install/micro_ros_agent:/opt/ros/humble LD_LIBRARY_PATH=/home/kenukadc/ros2_ws/install/micro_ros_msgs/lib:/home/kenukadc/ros2_ws/install/ros2_control_demo_example_7/lib:/home/kenukadc/ros2_ws/install/micro_ros_agent/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --build /home/kenukadc/ros2_ws/build/micro_ros_agent -- -j8 -l8
+[5.402s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/kenukadc/ros2_ws/build/micro_ros_agent': CMAKE_PREFIX_PATH=/home/kenukadc/ros2_ws/install/micro_ros_msgs:/home/kenukadc/ros2_ws/install/ros2_control_demos:/home/kenukadc/ros2_ws/install/ros2_control_demo_example_7:/home/kenukadc/ros2_ws/install/ros2_control_demo_description:/home/kenukadc/ros2_ws/install/micro_ros_setup:/home/kenukadc/ros2_ws/install/micro_ros_agent:/opt/ros/humble LD_LIBRARY_PATH=/home/kenukadc/ros2_ws/install/micro_ros_msgs/lib:/home/kenukadc/ros2_ws/install/ros2_control_demo_example_7/lib:/home/kenukadc/ros2_ws/install/micro_ros_agent/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --install /home/kenukadc/ros2_ws/build/micro_ros_agent
+[5.452s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(micro_ros_agent)
+[5.453s] Level 1:colcon.colcon_core.environment:checking '/home/kenukadc/ros2_ws/install/micro_ros_agent' for CMake module files
+[5.454s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/kenukadc/ros2_ws/build/micro_ros_agent' returned '0': CMAKE_PREFIX_PATH=/home/kenukadc/ros2_ws/install/micro_ros_msgs:/home/kenukadc/ros2_ws/install/ros2_control_demos:/home/kenukadc/ros2_ws/install/ros2_control_demo_example_7:/home/kenukadc/ros2_ws/install/ros2_control_demo_description:/home/kenukadc/ros2_ws/install/micro_ros_setup:/home/kenukadc/ros2_ws/install/micro_ros_agent:/opt/ros/humble LD_LIBRARY_PATH=/home/kenukadc/ros2_ws/install/micro_ros_msgs/lib:/home/kenukadc/ros2_ws/install/ros2_control_demo_example_7/lib:/home/kenukadc/ros2_ws/install/micro_ros_agent/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --install /home/kenukadc/ros2_ws/build/micro_ros_agent
+[5.455s] Level 1:colcon.colcon_core.environment:checking '/home/kenukadc/ros2_ws/install/micro_ros_agent' for CMake config files
+[5.456s] Level 1:colcon.colcon_core.shell:create_environment_hook('micro_ros_agent', 'cmake_prefix_path')
+[5.456s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kenukadc/ros2_ws/install/micro_ros_agent/share/micro_ros_agent/hook/cmake_prefix_path.ps1'
+[5.457s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/kenukadc/ros2_ws/install/micro_ros_agent/share/micro_ros_agent/hook/cmake_prefix_path.dsv'
+[5.458s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kenukadc/ros2_ws/install/micro_ros_agent/share/micro_ros_agent/hook/cmake_prefix_path.sh'
+[5.459s] Level 1:colcon.colcon_core.environment:checking '/home/kenukadc/ros2_ws/install/micro_ros_agent/lib'
+[5.459s] Level 1:colcon.colcon_core.shell:create_environment_hook('micro_ros_agent', 'ld_library_path_lib')
+[5.459s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kenukadc/ros2_ws/install/micro_ros_agent/share/micro_ros_agent/hook/ld_library_path_lib.ps1'
+[5.460s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/kenukadc/ros2_ws/install/micro_ros_agent/share/micro_ros_agent/hook/ld_library_path_lib.dsv'
+[5.461s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kenukadc/ros2_ws/install/micro_ros_agent/share/micro_ros_agent/hook/ld_library_path_lib.sh'
+[5.462s] Level 1:colcon.colcon_core.environment:checking '/home/kenukadc/ros2_ws/install/micro_ros_agent/bin'
+[5.462s] Level 1:colcon.colcon_core.environment:checking '/home/kenukadc/ros2_ws/install/micro_ros_agent/lib/pkgconfig/micro_ros_agent.pc'
+[5.465s] Level 1:colcon.colcon_core.environment:checking '/home/kenukadc/ros2_ws/install/micro_ros_agent/lib/python3.10/site-packages'
+[5.466s] Level 1:colcon.colcon_core.environment:checking '/home/kenukadc/ros2_ws/install/micro_ros_agent/bin'
+[5.467s] INFO:colcon.colcon_core.shell:Creating package script '/home/kenukadc/ros2_ws/install/micro_ros_agent/share/micro_ros_agent/package.ps1'
+[5.468s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/kenukadc/ros2_ws/install/micro_ros_agent/share/micro_ros_agent/package.dsv'
+[5.469s] INFO:colcon.colcon_core.shell:Creating package script '/home/kenukadc/ros2_ws/install/micro_ros_agent/share/micro_ros_agent/package.sh'
+[5.470s] INFO:colcon.colcon_core.shell:Creating package script '/home/kenukadc/ros2_ws/install/micro_ros_agent/share/micro_ros_agent/package.bash'
+[5.471s] INFO:colcon.colcon_core.shell:Creating package script '/home/kenukadc/ros2_ws/install/micro_ros_agent/share/micro_ros_agent/package.zsh'
+[5.472s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/kenukadc/ros2_ws/install/micro_ros_agent/share/colcon-core/packages/micro_ros_agent)
+[5.473s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(micro_ros_agent)
+[5.474s] Level 1:colcon.colcon_core.environment:checking '/home/kenukadc/ros2_ws/install/micro_ros_agent' for CMake module files
+[5.475s] Level 1:colcon.colcon_core.environment:checking '/home/kenukadc/ros2_ws/install/micro_ros_agent' for CMake config files
+[5.475s] Level 1:colcon.colcon_core.shell:create_environment_hook('micro_ros_agent', 'cmake_prefix_path')
+[5.476s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kenukadc/ros2_ws/install/micro_ros_agent/share/micro_ros_agent/hook/cmake_prefix_path.ps1'
+[5.477s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/kenukadc/ros2_ws/install/micro_ros_agent/share/micro_ros_agent/hook/cmake_prefix_path.dsv'
+[5.478s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kenukadc/ros2_ws/install/micro_ros_agent/share/micro_ros_agent/hook/cmake_prefix_path.sh'
+[5.479s] Level 1:colcon.colcon_core.environment:checking '/home/kenukadc/ros2_ws/install/micro_ros_agent/lib'
+[5.479s] Level 1:colcon.colcon_core.shell:create_environment_hook('micro_ros_agent', 'ld_library_path_lib')
+[5.480s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kenukadc/ros2_ws/install/micro_ros_agent/share/micro_ros_agent/hook/ld_library_path_lib.ps1'
+[5.482s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/kenukadc/ros2_ws/install/micro_ros_agent/share/micro_ros_agent/hook/ld_library_path_lib.dsv'
+[5.483s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kenukadc/ros2_ws/install/micro_ros_agent/share/micro_ros_agent/hook/ld_library_path_lib.sh'
+[5.484s] Level 1:colcon.colcon_core.environment:checking '/home/kenukadc/ros2_ws/install/micro_ros_agent/bin'
+[5.484s] Level 1:colcon.colcon_core.environment:checking '/home/kenukadc/ros2_ws/install/micro_ros_agent/lib/pkgconfig/micro_ros_agent.pc'
+[5.485s] Level 1:colcon.colcon_core.environment:checking '/home/kenukadc/ros2_ws/install/micro_ros_agent/lib/python3.10/site-packages'
+[5.485s] Level 1:colcon.colcon_core.environment:checking '/home/kenukadc/ros2_ws/install/micro_ros_agent/bin'
+[5.486s] INFO:colcon.colcon_core.shell:Creating package script '/home/kenukadc/ros2_ws/install/micro_ros_agent/share/micro_ros_agent/package.ps1'
+[5.486s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/kenukadc/ros2_ws/install/micro_ros_agent/share/micro_ros_agent/package.dsv'
+[5.487s] INFO:colcon.colcon_core.shell:Creating package script '/home/kenukadc/ros2_ws/install/micro_ros_agent/share/micro_ros_agent/package.sh'
+[5.488s] INFO:colcon.colcon_core.shell:Creating package script '/home/kenukadc/ros2_ws/install/micro_ros_agent/share/micro_ros_agent/package.bash'
+[5.488s] INFO:colcon.colcon_core.shell:Creating package script '/home/kenukadc/ros2_ws/install/micro_ros_agent/share/micro_ros_agent/package.zsh'
+[5.489s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/kenukadc/ros2_ws/install/micro_ros_agent/share/colcon-core/packages/micro_ros_agent)
+[14.624s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/kenukadc/ros2_ws/build/ros2_control_demo_example_7' returned '0': CMAKE_PREFIX_PATH=/home/kenukadc/ros2_ws/install/ros2_control_demo_description:/home/kenukadc/ros2_ws/install/ros2_control_demos:/home/kenukadc/ros2_ws/install/ros2_control_demo_example_7:/home/kenukadc/ros2_ws/install/micro_ros_setup:/home/kenukadc/ros2_ws/install/micro_ros_agent:/home/kenukadc/ros2_ws/install/micro_ros_msgs:/opt/ros/humble /usr/bin/cmake --build /home/kenukadc/ros2_ws/build/ros2_control_demo_example_7 -- -j8 -l8
+[14.631s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/kenukadc/ros2_ws/build/ros2_control_demo_example_7': CMAKE_PREFIX_PATH=/home/kenukadc/ros2_ws/install/ros2_control_demo_description:/home/kenukadc/ros2_ws/install/ros2_control_demos:/home/kenukadc/ros2_ws/install/ros2_control_demo_example_7:/home/kenukadc/ros2_ws/install/micro_ros_setup:/home/kenukadc/ros2_ws/install/micro_ros_agent:/home/kenukadc/ros2_ws/install/micro_ros_msgs:/opt/ros/humble /usr/bin/cmake --install /home/kenukadc/ros2_ws/build/ros2_control_demo_example_7
+[14.676s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(ros2_control_demo_example_7)
+[14.677s] Level 1:colcon.colcon_core.environment:checking '/home/kenukadc/ros2_ws/install/ros2_control_demo_example_7' for CMake module files
+[14.679s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/kenukadc/ros2_ws/build/ros2_control_demo_example_7' returned '0': CMAKE_PREFIX_PATH=/home/kenukadc/ros2_ws/install/ros2_control_demo_description:/home/kenukadc/ros2_ws/install/ros2_control_demos:/home/kenukadc/ros2_ws/install/ros2_control_demo_example_7:/home/kenukadc/ros2_ws/install/micro_ros_setup:/home/kenukadc/ros2_ws/install/micro_ros_agent:/home/kenukadc/ros2_ws/install/micro_ros_msgs:/opt/ros/humble /usr/bin/cmake --install /home/kenukadc/ros2_ws/build/ros2_control_demo_example_7
+[14.680s] Level 1:colcon.colcon_core.environment:checking '/home/kenukadc/ros2_ws/install/ros2_control_demo_example_7' for CMake config files
+[14.681s] Level 1:colcon.colcon_core.shell:create_environment_hook('ros2_control_demo_example_7', 'cmake_prefix_path')
+[14.682s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kenukadc/ros2_ws/install/ros2_control_demo_example_7/share/ros2_control_demo_example_7/hook/cmake_prefix_path.ps1'
+[14.683s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/kenukadc/ros2_ws/install/ros2_control_demo_example_7/share/ros2_control_demo_example_7/hook/cmake_prefix_path.dsv'
+[14.684s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kenukadc/ros2_ws/install/ros2_control_demo_example_7/share/ros2_control_demo_example_7/hook/cmake_prefix_path.sh'
+[14.685s] Level 1:colcon.colcon_core.environment:checking '/home/kenukadc/ros2_ws/install/ros2_control_demo_example_7/lib'
+[14.685s] Level 1:colcon.colcon_core.shell:create_environment_hook('ros2_control_demo_example_7', 'ld_library_path_lib')
+[14.685s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kenukadc/ros2_ws/install/ros2_control_demo_example_7/share/ros2_control_demo_example_7/hook/ld_library_path_lib.ps1'
+[14.686s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/kenukadc/ros2_ws/install/ros2_control_demo_example_7/share/ros2_control_demo_example_7/hook/ld_library_path_lib.dsv'
+[14.687s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kenukadc/ros2_ws/install/ros2_control_demo_example_7/share/ros2_control_demo_example_7/hook/ld_library_path_lib.sh'
+[14.687s] Level 1:colcon.colcon_core.environment:checking '/home/kenukadc/ros2_ws/install/ros2_control_demo_example_7/bin'
+[14.687s] Level 1:colcon.colcon_core.environment:checking '/home/kenukadc/ros2_ws/install/ros2_control_demo_example_7/lib/pkgconfig/ros2_control_demo_example_7.pc'
+[14.688s] Level 1:colcon.colcon_core.environment:checking '/home/kenukadc/ros2_ws/install/ros2_control_demo_example_7/lib/python3.10/site-packages'
+[14.688s] Level 1:colcon.colcon_core.environment:checking '/home/kenukadc/ros2_ws/install/ros2_control_demo_example_7/bin'
+[14.689s] INFO:colcon.colcon_core.shell:Creating package script '/home/kenukadc/ros2_ws/install/ros2_control_demo_example_7/share/ros2_control_demo_example_7/package.ps1'
+[14.689s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/kenukadc/ros2_ws/install/ros2_control_demo_example_7/share/ros2_control_demo_example_7/package.dsv'
+[14.690s] INFO:colcon.colcon_core.shell:Creating package script '/home/kenukadc/ros2_ws/install/ros2_control_demo_example_7/share/ros2_control_demo_example_7/package.sh'
+[14.690s] INFO:colcon.colcon_core.shell:Creating package script '/home/kenukadc/ros2_ws/install/ros2_control_demo_example_7/share/ros2_control_demo_example_7/package.bash'
+[14.691s] INFO:colcon.colcon_core.shell:Creating package script '/home/kenukadc/ros2_ws/install/ros2_control_demo_example_7/share/ros2_control_demo_example_7/package.zsh'
+[14.692s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/kenukadc/ros2_ws/install/ros2_control_demo_example_7/share/colcon-core/packages/ros2_control_demo_example_7)
+[14.692s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(ros2_control_demo_example_7)
+[14.692s] Level 1:colcon.colcon_core.environment:checking '/home/kenukadc/ros2_ws/install/ros2_control_demo_example_7' for CMake module files
+[14.693s] Level 1:colcon.colcon_core.environment:checking '/home/kenukadc/ros2_ws/install/ros2_control_demo_example_7' for CMake config files
+[14.693s] Level 1:colcon.colcon_core.shell:create_environment_hook('ros2_control_demo_example_7', 'cmake_prefix_path')
+[14.694s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kenukadc/ros2_ws/install/ros2_control_demo_example_7/share/ros2_control_demo_example_7/hook/cmake_prefix_path.ps1'
+[14.694s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/kenukadc/ros2_ws/install/ros2_control_demo_example_7/share/ros2_control_demo_example_7/hook/cmake_prefix_path.dsv'
+[14.695s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kenukadc/ros2_ws/install/ros2_control_demo_example_7/share/ros2_control_demo_example_7/hook/cmake_prefix_path.sh'
+[14.697s] Level 1:colcon.colcon_core.environment:checking '/home/kenukadc/ros2_ws/install/ros2_control_demo_example_7/lib'
+[14.697s] Level 1:colcon.colcon_core.shell:create_environment_hook('ros2_control_demo_example_7', 'ld_library_path_lib')
+[14.698s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kenukadc/ros2_ws/install/ros2_control_demo_example_7/share/ros2_control_demo_example_7/hook/ld_library_path_lib.ps1'
+[14.699s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/kenukadc/ros2_ws/install/ros2_control_demo_example_7/share/ros2_control_demo_example_7/hook/ld_library_path_lib.dsv'
+[14.700s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kenukadc/ros2_ws/install/ros2_control_demo_example_7/share/ros2_control_demo_example_7/hook/ld_library_path_lib.sh'
+[14.701s] Level 1:colcon.colcon_core.environment:checking '/home/kenukadc/ros2_ws/install/ros2_control_demo_example_7/bin'
+[14.701s] Level 1:colcon.colcon_core.environment:checking '/home/kenukadc/ros2_ws/install/ros2_control_demo_example_7/lib/pkgconfig/ros2_control_demo_example_7.pc'
+[14.702s] Level 1:colcon.colcon_core.environment:checking '/home/kenukadc/ros2_ws/install/ros2_control_demo_example_7/lib/python3.10/site-packages'
+[14.702s] Level 1:colcon.colcon_core.environment:checking '/home/kenukadc/ros2_ws/install/ros2_control_demo_example_7/bin'
+[14.702s] INFO:colcon.colcon_core.shell:Creating package script '/home/kenukadc/ros2_ws/install/ros2_control_demo_example_7/share/ros2_control_demo_example_7/package.ps1'
+[14.703s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/kenukadc/ros2_ws/install/ros2_control_demo_example_7/share/ros2_control_demo_example_7/package.dsv'
+[14.703s] INFO:colcon.colcon_core.shell:Creating package script '/home/kenukadc/ros2_ws/install/ros2_control_demo_example_7/share/ros2_control_demo_example_7/package.sh'
+[14.705s] INFO:colcon.colcon_core.shell:Creating package script '/home/kenukadc/ros2_ws/install/ros2_control_demo_example_7/share/ros2_control_demo_example_7/package.bash'
+[14.705s] INFO:colcon.colcon_core.shell:Creating package script '/home/kenukadc/ros2_ws/install/ros2_control_demo_example_7/share/ros2_control_demo_example_7/package.zsh'
+[14.706s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/kenukadc/ros2_ws/install/ros2_control_demo_example_7/share/colcon-core/packages/ros2_control_demo_example_7)
+[14.706s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/kenukadc/ros2_ws/src/ros2_control_demos' with build type 'ament_cmake'
+[14.707s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/kenukadc/ros2_ws/src/ros2_control_demos'
+[14.708s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[14.708s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[15.189s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/kenukadc/ros2_ws/build/ros2_control_demos': CMAKE_PREFIX_PATH=/home/kenukadc/ros2_ws/install/ros2_control_demo_example_7:/home/kenukadc/ros2_ws/install/ros2_control_demo_description:/home/kenukadc/ros2_ws/install/ros2_control_demos:/home/kenukadc/ros2_ws/install/micro_ros_setup:/home/kenukadc/ros2_ws/install/micro_ros_agent:/home/kenukadc/ros2_ws/install/micro_ros_msgs:/opt/ros/humble /usr/bin/cmake --build /home/kenukadc/ros2_ws/build/ros2_control_demos -- -j8 -l8
+[15.250s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/kenukadc/ros2_ws/build/ros2_control_demos' returned '0': CMAKE_PREFIX_PATH=/home/kenukadc/ros2_ws/install/ros2_control_demo_example_7:/home/kenukadc/ros2_ws/install/ros2_control_demo_description:/home/kenukadc/ros2_ws/install/ros2_control_demos:/home/kenukadc/ros2_ws/install/micro_ros_setup:/home/kenukadc/ros2_ws/install/micro_ros_agent:/home/kenukadc/ros2_ws/install/micro_ros_msgs:/opt/ros/humble /usr/bin/cmake --build /home/kenukadc/ros2_ws/build/ros2_control_demos -- -j8 -l8
+[15.253s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/kenukadc/ros2_ws/build/ros2_control_demos': CMAKE_PREFIX_PATH=/home/kenukadc/ros2_ws/install/ros2_control_demo_example_7:/home/kenukadc/ros2_ws/install/ros2_control_demo_description:/home/kenukadc/ros2_ws/install/ros2_control_demos:/home/kenukadc/ros2_ws/install/micro_ros_setup:/home/kenukadc/ros2_ws/install/micro_ros_agent:/home/kenukadc/ros2_ws/install/micro_ros_msgs:/opt/ros/humble /usr/bin/cmake --install /home/kenukadc/ros2_ws/build/ros2_control_demos
+[15.300s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(ros2_control_demos)
+[15.300s] Level 1:colcon.colcon_core.environment:checking '/home/kenukadc/ros2_ws/install/ros2_control_demos' for CMake module files
+[15.302s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/kenukadc/ros2_ws/build/ros2_control_demos' returned '0': CMAKE_PREFIX_PATH=/home/kenukadc/ros2_ws/install/ros2_control_demo_example_7:/home/kenukadc/ros2_ws/install/ros2_control_demo_description:/home/kenukadc/ros2_ws/install/ros2_control_demos:/home/kenukadc/ros2_ws/install/micro_ros_setup:/home/kenukadc/ros2_ws/install/micro_ros_agent:/home/kenukadc/ros2_ws/install/micro_ros_msgs:/opt/ros/humble /usr/bin/cmake --install /home/kenukadc/ros2_ws/build/ros2_control_demos
+[15.302s] Level 1:colcon.colcon_core.environment:checking '/home/kenukadc/ros2_ws/install/ros2_control_demos' for CMake config files
+[15.303s] Level 1:colcon.colcon_core.shell:create_environment_hook('ros2_control_demos', 'cmake_prefix_path')
+[15.304s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kenukadc/ros2_ws/install/ros2_control_demos/share/ros2_control_demos/hook/cmake_prefix_path.ps1'
+[15.305s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/kenukadc/ros2_ws/install/ros2_control_demos/share/ros2_control_demos/hook/cmake_prefix_path.dsv'
+[15.306s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kenukadc/ros2_ws/install/ros2_control_demos/share/ros2_control_demos/hook/cmake_prefix_path.sh'
+[15.307s] Level 1:colcon.colcon_core.environment:checking '/home/kenukadc/ros2_ws/install/ros2_control_demos/bin'
+[15.308s] Level 1:colcon.colcon_core.environment:checking '/home/kenukadc/ros2_ws/install/ros2_control_demos/lib/pkgconfig/ros2_control_demos.pc'
+[15.309s] Level 1:colcon.colcon_core.environment:checking '/home/kenukadc/ros2_ws/install/ros2_control_demos/lib/python3.10/site-packages'
+[15.310s] Level 1:colcon.colcon_core.environment:checking '/home/kenukadc/ros2_ws/install/ros2_control_demos/bin'
+[15.312s] INFO:colcon.colcon_core.shell:Creating package script '/home/kenukadc/ros2_ws/install/ros2_control_demos/share/ros2_control_demos/package.ps1'
+[15.314s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/kenukadc/ros2_ws/install/ros2_control_demos/share/ros2_control_demos/package.dsv'
+[15.315s] INFO:colcon.colcon_core.shell:Creating package script '/home/kenukadc/ros2_ws/install/ros2_control_demos/share/ros2_control_demos/package.sh'
+[15.317s] INFO:colcon.colcon_core.shell:Creating package script '/home/kenukadc/ros2_ws/install/ros2_control_demos/share/ros2_control_demos/package.bash'
+[15.317s] INFO:colcon.colcon_core.shell:Creating package script '/home/kenukadc/ros2_ws/install/ros2_control_demos/share/ros2_control_demos/package.zsh'
+[15.319s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/kenukadc/ros2_ws/install/ros2_control_demos/share/colcon-core/packages/ros2_control_demos)
+[15.320s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(ros2_control_demos)
+[15.321s] Level 1:colcon.colcon_core.environment:checking '/home/kenukadc/ros2_ws/install/ros2_control_demos' for CMake module files
+[15.322s] Level 1:colcon.colcon_core.environment:checking '/home/kenukadc/ros2_ws/install/ros2_control_demos' for CMake config files
+[15.322s] Level 1:colcon.colcon_core.shell:create_environment_hook('ros2_control_demos', 'cmake_prefix_path')
+[15.323s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kenukadc/ros2_ws/install/ros2_control_demos/share/ros2_control_demos/hook/cmake_prefix_path.ps1'
+[15.324s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/kenukadc/ros2_ws/install/ros2_control_demos/share/ros2_control_demos/hook/cmake_prefix_path.dsv'
+[15.325s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kenukadc/ros2_ws/install/ros2_control_demos/share/ros2_control_demos/hook/cmake_prefix_path.sh'
+[15.327s] Level 1:colcon.colcon_core.environment:checking '/home/kenukadc/ros2_ws/install/ros2_control_demos/bin'
+[15.327s] Level 1:colcon.colcon_core.environment:checking '/home/kenukadc/ros2_ws/install/ros2_control_demos/lib/pkgconfig/ros2_control_demos.pc'
+[15.328s] Level 1:colcon.colcon_core.environment:checking '/home/kenukadc/ros2_ws/install/ros2_control_demos/lib/python3.10/site-packages'
+[15.328s] Level 1:colcon.colcon_core.environment:checking '/home/kenukadc/ros2_ws/install/ros2_control_demos/bin'
+[15.329s] INFO:colcon.colcon_core.shell:Creating package script '/home/kenukadc/ros2_ws/install/ros2_control_demos/share/ros2_control_demos/package.ps1'
+[15.330s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/kenukadc/ros2_ws/install/ros2_control_demos/share/ros2_control_demos/package.dsv'
+[15.335s] INFO:colcon.colcon_core.shell:Creating package script '/home/kenukadc/ros2_ws/install/ros2_control_demos/share/ros2_control_demos/package.sh'
+[15.339s] INFO:colcon.colcon_core.shell:Creating package script '/home/kenukadc/ros2_ws/install/ros2_control_demos/share/ros2_control_demos/package.bash'
+[15.341s] INFO:colcon.colcon_core.shell:Creating package script '/home/kenukadc/ros2_ws/install/ros2_control_demos/share/ros2_control_demos/package.zsh'
+[15.343s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/kenukadc/ros2_ws/install/ros2_control_demos/share/colcon-core/packages/ros2_control_demos)
+[15.345s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[15.346s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[15.346s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[15.346s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[15.536s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.notify_send': Could not find 'notify-send'
+[15.537s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[15.537s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[15.537s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[15.538s] DEBUG:colcon.colcon_notification.desktop_notification.notify2:Failed to initialize notify2: org.freedesktop.DBus.Error.FileNotFound: Failed to connect to socket /run/user/1000/bus: No such file or directory
+[15.538s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[15.539s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/kenukadc/ros2_ws/install/local_setup.ps1'
+[15.540s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/kenukadc/ros2_ws/install/_local_setup_util_ps1.py'
+[15.543s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/kenukadc/ros2_ws/install/setup.ps1'
+[15.544s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/kenukadc/ros2_ws/install/local_setup.sh'
+[15.545s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/kenukadc/ros2_ws/install/_local_setup_util_sh.py'
+[15.546s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/kenukadc/ros2_ws/install/setup.sh'
+[15.547s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/kenukadc/ros2_ws/install/local_setup.bash'
+[15.548s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/kenukadc/ros2_ws/install/setup.bash'
+[15.550s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/kenukadc/ros2_ws/install/local_setup.zsh'
+[15.550s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/kenukadc/ros2_ws/install/setup.zsh'

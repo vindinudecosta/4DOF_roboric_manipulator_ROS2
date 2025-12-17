@@ -1,0 +1,321 @@
+[0.250s] Invoking command in '/home/kenukadc/ros2_ws/build/micro_ros_agent': AMENT_PREFIX_PATH=/home/kenukadc/ros2_ws/install/micro_ros_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/kenukadc/ros2_ws/install/micro_ros_msgs:/home/kenukadc/ros2_ws/install/micro_ros_setup:/home/kenukadc/ros2_ws/install/ros2_control_demos:/home/kenukadc/ros2_ws/install/ros2_control_demo_example_7:/home/kenukadc/ros2_ws/install/ros2_control_demo_description:/opt/ros/humble LD_LIBRARY_PATH=/home/kenukadc/ros2_ws/install/micro_ros_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/kenukadc/ros2_ws/install/micro_ros_msgs/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake /home/kenukadc/ros2_ws/src/uros/micro-ROS-Agent/micro_ros_agent -DCMAKE_INSTALL_PREFIX=/home/kenukadc/ros2_ws/install/micro_ros_agent
+[0.441s] -- The C compiler identification is GNU 11.4.0
+[1.394s] -- Detecting C compiler ABI info
+[1.865s] -- Detecting C compiler ABI info - done
+[1.872s] -- Check for working C compiler: /usr/bin/cc - skipped
+[1.873s] -- Detecting C compile features
+[1.874s] -- Detecting C compile features - done
+[2.255s] -- The CXX compiler identification is GNU 11.4.0
+[2.896s] -- Detecting CXX compiler ABI info
+[3.228s] -- Detecting CXX compiler ABI info - done
+[3.235s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[3.235s] -- Detecting CXX compile features
+[3.236s] -- Detecting CXX compile features - done
+[6.039s] -- Configuring done
+[6.046s] -- Generating done
+[6.049s] -- Build files have been written to: /home/kenukadc/ros2_ws/build/micro_ros_agent
+[6.055s] Invoked command in '/home/kenukadc/ros2_ws/build/micro_ros_agent' returned '0': AMENT_PREFIX_PATH=/home/kenukadc/ros2_ws/install/micro_ros_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/kenukadc/ros2_ws/install/micro_ros_msgs:/home/kenukadc/ros2_ws/install/micro_ros_setup:/home/kenukadc/ros2_ws/install/ros2_control_demos:/home/kenukadc/ros2_ws/install/ros2_control_demo_example_7:/home/kenukadc/ros2_ws/install/ros2_control_demo_description:/opt/ros/humble LD_LIBRARY_PATH=/home/kenukadc/ros2_ws/install/micro_ros_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/kenukadc/ros2_ws/install/micro_ros_msgs/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake /home/kenukadc/ros2_ws/src/uros/micro-ROS-Agent/micro_ros_agent -DCMAKE_INSTALL_PREFIX=/home/kenukadc/ros2_ws/install/micro_ros_agent
+[6.056s] Invoking command in '/home/kenukadc/ros2_ws/build/micro_ros_agent': AMENT_PREFIX_PATH=/home/kenukadc/ros2_ws/install/micro_ros_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/kenukadc/ros2_ws/install/micro_ros_msgs:/home/kenukadc/ros2_ws/install/micro_ros_setup:/home/kenukadc/ros2_ws/install/ros2_control_demos:/home/kenukadc/ros2_ws/install/ros2_control_demo_example_7:/home/kenukadc/ros2_ws/install/ros2_control_demo_description:/opt/ros/humble LD_LIBRARY_PATH=/home/kenukadc/ros2_ws/install/micro_ros_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/kenukadc/ros2_ws/install/micro_ros_msgs/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/kenukadc/ros2_ws/build/micro_ros_agent -- -j8 -l8
+[6.114s] [  6%] [34m[1mCreating directories for 'xrceagent'[0m
+[6.224s] [ 12%] [34m[1mPerforming download step (git clone) for 'xrceagent'[0m
+[6.265s] Cloning into 'xrceagent'...
+[9.574s] HEAD is now at 57d0862 Release v2.4.2
+[9.646s] [ 18%] [34m[1mPerforming update step for 'xrceagent'[0m
+[9.680s] [ 25%] [34m[1mNo patch step for 'xrceagent'[0m
+[9.708s] [ 31%] [34m[1mPerforming configure step for 'xrceagent'[0m
+[9.720s] loading initial cache file /home/kenukadc/ros2_ws/build/micro_ros_agent/agent/tmp/xrceagent-cache-.cmake
+[9.903s] -- The C compiler identification is GNU 11.4.0
+[10.860s] -- Detecting C compiler ABI info
+[11.118s] -- Detecting C compiler ABI info - done
+[11.127s] -- Check for working C compiler: /usr/bin/cc - skipped
+[11.127s] -- Detecting C compile features
+[11.128s] -- Detecting C compile features - done
+[11.477s] -- The CXX compiler identification is GNU 11.4.0
+[12.087s] -- Detecting CXX compiler ABI info
+[12.465s] -- Detecting CXX compiler ABI info - done
+[12.472s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[12.472s] -- Detecting CXX compile features
+[12.472s] -- Detecting CXX compile features - done
+[12.484s] -- Looking for pthread.h
+[12.754s] -- Looking for pthread.h - found
+[12.754s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[13.070s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[13.071s] -- Found Threads: TRUE  
+[13.087s] -- Configuring done
+[13.094s] -- Generating done
+[13.095s] -- Build files have been written to: /home/kenukadc/ros2_ws/build/micro_ros_agent/agent/src/xrceagent-build
+[13.122s] [ 37%] [34m[1mPerforming build step for 'xrceagent'[0m
+[13.172s] [ 12%] [34m[1mCreating directories for 'uagent'[0m
+[13.260s] [ 25%] [34m[1mNo download step for 'uagent'[0m
+[13.296s] [ 37%] [34m[1mNo update step for 'uagent'[0m
+[13.332s] [ 50%] [34m[1mNo patch step for 'uagent'[0m
+[13.365s] [ 62%] [34m[1mPerforming configure step for 'uagent'[0m
+[13.377s] loading initial cache file /home/kenukadc/ros2_ws/build/micro_ros_agent/agent/src/xrceagent-build/uagent-prefix/tmp/uagent-cache-.cmake
+[13.385s] -- Setting build type to 'Release' as none was specified.
+[16.995s] [33mCMake Warning (dev) at /usr/share/cmake-3.22/Modules/FindPackageHandleStandardArgs.cmake:438 (message):
+[16.995s]   The package name passed to `find_package_handle_standard_args` (tinyxml2)
+[16.995s]   does not match the name of the calling package (TinyXML2).  This can lead
+[16.995s]   to problems in calling code that expects `find_package` result variables
+[16.995s]   (e.g., `_FOUND`) to follow a certain pattern.
+[16.995s] Call Stack (most recent call first):
+[16.995s]   cmake/modules/FindTinyXML2.cmake:40 (find_package_handle_standard_args)
+[16.995s]   /opt/ros/humble/share/fastrtps/cmake/fastrtps-config.cmake:51 (find_package)
+[16.996s]   CMakeLists.txt:153 (find_package)
+[16.996s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[16.996s] [0m
+[16.996s] -- Found tinyxml2: /usr/lib/x86_64-linux-gnu/libtinyxml2.so  
+[18.169s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[18.182s] -- Configuring done
+[18.206s] -- Generating done
+[18.207s] -- Build files have been written to: /home/kenukadc/ros2_ws/build/micro_ros_agent/agent/src/xrceagent-build
+[18.233s] [ 75%] [34m[1mPerforming build step for 'uagent'[0m
+[18.294s] [  2%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/Agent.cpp.o[0m
+[18.294s] [  4%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/AgentInstance.cpp.o[0m
+[18.294s] [  7%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/client/ProxyClient.cpp.o[0m
+[18.296s] [  9%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/Root.cpp.o[0m
+[18.296s] [ 11%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/processor/Processor.cpp.o[0m
+[18.303s] [ 16%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/participant/Participant.cpp.o[0m
+[18.304s] [ 16%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/publisher/Publisher.cpp.o[0m
+[18.304s] [ 19%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/topic/Topic.cpp.o[0m
+[26.288s] [ 26%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/subscriber/Subscriber.cpp.o[0m
+[26.298s] [ 26%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/datawriter/DataWriter.cpp.o[0m
+[26.298s] [ 26%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/datareader/DataReader.cpp.o[0m
+[40.287s] [ 28%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/requester/Requester.cpp.o[0m
+[53.924s] [ 33%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/replier/Replier.cpp.o[0m
+[53.930s] [ 35%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/types/MessageHeader.cpp.o[0m
+[53.930s] [ 35%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/object/XRCEObject.cpp.o[0m
+[53.930s] [ 38%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/types/XRCETypes.cpp.o[0m
+[57.471s] [ 40%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/types/SubMessageHeader.cpp.o[0m
+[57.699s] [ 42%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/message/InputMessage.cpp.o[0m
+[58.081s] [ 45%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/message/OutputMessage.cpp.o[0m
+[59.709s] [ 47%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/utils/ArgumentParser.cpp.o[0m
+[63.092s] [ 50%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/Server.cpp.o[0m
+[68.052s] [ 52%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/stream_framing/StreamFramingProtocol.cpp.o[0m
+[68.711s] [ 54%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/custom/CustomAgent.cpp.o[0m
+[69.348s] [ 57%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/udp/UDPv4AgentLinux.cpp.o[0m
+[70.196s] [ 59%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/udp/UDPv6AgentLinux.cpp.o[0m
+[70.705s] [ 61%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/tcp/TCPv4AgentLinux.cpp.o[0m
+[71.821s] [ 64%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/tcp/TCPv6AgentLinux.cpp.o[0m
+[72.903s] [ 66%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/serial/SerialAgentLinux.cpp.o[0m
+[86.843s] [ 69%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/discovery/DiscoveryServer.cpp.o[0m
+[87.716s] [ 71%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/types/TopicPubSubType.cpp.o[0m
+[89.733s] [ 76%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/xmlobjects/xmlobjects.cpp.o[0m
+[89.733s] [ 76%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/discovery/DiscoveryServerLinux.cpp.o[0m
+[89.902s] [ 78%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/can/CanAgentLinux.cpp.o[0m
+[90.923s] [ 83%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/middleware/fast/FastEntities.cpp.o[0m
+[90.924s] [ 83%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/serial/PseudoTerminalAgentLinux.cpp.o[0m
+[91.966s] [ 85%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/serial/MultiTermiosAgentLinux.cpp.o[0m
+[91.977s] [ 88%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/serial/MultiSerialAgentLinux.cpp.o[0m
+[93.032s] [ 90%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/serial/TermiosAgentLinux.cpp.o[0m
+[95.882s] [ 92%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/middleware/fast/FastMiddleware.cpp.o[0m
+[99.798s] [ 95%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/middleware/fastdds/FastDDSEntities.cpp.o[0m
+[100.059s] [ 97%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/middleware/fastdds/FastDDSMiddleware.cpp.o[0m
+[115.415s] [100%] [32m[1mLinking CXX shared library libmicroxrcedds_agent.so[0m
+[116.293s] [100%] Built target microxrcedds_agent
+[116.348s] [34m[1mNo install step for 'uagent'[0m
+[116.380s] [34m[1mCompleted 'uagent'[0m
+[116.435s] Built target uagent
+[116.493s] [ 43%] [34m[1mPerforming install step for 'xrceagent'[0m
+[116.610s] [35m[1mConsolidate compiler generated dependencies of target microxrcedds_agent[0m
+[116.694s] [100%] Built target microxrcedds_agent
+[116.720s] [36mInstall the project...[0m
+[116.737s] -- Install configuration: "Release"
+[116.741s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/lib/libmicroxrcedds_agent.so.2.4.2
+[116.748s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/lib/libmicroxrcedds_agent.so.2.4
+[116.749s] -- Set runtime path of "/home/kenukadc/ros2_ws/install/micro_ros_agent/lib/libmicroxrcedds_agent.so.2.4.2" to ""
+[116.749s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/lib/libmicroxrcedds_agent.so
+[116.749s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/include/uxr/agent
+[116.751s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/include/uxr/agent/p2p
+[116.752s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/include/uxr/agent/p2p/InternalClient.hpp
+[116.753s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/include/uxr/agent/p2p/InternalClientManager.hpp
+[116.754s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/include/uxr/agent/Agent.hpp
+[116.755s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/include/uxr/agent/types
+[116.755s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/include/uxr/agent/types/SubMessageHeader.hpp
+[116.755s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/include/uxr/agent/types/XRCETypes.hpp
+[116.756s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/include/uxr/agent/types/Optional.hpp
+[116.757s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/include/uxr/agent/types/MessageHeader.hpp
+[116.757s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/include/uxr/agent/types/TopicPubSubType.hpp
+[116.757s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/include/uxr/agent/replier
+[116.757s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/include/uxr/agent/replier/Replier.hpp
+[116.757s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/include/uxr/agent/visibility.hpp
+[116.758s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/include/uxr/agent/AgentInstance.hpp
+[116.758s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/include/uxr/agent/scheduler
+[116.758s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/include/uxr/agent/scheduler/PacketScheduler.hpp
+[116.758s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/include/uxr/agent/scheduler/Scheduler.hpp
+[116.759s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/include/uxr/agent/datawriter
+[116.759s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/include/uxr/agent/datawriter/DataWriter.hpp
+[116.760s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/include/uxr/agent/client
+[116.760s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/include/uxr/agent/client/session
+[116.760s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/include/uxr/agent/client/session/Session.hpp
+[116.761s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/include/uxr/agent/client/session/stream
+[116.761s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/include/uxr/agent/client/session/stream/OutputStream.hpp
+[116.761s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/include/uxr/agent/client/session/stream/InputStream.hpp
+[116.762s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/include/uxr/agent/client/session/SessionInfo.hpp
+[116.762s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/include/uxr/agent/client/ProxyClient.hpp
+[116.762s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/include/uxr/agent/message
+[116.763s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/include/uxr/agent/message/OutputMessage.hpp
+[116.763s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/include/uxr/agent/message/InputMessage.hpp
+[116.763s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/include/uxr/agent/message/Packet.hpp
+[116.763s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/include/uxr/agent/datareader
+[116.763s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/include/uxr/agent/datareader/DataReader.hpp
+[116.764s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/include/uxr/agent/Root.hpp
+[116.764s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/include/uxr/agent/object
+[116.765s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/include/uxr/agent/object/XRCEObject.hpp
+[116.765s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/include/uxr/agent/logger
+[116.766s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/include/uxr/agent/logger/Logger.hpp
+[116.766s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/include/uxr/agent/publisher
+[116.766s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/include/uxr/agent/publisher/Publisher.hpp
+[116.767s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/include/uxr/agent/subscriber
+[116.768s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/include/uxr/agent/subscriber/Subscriber.hpp
+[116.769s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/include/uxr/agent/requester
+[116.769s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/include/uxr/agent/requester/Requester.hpp
+[116.770s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/include/uxr/agent/middleware
+[116.770s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/include/uxr/agent/middleware/ced
+[116.771s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/include/uxr/agent/middleware/ced/CedMiddleware.hpp
+[116.773s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/include/uxr/agent/middleware/ced/CedEntities.hpp
+[116.774s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/include/uxr/agent/middleware/fast
+[116.775s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/include/uxr/agent/middleware/fast/FastEntities.hpp
+[116.775s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/include/uxr/agent/middleware/fast/FastMiddleware.hpp
+[116.775s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/include/uxr/agent/middleware/fastdds
+[116.776s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/include/uxr/agent/middleware/fastdds/FastDDSMiddleware.hpp
+[116.776s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/include/uxr/agent/middleware/fastdds/FastDDSEntities.hpp
+[116.776s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/include/uxr/agent/middleware/Middleware.hpp
+[116.776s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/include/uxr/agent/middleware/utils
+[116.777s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/include/uxr/agent/middleware/utils/Callbacks.hpp
+[116.777s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/include/uxr/agent/participant
+[116.777s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/include/uxr/agent/participant/Participant.hpp
+[116.777s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/include/uxr/agent/topic
+[116.777s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/include/uxr/agent/topic/Topic.hpp
+[116.778s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/include/uxr/agent/transport
+[116.779s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/include/uxr/agent/transport/p2p
+[116.780s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/include/uxr/agent/transport/p2p/AgentDiscoverer.hpp
+[116.781s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/include/uxr/agent/transport/p2p/AgentDiscovererLinux.hpp
+[116.781s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/include/uxr/agent/transport/custom
+[116.782s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/include/uxr/agent/transport/custom/CustomAgent.hpp
+[116.782s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/include/uxr/agent/transport/tcp
+[116.782s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/include/uxr/agent/transport/tcp/TCPv6AgentWindows.hpp
+[116.783s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/include/uxr/agent/transport/tcp/TCPServerBase.hpp
+[116.784s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/include/uxr/agent/transport/tcp/TCPv4AgentLinux.hpp
+[116.784s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/include/uxr/agent/transport/tcp/TCPv6AgentLinux.hpp
+[116.784s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/include/uxr/agent/transport/tcp/TCPv4AgentWindows.hpp
+[116.786s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/include/uxr/agent/transport/tcp/TCPConnection.hpp
+[116.786s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/include/uxr/agent/transport/udp
+[116.787s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/include/uxr/agent/transport/udp/UDPv6AgentLinux.hpp
+[116.787s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/include/uxr/agent/transport/udp/UDPv4AgentWindows.hpp
+[116.788s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/include/uxr/agent/transport/udp/UDPv4AgentLinux.hpp
+[116.788s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/include/uxr/agent/transport/udp/UDPv6AgentWindows.hpp
+[116.789s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/include/uxr/agent/transport/serial
+[116.789s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/include/uxr/agent/transport/serial/MultiTermiosAgentLinux.hpp
+[116.789s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/include/uxr/agent/transport/serial/TermiosAgentLinux.hpp
+[116.790s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/include/uxr/agent/transport/serial/PseudoTerminalAgentLinux.hpp
+[116.790s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/include/uxr/agent/transport/serial/SerialAgentLinux.hpp
+[116.790s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/include/uxr/agent/transport/serial/MultiSerialAgentLinux.hpp
+[116.790s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/include/uxr/agent/transport/serial/baud_rate_table_linux.h
+[116.791s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/include/uxr/agent/transport/Server.hpp
+[116.791s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/include/uxr/agent/transport/util
+[116.792s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/include/uxr/agent/transport/util/InterfaceWindows.hpp
+[116.792s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/include/uxr/agent/transport/util/InterfaceLinux.hpp
+[116.793s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/include/uxr/agent/transport/TransportRc.hpp
+[116.793s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/include/uxr/agent/transport/discovery
+[116.793s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/include/uxr/agent/transport/discovery/DiscoveryServerWindows.hpp
+[116.794s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/include/uxr/agent/transport/discovery/DiscoveryServer.hpp
+[116.794s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/include/uxr/agent/transport/discovery/DiscoveryServerLinux.hpp
+[116.795s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/include/uxr/agent/transport/SessionManager.hpp
+[116.795s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/include/uxr/agent/transport/endpoint
+[116.796s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/include/uxr/agent/transport/endpoint/CanEndPoint.hpp
+[116.796s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/include/uxr/agent/transport/endpoint/CustomEndPoint.hpp
+[116.796s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/include/uxr/agent/transport/endpoint/SerialEndPoint.hpp
+[116.796s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/include/uxr/agent/transport/endpoint/IPv4EndPoint.hpp
+[116.796s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/include/uxr/agent/transport/endpoint/IPv6EndPoint.hpp
+[116.797s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/include/uxr/agent/transport/endpoint/MultiSerialEndPoint.hpp
+[116.797s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/include/uxr/agent/transport/can
+[116.797s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/include/uxr/agent/transport/can/CanAgentLinux.hpp
+[116.797s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/include/uxr/agent/transport/stream_framing
+[116.798s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/include/uxr/agent/transport/stream_framing/StreamFramingProtocol.hpp
+[116.798s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/include/uxr/agent/processor
+[116.798s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/include/uxr/agent/processor/Processor.hpp
+[116.799s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/include/uxr/agent/reader
+[116.799s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/include/uxr/agent/reader/Reader.hpp
+[116.799s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/include/uxr/agent/utils
+[116.799s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/include/uxr/agent/utils/SeqNum.hpp
+[116.800s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/include/uxr/agent/utils/Color.hpp
+[116.800s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/include/uxr/agent/utils/SharedMutexPriority.hpp
+[116.800s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/include/uxr/agent/utils/SharedMutex.hpp
+[116.800s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/include/uxr/agent/utils/Time.hpp
+[116.801s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/include/uxr/agent/utils/Functions.hpp
+[116.801s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/include/uxr/agent/utils/ArgumentParser.hpp
+[116.801s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/include/uxr/agent/utils/TokenBucket.hpp
+[116.802s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/include/uxr/agent/utils/Conversion.hpp
+[116.806s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/share/microxrcedds_agent/cmake/microxrcedds_agentTargets.cmake
+[116.807s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/share/microxrcedds_agent/cmake/microxrcedds_agentTargets-release.cmake
+[116.808s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/include/uxr/agent/config.hpp
+[116.809s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/share/microxrcedds_agent/LICENSE
+[116.809s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/share/microxrcedds_agent/cmake/microxrcedds_agentConfig.cmake
+[116.810s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/share/microxrcedds_agent/cmake/microxrcedds_agentConfigVersion.cmake
+[116.837s] [ 50%] [34m[1mCompleted 'xrceagent'[0m
+[116.884s] [ 50%] Built target xrceagent
+[116.918s] [ 56%] [34m[1mCreating directories for 'micro_ros_agent'[0m
+[117.076s] [ 62%] [34m[1mNo download step for 'micro_ros_agent'[0m
+[117.109s] [ 68%] [34m[1mNo update step for 'micro_ros_agent'[0m
+[117.154s] [ 75%] [34m[1mNo patch step for 'micro_ros_agent'[0m
+[117.202s] [ 81%] [34m[1mPerforming configure step for 'micro_ros_agent'[0m
+[117.219s] loading initial cache file /home/kenukadc/ros2_ws/build/micro_ros_agent/micro_ros_agent-prefix/tmp/micro_ros_agent-cache-.cmake
+[117.268s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[119.802s] -- Found Python3: /home/kenukadc/.pyenv/shims/python3 (found version "3.10.14") found components: Interpreter 
+[126.161s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[126.176s] -- Looking for C++ include pthread.h
+[126.665s] -- Looking for C++ include pthread.h - found
+[126.666s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[127.029s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[127.030s] -- Found Threads: TRUE  
+[127.050s] -- Found rosidl_cmake: 3.1.7 (/opt/ros/humble/share/rosidl_cmake/cmake)
+[127.057s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[130.345s] -- Found fastrtps_cmake_module: 2.2.2 (/opt/ros/humble/share/fastrtps_cmake_module/cmake)
+[130.351s] -- Found rmw_dds_common: 1.6.0 (/opt/ros/humble/share/rmw_dds_common/cmake)
+[130.714s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[130.737s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[130.813s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[130.860s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[130.910s] -- Found rmw_fastrtps_shared_cpp: 6.2.8 (/opt/ros/humble/share/rmw_fastrtps_shared_cpp/cmake)
+[138.402s] -- Found FastRTPS: /opt/ros/humble/include  
+[138.409s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[138.415s] -- Found ament_cmake_gtest: 1.3.12 (/opt/ros/humble/share/ament_cmake_gtest/cmake)
+[138.419s] -- Found micro_ros_msgs: 3.0.1 (/home/kenukadc/ros2_ws/install/micro_ros_msgs/share/micro_ros_msgs/cmake)
+[138.743s] -- Configuring done
+[138.771s] -- Generating done
+[138.777s] -- Build files have been written to: /home/kenukadc/ros2_ws/build/micro_ros_agent
+[138.805s] [ 87%] [34m[1mPerforming build step for 'micro_ros_agent'[0m
+[138.872s] [ 16%] [32mBuilding CXX object CMakeFiles/micro_ros_agent.dir/src/agent/Agent.cpp.o[0m
+[138.874s] [ 50%] [32mBuilding CXX object CMakeFiles/micro_ros_agent.dir/src/agent/graph_manager/graph_manager.cpp.o[0m
+[138.874s] [ 50%] [32mBuilding CXX object CMakeFiles/micro_ros_agent.dir/src/main.cpp.o[0m
+[138.874s] [ 83%] [32mBuilding CXX object CMakeFiles/micro_ros_agent.dir/src/agent/graph_manager/graph_typesupport.cpp.o[0m
+[138.875s] [ 83%] [32mBuilding CXX object CMakeFiles/micro_ros_agent.dir/src/agent/utils/demangle.cpp.o[0m
+[147.369s] [100%] [32m[1mLinking CXX executable micro_ros_agent[0m
+[148.190s] [100%] Built target micro_ros_agent
+[148.225s] [34m[1mNo install step for 'micro_ros_agent'[0m
+[148.255s] [34m[1mCompleted 'micro_ros_agent'[0m
+[148.302s] Built target micro_ros_agent
+[148.370s] Invoked command in '/home/kenukadc/ros2_ws/build/micro_ros_agent' returned '0': AMENT_PREFIX_PATH=/home/kenukadc/ros2_ws/install/micro_ros_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/kenukadc/ros2_ws/install/micro_ros_msgs:/home/kenukadc/ros2_ws/install/micro_ros_setup:/home/kenukadc/ros2_ws/install/ros2_control_demos:/home/kenukadc/ros2_ws/install/ros2_control_demo_example_7:/home/kenukadc/ros2_ws/install/ros2_control_demo_description:/opt/ros/humble LD_LIBRARY_PATH=/home/kenukadc/ros2_ws/install/micro_ros_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/kenukadc/ros2_ws/install/micro_ros_msgs/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/kenukadc/ros2_ws/build/micro_ros_agent -- -j8 -l8
+[148.400s] Invoking command in '/home/kenukadc/ros2_ws/build/micro_ros_agent': AMENT_PREFIX_PATH=/home/kenukadc/ros2_ws/install/micro_ros_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/kenukadc/ros2_ws/install/micro_ros_msgs:/home/kenukadc/ros2_ws/install/micro_ros_setup:/home/kenukadc/ros2_ws/install/ros2_control_demos:/home/kenukadc/ros2_ws/install/ros2_control_demo_example_7:/home/kenukadc/ros2_ws/install/ros2_control_demo_description:/opt/ros/humble LD_LIBRARY_PATH=/home/kenukadc/ros2_ws/install/micro_ros_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/kenukadc/ros2_ws/install/micro_ros_msgs/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake --install /home/kenukadc/ros2_ws/build/micro_ros_agent
+[148.406s] -- Install configuration: ""
+[148.407s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/share/ament_index/resource_index/package_run_dependencies/micro_ros_agent
+[148.408s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/share/ament_index/resource_index/parent_prefix_path/micro_ros_agent
+[148.408s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/share/micro_ros_agent/environment/ament_prefix_path.sh
+[148.409s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/share/micro_ros_agent/environment/ament_prefix_path.dsv
+[148.409s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/share/micro_ros_agent/environment/path.sh
+[148.410s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/share/micro_ros_agent/environment/path.dsv
+[148.410s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/share/micro_ros_agent/local_setup.bash
+[148.410s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/share/micro_ros_agent/local_setup.sh
+[148.410s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/share/micro_ros_agent/local_setup.zsh
+[148.411s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/share/micro_ros_agent/local_setup.dsv
+[148.411s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/share/micro_ros_agent/package.dsv
+[148.411s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/share/ament_index/resource_index/packages/micro_ros_agent
+[148.412s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/share/micro_ros_agent/cmake/ament_cmake_export_dependencies-extras.cmake
+[148.413s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/share/micro_ros_agent/cmake/micro_ros_agentConfig.cmake
+[148.413s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/share/micro_ros_agent/cmake/micro_ros_agentConfig-version.cmake
+[148.414s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/share/micro_ros_agent/package.xml
+[148.414s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/lib/micro_ros_agent/micro_ros_agent
+[148.420s] -- Set runtime path of "/home/kenukadc/ros2_ws/install/micro_ros_agent/lib/micro_ros_agent/micro_ros_agent" to ""
+[148.420s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/share/micro_ros_agent/launch
+[148.422s] -- Installing: /home/kenukadc/ros2_ws/install/micro_ros_agent/share/micro_ros_agent/launch/micro_ros_agent_launch.py
+[148.425s] Invoked command in '/home/kenukadc/ros2_ws/build/micro_ros_agent' returned '0': AMENT_PREFIX_PATH=/home/kenukadc/ros2_ws/install/micro_ros_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/kenukadc/ros2_ws/install/micro_ros_msgs:/home/kenukadc/ros2_ws/install/micro_ros_setup:/home/kenukadc/ros2_ws/install/ros2_control_demos:/home/kenukadc/ros2_ws/install/ros2_control_demo_example_7:/home/kenukadc/ros2_ws/install/ros2_control_demo_description:/opt/ros/humble LD_LIBRARY_PATH=/home/kenukadc/ros2_ws/install/micro_ros_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/kenukadc/ros2_ws/install/micro_ros_msgs/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake --install /home/kenukadc/ros2_ws/build/micro_ros_agent

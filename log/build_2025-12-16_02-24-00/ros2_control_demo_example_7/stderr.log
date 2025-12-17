@@ -1,0 +1,9 @@
+[01m[K/home/kenukadc/ros2_ws/src/example_7/reference_generator/send_trajectory.cpp:407:2:[m[K [01;31m[Kerror: [m[Kstray ‘[01m[K#[m[K’ in program
+  407 | }[01;31m[K#[m[Kinclude <kdl/chain.hpp>
+      |  [01;31m[K^[m[K
+[01m[K/home/kenukadc/ros2_ws/src/example_7/reference_generator/send_trajectory.cpp:407:3:[m[K [01;31m[Kerror: [m[K‘[01m[Kinclude[m[K’ does not name a type
+  407 | }#[01;31m[Kinclude[m[K <kdl/chain.hpp>
+      |   [01;31m[K^~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/send_trajectory.dir/build.make:76: CMakeFiles/send_trajectory.dir/reference_generator/send_trajectory.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:139: CMakeFiles/send_trajectory.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

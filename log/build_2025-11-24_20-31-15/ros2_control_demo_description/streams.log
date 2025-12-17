@@ -1,0 +1,71 @@
+[0.031s] Invoking command in '/home/kenukadc/ros2_ws/build/ros2_control_demo_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/kenukadc/ros2_ws/src/ros2_control_demo_description -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/kenukadc/ros2_ws/install/ros2_control_demo_description
+[0.464s] -- The C compiler identification is GNU 11.4.0
+[1.145s] -- The CXX compiler identification is GNU 11.4.0
+[1.570s] -- Detecting C compiler ABI info
+[1.774s] -- Detecting C compiler ABI info - done
+[1.780s] -- Check for working C compiler: /usr/bin/cc - skipped
+[1.781s] -- Detecting C compile features
+[1.782s] -- Detecting C compile features - done
+[1.789s] -- Detecting CXX compiler ABI info
+[1.991s] -- Detecting CXX compiler ABI info - done
+[1.997s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.997s] -- Detecting CXX compile features
+[1.997s] -- Detecting CXX compile features - done
+[2.013s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[2.183s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[2.271s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[2.414s] -- Configuring done
+[2.419s] -- Generating done
+[2.420s] -- Build files have been written to: /home/kenukadc/ros2_ws/build/ros2_control_demo_description
+[2.426s] Invoked command in '/home/kenukadc/ros2_ws/build/ros2_control_demo_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/kenukadc/ros2_ws/src/ros2_control_demo_description -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/kenukadc/ros2_ws/install/ros2_control_demo_description
+[2.428s] Invoking command in '/home/kenukadc/ros2_ws/build/ros2_control_demo_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/kenukadc/ros2_ws/build/ros2_control_demo_description -- -j8 -l8
+[2.472s] Invoked command in '/home/kenukadc/ros2_ws/build/ros2_control_demo_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/kenukadc/ros2_ws/build/ros2_control_demo_description -- -j8 -l8
+[2.485s] Invoking command in '/home/kenukadc/ros2_ws/build/ros2_control_demo_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/kenukadc/ros2_ws/build/ros2_control_demo_description
+[2.491s] -- Install configuration: ""
+[2.492s] -- Execute custom install script
+[2.494s] -- Symlinking: /home/kenukadc/ros2_ws/install/ros2_control_demo_description/share/ros2_control_demo_description/rrbot/urdf/rrbot.materials.xacro
+[2.504s] -- Symlinking: /home/kenukadc/ros2_ws/install/ros2_control_demo_description/share/ros2_control_demo_description/rrbot/urdf/rrbot_description.urdf.xacro
+[2.516s] -- Symlinking: /home/kenukadc/ros2_ws/install/ros2_control_demo_description/share/ros2_control_demo_description/rrbot/rviz/rrbot.rviz
+[2.532s] -- Symlinking: /home/kenukadc/ros2_ws/install/ros2_control_demo_description/share/ros2_control_demo_description/diffbot/urdf/diffbot.materials.xacro
+[2.544s] -- Symlinking: /home/kenukadc/ros2_ws/install/ros2_control_demo_description/share/ros2_control_demo_description/diffbot/urdf/diffbot_description.urdf.xacro
+[2.556s] -- Symlinking: /home/kenukadc/ros2_ws/install/ros2_control_demo_description/share/ros2_control_demo_description/diffbot/rviz/diffbot.rviz
+[2.564s] -- Symlinking: /home/kenukadc/ros2_ws/install/ros2_control_demo_description/share/ros2_control_demo_description/diffbot/rviz/diffbot_view.rviz
+[2.574s] -- Symlinking: /home/kenukadc/ros2_ws/install/ros2_control_demo_description/share/ros2_control_demo_description/carlikebot/urdf/carlikebot.materials.xacro
+[2.584s] -- Symlinking: /home/kenukadc/ros2_ws/install/ros2_control_demo_description/share/ros2_control_demo_description/carlikebot/urdf/carlikebot_description.urdf.xacro
+[2.593s] -- Symlinking: /home/kenukadc/ros2_ws/install/ros2_control_demo_description/share/ros2_control_demo_description/carlikebot/rviz/carlikebot.rviz
+[2.603s] -- Symlinking: /home/kenukadc/ros2_ws/install/ros2_control_demo_description/share/ros2_control_demo_description/carlikebot/rviz/carlikebot_view.rviz
+[2.612s] -- Symlinking: /home/kenukadc/ros2_ws/install/ros2_control_demo_description/share/ros2_control_demo_description/r3bot/urdf/threedofbot_description.urdf.xacro
+[2.623s] -- Symlinking: /home/kenukadc/ros2_ws/install/ros2_control_demo_description/share/ros2_control_demo_description/r6bot/meshes/collision/link_0.stl
+[2.632s] -- Symlinking: /home/kenukadc/ros2_ws/install/ros2_control_demo_description/share/ros2_control_demo_description/r6bot/meshes/collision/link_1.stl
+[2.644s] -- Symlinking: /home/kenukadc/ros2_ws/install/ros2_control_demo_description/share/ros2_control_demo_description/r6bot/meshes/collision/link_2.stl
+[2.656s] -- Symlinking: /home/kenukadc/ros2_ws/install/ros2_control_demo_description/share/ros2_control_demo_description/r6bot/meshes/collision/link_3.stl
+[2.664s] -- Symlinking: /home/kenukadc/ros2_ws/install/ros2_control_demo_description/share/ros2_control_demo_description/r6bot/meshes/collision/link_4.stl
+[2.673s] -- Symlinking: /home/kenukadc/ros2_ws/install/ros2_control_demo_description/share/ros2_control_demo_description/r6bot/meshes/collision/link_5.stl
+[2.681s] -- Symlinking: /home/kenukadc/ros2_ws/install/ros2_control_demo_description/share/ros2_control_demo_description/r6bot/meshes/collision/link_6.stl
+[2.691s] -- Symlinking: /home/kenukadc/ros2_ws/install/ros2_control_demo_description/share/ros2_control_demo_description/r6bot/meshes/visual/link_0.dae
+[2.699s] -- Symlinking: /home/kenukadc/ros2_ws/install/ros2_control_demo_description/share/ros2_control_demo_description/r6bot/meshes/visual/link_1.dae
+[2.709s] -- Symlinking: /home/kenukadc/ros2_ws/install/ros2_control_demo_description/share/ros2_control_demo_description/r6bot/meshes/visual/link_2.dae
+[2.717s] -- Symlinking: /home/kenukadc/ros2_ws/install/ros2_control_demo_description/share/ros2_control_demo_description/r6bot/meshes/visual/link_3.dae
+[2.726s] -- Symlinking: /home/kenukadc/ros2_ws/install/ros2_control_demo_description/share/ros2_control_demo_description/r6bot/meshes/visual/link_4.dae
+[2.735s] -- Symlinking: /home/kenukadc/ros2_ws/install/ros2_control_demo_description/share/ros2_control_demo_description/r6bot/meshes/visual/link_5.dae
+[2.748s] -- Symlinking: /home/kenukadc/ros2_ws/install/ros2_control_demo_description/share/ros2_control_demo_description/r6bot/meshes/visual/link_6.dae
+[2.760s] -- Symlinking: /home/kenukadc/ros2_ws/install/ros2_control_demo_description/share/ros2_control_demo_description/r6bot/srdf/r6bot.srdf
+[2.771s] -- Symlinking: /home/kenukadc/ros2_ws/install/ros2_control_demo_description/share/ros2_control_demo_description/r6bot/urdf/inc/create_link.xacro
+[2.779s] -- Symlinking: /home/kenukadc/ros2_ws/install/ros2_control_demo_description/share/ros2_control_demo_description/r6bot/urdf/r6bot_description.urdf.xacro
+[2.789s] -- Symlinking: /home/kenukadc/ros2_ws/install/ros2_control_demo_description/share/ros2_control_demo_description/r6bot/rviz/view_robot.rviz
+[2.798s] -- Symlinking: /home/kenukadc/ros2_ws/install/ros2_control_demo_description/share/ament_index/resource_index/package_run_dependencies/ros2_control_demo_description
+[2.809s] -- Symlinking: /home/kenukadc/ros2_ws/install/ros2_control_demo_description/share/ament_index/resource_index/parent_prefix_path/ros2_control_demo_description
+[2.818s] -- Symlinking: /home/kenukadc/ros2_ws/install/ros2_control_demo_description/share/ros2_control_demo_description/environment/ament_prefix_path.sh
+[2.826s] -- Symlinking: /home/kenukadc/ros2_ws/install/ros2_control_demo_description/share/ros2_control_demo_description/environment/ament_prefix_path.dsv
+[2.836s] -- Symlinking: /home/kenukadc/ros2_ws/install/ros2_control_demo_description/share/ros2_control_demo_description/environment/path.sh
+[2.852s] -- Symlinking: /home/kenukadc/ros2_ws/install/ros2_control_demo_description/share/ros2_control_demo_description/environment/path.dsv
+[2.863s] -- Symlinking: /home/kenukadc/ros2_ws/install/ros2_control_demo_description/share/ros2_control_demo_description/local_setup.bash
+[2.871s] -- Symlinking: /home/kenukadc/ros2_ws/install/ros2_control_demo_description/share/ros2_control_demo_description/local_setup.sh
+[2.880s] -- Symlinking: /home/kenukadc/ros2_ws/install/ros2_control_demo_description/share/ros2_control_demo_description/local_setup.zsh
+[2.889s] -- Symlinking: /home/kenukadc/ros2_ws/install/ros2_control_demo_description/share/ros2_control_demo_description/local_setup.dsv
+[2.897s] -- Symlinking: /home/kenukadc/ros2_ws/install/ros2_control_demo_description/share/ros2_control_demo_description/package.dsv
+[2.908s] -- Symlinking: /home/kenukadc/ros2_ws/install/ros2_control_demo_description/share/ament_index/resource_index/packages/ros2_control_demo_description
+[2.921s] -- Symlinking: /home/kenukadc/ros2_ws/install/ros2_control_demo_description/share/ros2_control_demo_description/cmake/ros2_control_demo_descriptionConfig.cmake
+[2.929s] -- Symlinking: /home/kenukadc/ros2_ws/install/ros2_control_demo_description/share/ros2_control_demo_description/cmake/ros2_control_demo_descriptionConfig-version.cmake
+[2.941s] -- Symlinking: /home/kenukadc/ros2_ws/install/ros2_control_demo_description/share/ros2_control_demo_description/package.xml
+[2.956s] Invoked command in '/home/kenukadc/ros2_ws/build/ros2_control_demo_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/kenukadc/ros2_ws/build/ros2_control_demo_description

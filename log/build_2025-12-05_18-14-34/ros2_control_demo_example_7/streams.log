@@ -1,0 +1,519 @@
+[0.163s] Invoking command in '/home/kenukadc/ros2_ws/build/ros2_control_demo_example_7': CMAKE_PREFIX_PATH=/home/kenukadc/ros2_ws/install/ros2_control_demo_description:/home/kenukadc/ros2_ws/install/micro_ros_agent:/home/kenukadc/ros2_ws/install/micro_ros_msgs:/home/kenukadc/ros2_ws/install/micro_ros_setup:/home/kenukadc/ros2_ws/install/ros2_control_demos:/home/kenukadc/ros2_ws/install/ros2_control_demo_example_7:/opt/ros/humble /usr/bin/cmake --build /home/kenukadc/ros2_ws/build/ros2_control_demo_example_7 -- -j8 -l8
+[0.504s] [ 20%] [32mBuilding CXX object CMakeFiles/ros2_control_demo_example_7.dir/hardware/r6bot_hardware.cpp.o[0m
+[0.505s] [ 60%] Built target send_trajectory
+[7.887s] In file included from [01m[K/opt/ros/humble/include/class_loader/class_loader/class_loader.hpp:50[m[K,
+[7.887s]                  from [01m[K/opt/ros/humble/include/pluginlib/pluginlib/class_list_macros.hpp:40[m[K,
+[7.887s]                  from [01m[K/home/kenukadc/ros2_ws/src/example_7/hardware/r6bot_hardware.cpp:251[m[K:
+[7.888s] [01m[K/usr/include/console_bridge/console.h:115:31:[m[K [01;31m[Kerror: [m[K‘[01m[Kstring[m[K’ in namespace ‘[01m[Kros2_control_demo_example_7::std[m[K’ does not name a type
+[7.888s]   115 |   virtual void log(const std::[01;31m[Kstring[m[K &text, LogLevel level, const char *filename, int line) = 0;
+[7.888s]       |                               [01;31m[K^~~~~~[m[K
+[7.888s] [01m[K/usr/include/console_bridge/console.h:126:31:[m[K [01;31m[Kerror: [m[K‘[01m[Kstring[m[K’ in namespace ‘[01m[Kros2_control_demo_example_7::std[m[K’ does not name a type
+[7.888s]   126 |   virtual void log(const std::[01;31m[Kstring[m[K &text, LogLevel level, const char *filename, int line);
+[7.888s]       |                               [01;31m[K^~~~~~[m[K
+[7.888s] [01m[K/usr/include/console_bridge/console.h:138:31:[m[K [01;31m[Kerror: [m[K‘[01m[Kstring[m[K’ in namespace ‘[01m[Kros2_control_demo_example_7::std[m[K’ does not name a type
+[7.889s]   138 |   virtual void log(const std::[01;31m[Kstring[m[K &text, LogLevel level, const char *filename, int line);
+[7.889s]       |                               [01;31m[K^~~~~~[m[K
+[7.889s] In file included from [01m[K/opt/ros/humble/include/class_loader/class_loader/class_loader_core.hpp:56[m[K,
+[7.889s]                  from [01m[K/opt/ros/humble/include/class_loader/class_loader/class_loader.hpp:55[m[K,
+[7.889s]                  from [01m[K/opt/ros/humble/include/pluginlib/pluginlib/class_list_macros.hpp:40[m[K,
+[7.889s]                  from [01m[K/home/kenukadc/ros2_ws/src/example_7/hardware/r6bot_hardware.cpp:251[m[K:
+[7.889s] [01m[K/opt/ros/humble/include/class_loader/class_loader/exceptions.hpp:48:1:[m[K [01;31m[Kerror: [m[Kexpected class-name before ‘[01m[K{[m[K’ token
+[7.889s]    48 | [01;31m[K{[m[K
+[7.890s]       | [01;31m[K^[m[K
+[7.890s] [01m[K/opt/ros/humble/include/class_loader/class_loader/exceptions.hpp:50:51:[m[K [01;31m[Kerror: [m[K‘[01m[Kstring[m[K’ in namespace ‘[01m[Kros2_control_demo_example_7::std[m[K’ does not name a type
+[7.890s]    50 |   explicit inline ClassLoaderException(const std::[01;31m[Kstring[m[K & error_desc)
+[7.890s]       |                                                   [01;31m[K^~~~~~[m[K
+[7.890s] [01m[K/opt/ros/humble/include/class_loader/class_loader/exceptions.hpp:[m[K In constructor ‘[01m[Kros2_control_demo_example_7::class_loader::ClassLoaderException::ClassLoaderException(const int&)[m[K’:
+[7.891s] [01m[K/opt/ros/humble/include/class_loader/class_loader/exceptions.hpp:51:23:[m[K [01;31m[Kerror: [m[Kexpected class-name before ‘[01m[K([m[K’ token
+[7.891s]    51 |   : std::runtime_error[01;31m[K([m[Kerror_desc)
+[7.891s]       |                       [01;31m[K^[m[K
+[7.891s] [01m[K/opt/ros/humble/include/class_loader/class_loader/exceptions.hpp:51:23:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K{[m[K’ before ‘[01m[K([m[K’ token
+[7.891s] [01m[K/opt/ros/humble/include/class_loader/class_loader/exceptions.hpp:[m[K At global scope:
+[7.891s] [01m[K/opt/ros/humble/include/class_loader/class_loader/exceptions.hpp:62:51:[m[K [01;31m[Kerror: [m[K‘[01m[Kstring[m[K’ in namespace ‘[01m[Kros2_control_demo_example_7::std[m[K’ does not name a type
+[7.892s]    62 |   explicit inline LibraryLoadException(const std::[01;31m[Kstring[m[K & error_desc)
+[7.892s]       |                                                   [01;31m[K^~~~~~[m[K
+[7.892s] [01m[K/opt/ros/humble/include/class_loader/class_loader/exceptions.hpp:74:53:[m[K [01;31m[Kerror: [m[K‘[01m[Kstring[m[K’ in namespace ‘[01m[Kros2_control_demo_example_7::std[m[K’ does not name a type
+[7.892s]    74 |   explicit inline LibraryUnloadException(const std::[01;31m[Kstring[m[K & error_desc)
+[7.892s]       |                                                     [01;31m[K^~~~~~[m[K
+[7.892s] [01m[K/opt/ros/humble/include/class_loader/class_loader/exceptions.hpp:86:51:[m[K [01;31m[Kerror: [m[K‘[01m[Kstring[m[K’ in namespace ‘[01m[Kros2_control_demo_example_7::std[m[K’ does not name a type
+[7.892s]    86 |   explicit inline CreateClassException(const std::[01;31m[Kstring[m[K & error_desc)
+[7.892s]       |                                                   [01;31m[K^~~~~~[m[K
+[7.892s] [01m[K/opt/ros/humble/include/class_loader/class_loader/exceptions.hpp:99:59:[m[K [01;31m[Kerror: [m[K‘[01m[Kstring[m[K’ in namespace ‘[01m[Kros2_control_demo_example_7::std[m[K’ does not name a type
+[7.893s]    99 |   explicit inline NoClassLoaderExistsException(const std::[01;31m[Kstring[m[K & error_desc)
+[7.893s]       |                                                           [01;31m[K^~~~~~[m[K
+[7.893s] In file included from [01m[K/opt/ros/humble/include/class_loader/class_loader/class_loader_core.hpp:57[m[K,
+[7.893s]                  from [01m[K/opt/ros/humble/include/class_loader/class_loader/class_loader.hpp:55[m[K,
+[7.893s]                  from [01m[K/opt/ros/humble/include/pluginlib/pluginlib/class_list_macros.hpp:40[m[K,
+[7.893s]                  from [01m[K/home/kenukadc/ros2_ws/src/example_7/hardware/r6bot_hardware.cpp:251[m[K:
+[7.893s] [01m[K/opt/ros/humble/include/class_loader/class_loader/meta_object.hpp:64:16:[m[K [01;31m[Kerror: [m[K‘[01m[Kstring[m[K’ in namespace ‘[01m[Kros2_control_demo_example_7::std[m[K’ does not name a type
+[7.893s]    64 |     const std::[01;31m[Kstring[m[K & class_name,
+[7.893s]       |                [01;31m[K^~~~~~[m[K
+[7.893s] [01m[K/opt/ros/humble/include/class_loader/class_loader/meta_object.hpp:65:16:[m[K [01;31m[Kerror: [m[K‘[01m[Kstring[m[K’ in namespace ‘[01m[Kros2_control_demo_example_7::std[m[K’ does not name a type
+[7.893s]    65 |     const std::[01;31m[Kstring[m[K & base_class_name,
+[7.893s]       |                [01;31m[K^~~~~~[m[K
+[7.893s] [01m[K/opt/ros/humble/include/class_loader/class_loader/meta_object.hpp:66:16:[m[K [01;31m[Kerror: [m[K‘[01m[Kstring[m[K’ in namespace ‘[01m[Kros2_control_demo_example_7::std[m[K’ does not name a type
+[7.894s]    66 |     const std::[01;31m[Kstring[m[K & typeid_base_class_name = "UNSET");
+[7.894s]       |                [01;31m[K^~~~~~[m[K
+[7.894s] [01m[K/opt/ros/humble/include/class_loader/class_loader/meta_object.hpp:79:14:[m[K [01;31m[Kerror: [m[K‘[01m[Kstring[m[K’ in namespace ‘[01m[Kros2_control_demo_example_7::std[m[K’ does not name a type
+[7.894s]    79 |   const std::[01;31m[Kstring[m[K & className() const;
+[7.894s]       |              [01;31m[K^~~~~~[m[K
+[7.894s] [01m[K/opt/ros/humble/include/class_loader/class_loader/meta_object.hpp:84:14:[m[K [01;31m[Kerror: [m[K‘[01m[Kstring[m[K’ in namespace ‘[01m[Kros2_control_demo_example_7::std[m[K’ does not name a type
+[7.894s]    84 |   const std::[01;31m[Kstring[m[K & baseClassName() const;
+[7.894s]       |              [01;31m[K^~~~~~[m[K
+[7.894s] [01m[K/opt/ros/humble/include/class_loader/class_loader/meta_object.hpp:88:14:[m[K [01;31m[Kerror: [m[K‘[01m[Kstring[m[K’ in namespace ‘[01m[Kros2_control_demo_example_7::std[m[K’ does not name a type
+[7.894s]    88 |   const std::[01;31m[Kstring[m[K & typeidBaseClassName() const;
+[7.894s]       |              [01;31m[K^~~~~~[m[K
+[7.894s] [01m[K/opt/ros/humble/include/class_loader/class_loader/meta_object.hpp:95:14:[m[K [01;31m[Kerror: [m[K‘[01m[Kstring[m[K’ in namespace ‘[01m[Kros2_control_demo_example_7::std[m[K’ does not name a type
+[7.894s]    95 |   const std::[01;31m[Kstring[m[K & getAssociatedLibraryPath() const;
+[7.895s]       |              [01;31m[K^~~~~~[m[K
+[7.895s] [01m[K/opt/ros/humble/include/class_loader/class_loader/meta_object.hpp:100:44:[m[K [01;31m[Kerror: [m[K‘[01m[Kstring[m[K’ in namespace ‘[01m[Kros2_control_demo_example_7::std[m[K’ does not name a type
+[7.895s]   100 |   void setAssociatedLibraryPath(const std::[01;31m[Kstring[m[K & library_path);
+[7.895s]       |                                            [01;31m[K^~~~~~[m[K
+[7.895s] [01m[K/opt/ros/humble/include/class_loader/class_loader/meta_object.hpp:66:50:[m[K [01;31m[Kerror: [m[Kinvalid conversion from ‘[01m[Kconst char*[m[K’ to ‘[01m[Kint[m[K’ [[01;31m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-fpermissive-fpermissive]8;;[m[K]
+[7.895s]    66 |     const std::string & typeid_base_class_name = [01;31m[K"UNSET"[m[K);
+[7.895s]       |                                                  [01;31m[K^~~~~~~[m[K
+[7.896s]       |                                                  [01;31m[K|[m[K
+[7.896s]       |                                                  [01;31m[Kconst char*[m[K
+[7.896s] [01m[K/opt/ros/humble/include/class_loader/class_loader/meta_object.hpp:171:33:[m[K [01;31m[Kerror: [m[K‘[01m[Kstring[m[K’ in namespace ‘[01m[Kros2_control_demo_example_7::std[m[K’ does not name a type
+[7.896s]   171 |   AbstractMetaObject(const std::[01;31m[Kstring[m[K & class_name, const std::string & base_class_name)
+[7.896s]       |                                 [01;31m[K^~~~~~[m[K
+[7.897s] [01m[K/opt/ros/humble/include/class_loader/class_loader/meta_object.hpp:171:65:[m[K [01;31m[Kerror: [m[K‘[01m[Kstring[m[K’ in namespace ‘[01m[Kros2_control_demo_example_7::std[m[K’ does not name a type
+[7.897s]   171 |   AbstractMetaObject(const std::string & class_name, const std::[01;31m[Kstring[m[K & base_class_name)
+[7.897s]       |                                                                 [01;31m[K^~~~~~[m[K
+[7.897s] [01m[K/opt/ros/humble/include/class_loader/class_loader/meta_object.hpp:205:25:[m[K [01;31m[Kerror: [m[K‘[01m[Kstring[m[K’ in namespace ‘[01m[Kros2_control_demo_example_7::std[m[K’ does not name a type
+[7.897s]   205 |   MetaObject(const std::[01;31m[Kstring[m[K & class_name, const std::string & base_class_name)
+[7.897s]       |                         [01;31m[K^~~~~~[m[K
+[7.897s] [01m[K/opt/ros/humble/include/class_loader/class_loader/meta_object.hpp:205:57:[m[K [01;31m[Kerror: [m[K‘[01m[Kstring[m[K’ in namespace ‘[01m[Kros2_control_demo_example_7::std[m[K’ does not name a type
+[7.897s]   205 |   MetaObject(const std::string & class_name, const std::[01;31m[Kstring[m[K & base_class_name)
+[7.897s]       |                                                         [01;31m[K^~~~~~[m[K
+[7.897s] In file included from [01m[K/opt/ros/humble/include/class_loader/class_loader/class_loader.hpp:55[m[K,
+[7.898s]                  from [01m[K/opt/ros/humble/include/pluginlib/pluginlib/class_list_macros.hpp:40[m[K,
+[7.898s]                  from [01m[K/home/kenukadc/ros2_ws/src/example_7/hardware/r6bot_hardware.cpp:251[m[K:
+[7.898s] [01m[K/opt/ros/humble/include/class_loader/class_loader/class_loader_core.hpp:76:14:[m[K [01;31m[Kerror: [m[K‘[01m[Kstring[m[K’ in namespace ‘[01m[Kros2_control_demo_example_7::std[m[K’ does not name a type
+[7.898s]    76 | typedef std::[01;31m[Kstring[m[K LibraryPath;
+[7.898s]       |              [01;31m[K^~~~~~[m[K
+[7.898s] [01m[K/opt/ros/humble/include/class_loader/class_loader/class_loader_core.hpp:77:14:[m[K [01;31m[Kerror: [m[K‘[01m[Kstring[m[K’ in namespace ‘[01m[Kros2_control_demo_example_7::std[m[K’ does not name a type
+[7.899s]    77 | typedef std::[01;31m[Kstring[m[K ClassName;
+[7.899s]       |              [01;31m[K^~~~~~[m[K
+[7.899s] [01m[K/opt/ros/humble/include/class_loader/class_loader/class_loader_core.hpp:78:14:[m[K [01;31m[Kerror: [m[K‘[01m[Kstring[m[K’ in namespace ‘[01m[Kros2_control_demo_example_7::std[m[K’ does not name a type
+[7.899s]    78 | typedef std::[01;31m[Kstring[m[K BaseClassName;
+[7.899s]       |              [01;31m[K^~~~~~[m[K
+[7.899s] [01m[K/opt/ros/humble/include/class_loader/class_loader/class_loader_core.hpp:79:14:[m[K [01;31m[Kerror: [m[K‘[01m[Kmap[m[K’ in namespace ‘[01m[Kros2_control_demo_example_7::std[m[K’ does not name a template type
+[7.900s]    79 | typedef std::[01;31m[Kmap[m[K<ClassName, impl::AbstractMetaObjectBase *> FactoryMap;
+[7.900s]       |              [01;31m[K^~~[m[K
+[7.900s] [01m[K/opt/ros/humble/include/class_loader/class_loader/class_loader_core.hpp:80:14:[m[K [01;31m[Kerror: [m[K‘[01m[Kmap[m[K’ in namespace ‘[01m[Kros2_control_demo_example_7::std[m[K’ does not name a template type
+[7.900s]    80 | typedef std::[01;31m[Kmap[m[K<BaseClassName, FactoryMap> BaseToFactoryMapMap;
+[7.900s]       |              [01;31m[K^~~[m[K
+[7.900s] [01m[K/opt/ros/humble/include/class_loader/class_loader/class_loader_core.hpp:81:14:[m[K [01;31m[Kerror: [m[K‘[01m[Kpair[m[K’ in namespace ‘[01m[Kros2_control_demo_example_7::std[m[K’ does not name a template type
+[7.900s]    81 | typedef std::[01;31m[Kpair[m[K<LibraryPath, std::shared_ptr<rcpputils::SharedLibrary>> LibraryPair;
+[7.900s]       |              [01;31m[K^~~~[m[K
+[7.900s] [01m[K/opt/ros/humble/include/class_loader/class_loader/class_loader_core.hpp:82:14:[m[K [01;31m[Kerror: [m[K‘[01m[Kvector[m[K’ in namespace ‘[01m[Kros2_control_demo_example_7::std[m[K’ does not name a template type
+[7.900s]    82 | typedef std::[01;31m[Kvector[m[K<LibraryPair> LibraryVector;
+[7.901s]       |              [01;31m[K^~~~~~[m[K
+[7.901s] [01m[K/opt/ros/humble/include/class_loader/class_loader/class_loader_core.hpp:83:14:[m[K [01;31m[Kerror: [m[K‘[01m[Kvector[m[K’ in namespace ‘[01m[Kros2_control_demo_example_7::std[m[K’ does not name a template type
+[7.901s]    83 | typedef std::[01;31m[Kvector[m[K<AbstractMetaObjectBase *> MetaObjectVector;
+[7.901s]       |              [01;31m[K^~~~~~[m[K
+[7.901s] [01m[K/opt/ros/humble/include/class_loader/class_loader/class_loader_core.hpp:100:1:[m[K [01;31m[Kerror: [m[K‘[01m[KBaseToFactoryMapMap[m[K’ does not name a type
+[7.902s]   100 | [01;31m[KBaseToFactoryMapMap[m[K & getGlobalPluginBaseToFactoryMapMap();
+[7.902s]       | [01;31m[K^~~~~~~~~~~~~~~~~~~[m[K
+[7.902s] [01m[K/opt/ros/humble/include/class_loader/class_loader/class_loader_core.hpp:109:1:[m[K [01;31m[Kerror: [m[K‘[01m[KLibraryVector[m[K’ does not name a type
+[7.902s]   109 | [01;31m[KLibraryVector[m[K & getLoadedLibraryVector();
+[7.902s]       | [01;31m[K^~~~~~~~~~~~~[m[K
+[7.902s] [01m[K/opt/ros/humble/include/class_loader/class_loader/class_loader_core.hpp:118:6:[m[K [01;31m[Kerror: [m[K‘[01m[Kstring[m[K’ in namespace ‘[01m[Kros2_control_demo_example_7::std[m[K’ does not name a type
+[7.902s]   118 | std::[01;31m[Kstring[m[K getCurrentlyLoadingLibraryName();
+[7.902s]       |      [01;31m[K^~~~~~[m[K
+[7.902s] [01m[K/opt/ros/humble/include/class_loader/class_loader/class_loader_core.hpp:126:48:[m[K [01;31m[Kerror: [m[K‘[01m[Kstring[m[K’ in namespace ‘[01m[Kros2_control_demo_example_7::std[m[K’ does not name a type
+[7.902s]   126 | void setCurrentlyLoadingLibraryName(const std::[01;31m[Kstring[m[K & library_name);
+[7.902s]       |                                                [01;31m[K^~~~~~[m[K
+[7.905s] [01m[K/opt/ros/humble/include/class_loader/class_loader/class_loader_core.hpp:154:1:[m[K [01;31m[Kerror: [m[K‘[01m[KFactoryMap[m[K’ does not name a type
+[7.905s]   154 | [01;31m[KFactoryMap[m[K & getFactoryMapForBaseClass(const std::string & typeid_base_class_name);
+[7.905s]       | [01;31m[K^~~~~~~~~~[m[K
+[7.906s] [01m[K/opt/ros/humble/include/class_loader/class_loader/class_loader_core.hpp:162:1:[m[K [01;31m[Kerror: [m[K‘[01m[KFactoryMap[m[K’ does not name a type
+[7.907s]   162 | [01;31m[KFactoryMap[m[K & getFactoryMapForBaseClass()
+[7.907s]       | [01;31m[K^~~~~~~~~~[m[K
+[7.907s] [01m[K/opt/ros/humble/include/class_loader/class_loader/class_loader_core.hpp:176:6:[m[K [01;31m[Kerror: [m[K‘[01m[Krecursive_mutex[m[K’ in namespace ‘[01m[Kros2_control_demo_example_7::std[m[K’ does not name a type
+[7.908s]   176 | std::[01;31m[Krecursive_mutex[m[K & getLoadedLibraryVectorMutex();
+[7.908s]       |      [01;31m[K^~~~~~~~~~~~~~~[m[K
+[7.908s] [01m[K/opt/ros/humble/include/class_loader/class_loader/class_loader_core.hpp:178:6:[m[K [01;31m[Kerror: [m[K‘[01m[Krecursive_mutex[m[K’ in namespace ‘[01m[Kros2_control_demo_example_7::std[m[K’ does not name a type
+[7.908s]   178 | std::[01;31m[Krecursive_mutex[m[K & getPluginBaseToFactoryMapMapMutex();
+[7.908s]       |      [01;31m[K^~~~~~~~~~~~~~~[m[K
+[7.908s] [01m[K/opt/ros/humble/include/class_loader/class_loader/class_loader_core.hpp:210:32:[m[K [01;31m[Kerror: [m[K‘[01m[Kstring[m[K’ in namespace ‘[01m[Kros2_control_demo_example_7::std[m[K’ does not name a type
+[7.908s]   210 | void registerPlugin(const std::[01;31m[Kstring[m[K & class_name, const std::string & base_class_name)
+[7.908s]       |                                [01;31m[K^~~~~~[m[K
+[7.908s] [01m[K/opt/ros/humble/include/class_loader/class_loader/class_loader_core.hpp:210:64:[m[K [01;31m[Kerror: [m[K‘[01m[Kstring[m[K’ in namespace ‘[01m[Kros2_control_demo_example_7::std[m[K’ does not name a type
+[7.908s]   210 | void registerPlugin(const std::string & class_name, const std::[01;31m[Kstring[m[K & base_class_name)
+[7.908s]       |                                                                [01;31m[K^~~~~~[m[K
+[7.908s] In file included from [01m[K/opt/ros/humble/include/class_loader/class_loader/class_loader.hpp:50[m[K,
+[7.908s]                  from [01m[K/opt/ros/humble/include/pluginlib/pluginlib/class_list_macros.hpp:40[m[K,
+[7.908s]                  from [01m[K/home/kenukadc/ros2_ws/src/example_7/hardware/r6bot_hardware.cpp:251[m[K:
+[7.908s] [01m[K/opt/ros/humble/include/class_loader/class_loader/class_loader_core.hpp:[m[K In function ‘[01m[Kvoid ros2_control_demo_example_7::class_loader::impl::registerPlugin(const int&, const int&)[m[K’:
+[7.909s] [01m[K/opt/ros/humble/include/class_loader/class_loader/class_loader_core.hpp:215:3:[m[K [01;31m[Kerror: [m[Krequest for member ‘[01m[Kc_str[m[K’ in ‘[01m[Kclass_name[m[K’, which is of non-class type ‘[01m[Kconst int[m[K’
+[7.909s]   215 |   [01;31m[KCONSOLE_BRIDGE_logDebug[m[K(
+[7.909s]       |   [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~[m[K
+[7.909s] [01m[K/opt/ros/humble/include/class_loader/class_loader/class_loader_core.hpp:215:3:[m[K [01;31m[Kerror: [m[Kthere are no arguments to ‘[01m[KgetCurrentlyLoadingLibraryName[m[K’ that depend on a template parameter, so a declaration of ‘[01m[KgetCurrentlyLoadingLibraryName[m[K’ must be available [[01;31m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-fpermissive-fpermissive]8;;[m[K]
+[7.909s]   215 |   [01;31m[KCONSOLE_BRIDGE_logDebug[m[K(
+[7.909s]       |   [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~[m[K
+[7.909s] [01m[K/opt/ros/humble/include/class_loader/class_loader/class_loader_core.hpp:215:3:[m[K [01;36m[Knote: [m[K(if you use ‘[01m[K-fpermissive[m[K’, G++ will accept your code, but allowing the use of an undeclared name is deprecated)
+[7.909s] In file included from [01m[K/opt/ros/humble/include/class_loader/class_loader/class_loader.hpp:55[m[K,
+[7.909s]                  from [01m[K/opt/ros/humble/include/pluginlib/pluginlib/class_list_macros.hpp:40[m[K,
+[7.909s]                  from [01m[K/home/kenukadc/ros2_ws/src/example_7/hardware/r6bot_hardware.cpp:251[m[K:
+[7.909s] [01m[K/opt/ros/humble/include/class_loader/class_loader/class_loader_core.hpp:246:41:[m[K [01;31m[Kerror: [m[Kthere are no arguments to ‘[01m[KgetCurrentlyLoadingLibraryName[m[K’ that depend on a template parameter, so a declaration of ‘[01m[KgetCurrentlyLoadingLibraryName[m[K’ must be available [[01;31m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-fpermissive-fpermissive]8;;[m[K]
+[7.909s]   246 |   new_factory->setAssociatedLibraryPath([01;31m[KgetCurrentlyLoadingLibraryName[m[K());
+[7.910s]       |                                         [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[7.910s] [01m[K/opt/ros/humble/include/class_loader/class_loader/class_loader_core.hpp:250:3:[m[K [01;31m[Kerror: [m[Kthere are no arguments to ‘[01m[KgetPluginBaseToFactoryMapMapMutex[m[K’ that depend on a template parameter, so a declaration of ‘[01m[KgetPluginBaseToFactoryMapMapMutex[m[K’ must be available [[01;31m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-fpermissive-fpermissive]8;;[m[K]
+[7.910s]   250 |   [01;31m[KgetPluginBaseToFactoryMapMapMutex[m[K().lock();
+[7.910s]       |   [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[7.913s] [01m[K/opt/ros/humble/include/class_loader/class_loader/class_loader_core.hpp:251:3:[m[K [01;31m[Kerror: [m[K‘[01m[KFactoryMap[m[K’ was not declared in this scope
+[7.913s]   251 |   [01;31m[KFactoryMap[m[K & factoryMap = getFactoryMapForBaseClass<Base>();
+[7.913s]       |   [01;31m[K^~~~~~~~~~[m[K
+[7.918s] [01m[K/opt/ros/humble/include/class_loader/class_loader/class_loader_core.hpp:251:16:[m[K [01;31m[Kerror: [m[K‘[01m[KfactoryMap[m[K’ was not declared in this scope
+[7.918s]   251 |   FactoryMap & [01;31m[KfactoryMap[m[K = getFactoryMapForBaseClass<Base>();
+[7.918s]       |                [01;31m[K^~~~~~~~~~[m[K
+[7.927s] [01m[K/opt/ros/humble/include/class_loader/class_loader/class_loader_core.hpp:251:29:[m[K [01;31m[Kerror: [m[K‘[01m[KgetFactoryMapForBaseClass[m[K’ was not declared in this scope
+[7.927s]   251 |   FactoryMap & factoryMap = [01;31m[KgetFactoryMapForBaseClass[m[K<Base>();
+[7.928s]       |                             [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[7.928s] [01m[K/opt/ros/humble/include/class_loader/class_loader/class_loader_core.hpp:251:59:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[K>[m[K’ token
+[7.928s]   251 |   FactoryMap & factoryMap = getFactoryMapForBaseClass<Base[01;31m[K>[m[K();
+[7.928s]       |                                                           [01;31m[K^[m[K
+[7.928s] [01m[K/opt/ros/humble/include/class_loader/class_loader/class_loader_core.hpp:251:61:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[K)[m[K’ token
+[7.928s]   251 |   FactoryMap & factoryMap = getFactoryMapForBaseClass<Base>([01;31m[K)[m[K;
+[7.928s]       |                                                             [01;31m[K^[m[K
+[7.928s] In file included from [01m[K/opt/ros/humble/include/class_loader/class_loader/class_loader.hpp:50[m[K,
+[7.929s]                  from [01m[K/opt/ros/humble/include/pluginlib/pluginlib/class_list_macros.hpp:40[m[K,
+[7.929s]                  from [01m[K/home/kenukadc/ros2_ws/src/example_7/hardware/r6bot_hardware.cpp:251[m[K:
+[7.929s] [01m[K/opt/ros/humble/include/class_loader/class_loader/class_loader_core.hpp:253:5:[m[K [01;31m[Kerror: [m[Krequest for member ‘[01m[Kc_str[m[K’ in ‘[01m[Kclass_name[m[K’, which is of non-class type ‘[01m[Kconst int[m[K’
+[7.929s]   253 |     [01;31m[KCONSOLE_BRIDGE_logWarn[m[K(
+[7.929s]       |     [01;31m[K^~~~~~~~~~~~~~~~~~~~~~[m[K
+[7.929s] In file included from [01m[K/opt/ros/humble/include/class_loader/class_loader/class_loader.hpp:55[m[K,
+[7.929s]                  from [01m[K/opt/ros/humble/include/pluginlib/pluginlib/class_list_macros.hpp:40[m[K,
+[7.929s]                  from [01m[K/home/kenukadc/ros2_ws/src/example_7/hardware/r6bot_hardware.cpp:251[m[K:
+[7.929s] [01m[K/opt/ros/humble/include/class_loader/class_loader/class_loader_core.hpp:264:3:[m[K [01;31m[Kerror: [m[Kthere are no arguments to ‘[01m[KgetPluginBaseToFactoryMapMapMutex[m[K’ that depend on a template parameter, so a declaration of ‘[01m[KgetPluginBaseToFactoryMapMapMutex[m[K’ must be available [[01;31m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-fpermissive-fpermissive]8;;[m[K]
+[7.929s]   264 |   [01;31m[KgetPluginBaseToFactoryMapMapMutex[m[K().unlock();
+[7.929s]       |   [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[7.929s] In file included from [01m[K/opt/ros/humble/include/class_loader/class_loader/class_loader.hpp:50[m[K,
+[7.930s]                  from [01m[K/opt/ros/humble/include/pluginlib/pluginlib/class_list_macros.hpp:40[m[K,
+[7.930s]                  from [01m[K/home/kenukadc/ros2_ws/src/example_7/hardware/r6bot_hardware.cpp:251[m[K:
+[7.930s] [01m[K/opt/ros/humble/include/class_loader/class_loader/class_loader_core.hpp:266:3:[m[K [01;31m[Kerror: [m[Krequest for member ‘[01m[Kc_str[m[K’ in ‘[01m[Kclass_name[m[K’, which is of non-class type ‘[01m[Kconst int[m[K’
+[7.930s]   266 |   [01;31m[KCONSOLE_BRIDGE_logDebug[m[K(
+[7.930s]       |   [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~[m[K
+[7.930s] In file included from [01m[K/opt/ros/humble/include/class_loader/class_loader/class_loader.hpp:55[m[K,
+[7.930s]                  from [01m[K/opt/ros/humble/include/pluginlib/pluginlib/class_list_macros.hpp:40[m[K,
+[7.930s]                  from [01m[K/home/kenukadc/ros2_ws/src/example_7/hardware/r6bot_hardware.cpp:251[m[K:
+[7.930s] [01m[K/opt/ros/humble/include/class_loader/class_loader/class_loader_core.hpp:[m[K At global scope:
+[7.930s] [01m[K/opt/ros/humble/include/class_loader/class_loader/class_loader_core.hpp:281:34:[m[K [01;31m[Kerror: [m[K‘[01m[Kstring[m[K’ in namespace ‘[01m[Kros2_control_demo_example_7::std[m[K’ does not name a type
+[7.931s]   281 | Base * createInstance(const std::[01;31m[Kstring[m[K & derived_class_name, ClassLoader * loader)
+[7.931s]       |                                  [01;31m[K^~~~~~[m[K
+[7.931s] [01m[K/opt/ros/humble/include/class_loader/class_loader/class_loader_core.hpp:[m[K In function ‘[01m[KBase* ros2_control_demo_example_7::class_loader::impl::createInstance(const int&, ros2_control_demo_example_7::class_loader::ClassLoader*)[m[K’:
+[7.931s] [01m[K/opt/ros/humble/include/class_loader/class_loader/class_loader_core.hpp:285:3:[m[K [01;31m[Kerror: [m[Kthere are no arguments to ‘[01m[KgetPluginBaseToFactoryMapMapMutex[m[K’ that depend on a template parameter, so a declaration of ‘[01m[KgetPluginBaseToFactoryMapMapMutex[m[K’ must be available [[01;31m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-fpermissive-fpermissive]8;;[m[K]
+[7.931s]   285 |   [01;31m[KgetPluginBaseToFactoryMapMapMutex[m[K().lock();
+[7.931s]       |   [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[7.932s] [01m[K/opt/ros/humble/include/class_loader/class_loader/class_loader_core.hpp:286:3:[m[K [01;31m[Kerror: [m[K‘[01m[KFactoryMap[m[K’ was not declared in this scope; did you mean ‘[01m[Kfactory[m[K’?
+[7.932s]   286 |   [01;31m[KFactoryMap[m[K & factoryMap = getFactoryMapForBaseClass<Base>();
+[7.932s]       |   [01;31m[K^~~~~~~~~~[m[K
+[7.932s]       |   [32m[Kfactory[m[K
+[7.937s] [01m[K/opt/ros/humble/include/class_loader/class_loader/class_loader_core.hpp:286:16:[m[K [01;31m[Kerror: [m[K‘[01m[KfactoryMap[m[K’ was not declared in this scope; did you mean ‘[01m[Kfactory[m[K’?
+[7.937s]   286 |   FactoryMap & [01;31m[KfactoryMap[m[K = getFactoryMapForBaseClass<Base>();
+[7.937s]       |                [01;31m[K^~~~~~~~~~[m[K
+[7.937s]       |                [32m[Kfactory[m[K
+[7.946s] [01m[K/opt/ros/humble/include/class_loader/class_loader/class_loader_core.hpp:286:29:[m[K [01;31m[Kerror: [m[K‘[01m[KgetFactoryMapForBaseClass[m[K’ was not declared in this scope
+[7.946s]   286 |   FactoryMap & factoryMap = [01;31m[KgetFactoryMapForBaseClass[m[K<Base>();
+[7.947s]       |                             [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[7.947s] [01m[K/opt/ros/humble/include/class_loader/class_loader/class_loader_core.hpp:286:59:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[K>[m[K’ token
+[7.947s]   286 |   FactoryMap & factoryMap = getFactoryMapForBaseClass<Base[01;31m[K>[m[K();
+[7.947s]       |                                                           [01;31m[K^[m[K
+[7.947s] [01m[K/opt/ros/humble/include/class_loader/class_loader/class_loader_core.hpp:286:61:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[K)[m[K’ token
+[7.947s]   286 |   FactoryMap & factoryMap = getFactoryMapForBaseClass<Base>([01;31m[K)[m[K;
+[7.947s]       |                                                             [01;31m[K^[m[K
+[7.947s] In file included from [01m[K/opt/ros/humble/include/class_loader/class_loader/class_loader.hpp:50[m[K,
+[7.947s]                  from [01m[K/opt/ros/humble/include/pluginlib/pluginlib/class_list_macros.hpp:40[m[K,
+[7.947s]                  from [01m[K/home/kenukadc/ros2_ws/src/example_7/hardware/r6bot_hardware.cpp:251[m[K:
+[7.948s] [01m[K/opt/ros/humble/include/class_loader/class_loader/class_loader_core.hpp:290:5:[m[K [01;31m[Kerror: [m[Krequest for member ‘[01m[Kc_str[m[K’ in ‘[01m[Kderived_class_name[m[K’, which is of non-class type ‘[01m[Kconst int[m[K’
+[7.948s]   290 |     [01;31m[KCONSOLE_BRIDGE_logError[m[K(
+[7.948s]       |     [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~[m[K
+[7.948s] In file included from [01m[K/opt/ros/humble/include/class_loader/class_loader/class_loader.hpp:55[m[K,
+[7.948s]                  from [01m[K/opt/ros/humble/include/pluginlib/pluginlib/class_list_macros.hpp:40[m[K,
+[7.948s]                  from [01m[K/home/kenukadc/ros2_ws/src/example_7/hardware/r6bot_hardware.cpp:251[m[K:
+[7.948s] [01m[K/opt/ros/humble/include/class_loader/class_loader/class_loader_core.hpp:293:3:[m[K [01;31m[Kerror: [m[Kthere are no arguments to ‘[01m[KgetPluginBaseToFactoryMapMapMutex[m[K’ that depend on a template parameter, so a declaration of ‘[01m[KgetPluginBaseToFactoryMapMapMutex[m[K’ must be available [[01;31m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-fpermissive-fpermissive]8;;[m[K]
+[7.948s]   293 |   [01;31m[KgetPluginBaseToFactoryMapMapMutex[m[K().unlock();
+[7.948s]       |   [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[7.948s] [01m[K/opt/ros/humble/include/class_loader/class_loader/class_loader_core.hpp:[m[K At global scope:
+[7.948s] [01m[K/opt/ros/humble/include/class_loader/class_loader/class_loader_core.hpp:336:6:[m[K [01;31m[Kerror: [m[K‘[01m[Kvector[m[K’ in namespace ‘[01m[Kros2_control_demo_example_7::std[m[K’ does not name a template type
+[7.948s]   336 | std::[01;31m[Kvector[m[K<std::string> getAvailableClasses(const ClassLoader * loader)
+[7.948s]       |      [01;31m[K^~~~~~[m[K
+[7.948s] [01m[K/opt/ros/humble/include/class_loader/class_loader/class_loader_core.hpp:367:6:[m[K [01;31m[Kerror: [m[K‘[01m[Kvector[m[K’ in namespace ‘[01m[Kros2_control_demo_example_7::std[m[K’ does not name a template type
+[7.948s]   367 | std::[01;31m[Kvector[m[K<std::string> getAllLibrariesUsedByClassLoader(const ClassLoader * loader);
+[7.948s]       |      [01;31m[K^~~~~~[m[K
+[7.948s] [01m[K/opt/ros/humble/include/class_loader/class_loader/class_loader_core.hpp:378:33:[m[K [01;31m[Kerror: [m[K‘[01m[Kstring[m[K’ in namespace ‘[01m[Kros2_control_demo_example_7::std[m[K’ does not name a type
+[7.948s]   378 | bool isLibraryLoaded(const std::[01;31m[Kstring[m[K & library_path, const ClassLoader * loader);
+[7.948s]       |                                 [01;31m[K^~~~~~[m[K
+[7.949s] [01m[K/opt/ros/humble/include/class_loader/class_loader/class_loader_core.hpp:387:42:[m[K [01;31m[Kerror: [m[K‘[01m[Kstring[m[K’ in namespace ‘[01m[Kros2_control_demo_example_7::std[m[K’ does not name a type
+[7.949s]   387 | bool isLibraryLoadedByAnybody(const std::[01;31m[Kstring[m[K & library_path);
+[7.949s]       |                                          [01;31m[K^~~~~~[m[K
+[7.949s] [01m[K/opt/ros/humble/include/class_loader/class_loader/class_loader_core.hpp:397:29:[m[K [01;31m[Kerror: [m[K‘[01m[Kstring[m[K’ in namespace ‘[01m[Kros2_control_demo_example_7::std[m[K’ does not name a type
+[7.949s]   397 | void loadLibrary(const std::[01;31m[Kstring[m[K & library_path, ClassLoader * loader);
+[7.949s]       |                             [01;31m[K^~~~~~[m[K
+[7.949s] [01m[K/opt/ros/humble/include/class_loader/class_loader/class_loader_core.hpp:407:31:[m[K [01;31m[Kerror: [m[K‘[01m[Kstring[m[K’ in namespace ‘[01m[Kros2_control_demo_example_7::std[m[K’ does not name a type
+[7.949s]   407 | void unloadLibrary(const std::[01;31m[Kstring[m[K & library_path, ClassLoader * loader);
+[7.949s]       |                               [01;31m[K^~~~~~[m[K
+[7.949s] In file included from [01m[K/opt/ros/humble/include/pluginlib/pluginlib/class_list_macros.hpp:40[m[K,
+[7.950s]                  from [01m[K/home/kenukadc/ros2_ws/src/example_7/hardware/r6bot_hardware.cpp:251[m[K:
+[7.950s] [01m[K/opt/ros/humble/include/class_loader/class_loader/class_loader.hpp:71:6:[m[K [01;31m[Kerror: [m[K‘[01m[Kstring[m[K’ in namespace ‘[01m[Kros2_control_demo_example_7::std[m[K’ does not name a type
+[7.950s]    71 | std::[01;31m[Kstring[m[K systemLibraryFormat(const std::string & library_name);
+[7.950s]       |      [01;31m[K^~~~~~[m[K
+[7.950s] [01m[K/opt/ros/humble/include/class_loader/class_loader/class_loader.hpp:83:28:[m[K [01;31m[Kerror: [m[K‘[01m[Kfunction[m[K’ in namespace ‘[01m[Kros2_control_demo_example_7::std[m[K’ does not name a template type
+[7.950s]    83 |   using DeleterType = std::[01;31m[Kfunction[m[K<void (Base *)>;
+[7.950s]       |                            [01;31m[K^~~~~~~~[m[K
+[7.950s] [01m[K/opt/ros/humble/include/class_loader/class_loader/class_loader.hpp:86:26:[m[K [01;31m[Kerror: [m[K‘[01m[Kunique_ptr[m[K’ in namespace ‘[01m[Kros2_control_demo_example_7::std[m[K’ does not name a template type
+[7.950s]    86 |   using UniquePtr = std::[01;31m[Kunique_ptr[m[K<Base, DeleterType<Base>>;
+[7.950s]       |                          [01;31m[K^~~~~~~~~~[m[K
+[7.950s] [01m[K/opt/ros/humble/include/class_loader/class_loader/class_loader.hpp:96:35:[m[K [01;31m[Kerror: [m[K‘[01m[Kstring[m[K’ in namespace ‘[01m[Kros2_control_demo_example_7::std[m[K’ does not name a type
+[7.950s]    96 |   explicit ClassLoader(const std::[01;31m[Kstring[m[K & library_path, bool ondemand_load_unload = false);
+[7.951s]       |                                   [01;31m[K^~~~~~[m[K
+[7.951s] [01m[K/opt/ros/humble/include/class_loader/class_loader/class_loader.hpp:110:8:[m[K [01;31m[Kerror: [m[K‘[01m[Kvector[m[K’ in namespace ‘[01m[Kros2_control_demo_example_7::std[m[K’ does not name a template type
+[7.951s]   110 |   std::[01;31m[Kvector[m[K<std::string> getAvailableClasses() const
+[7.951s]       |        [01;31m[K^~~~~~[m[K
+[7.951s] [01m[K/opt/ros/humble/include/class_loader/class_loader/class_loader.hpp:125:8:[m[K [01;31m[Kerror: [m[K‘[01m[Kshared_ptr[m[K’ in namespace ‘[01m[Kros2_control_demo_example_7::std[m[K’ does not name a template type
+[7.951s]   125 |   std::[01;31m[Kshared_ptr[m[K<Base> createInstance(const std::string & derived_class_name)
+[7.951s]       |        [01;31m[K^~~~~~~~~~[m[K
+[7.951s] [01m[K/opt/ros/humble/include/class_loader/class_loader/class_loader.hpp:147:3:[m[K [01;31m[Kerror: [m[K‘[01m[KUniquePtr[m[K’ does not name a type
+[7.951s]   147 |   [01;31m[KUniquePtr[m[K<Base> createUniqueInstance(const std::string & derived_class_name)
+[7.952s]       |   [01;31m[K^~~~~~~~~[m[K
+[7.952s] [01m[K/opt/ros/humble/include/class_loader/class_loader/class_loader.hpp:170:45:[m[K [01;31m[Kerror: [m[K‘[01m[Kstring[m[K’ in namespace ‘[01m[Kros2_control_demo_example_7::std[m[K’ does not name a type
+[7.952s]   170 |   Base * createUnmanagedInstance(const std::[01;31m[Kstring[m[K & derived_class_name)
+[7.952s]       |                                             [01;31m[K^~~~~~[m[K
+[7.952s] [01m[K/opt/ros/humble/include/class_loader/class_loader/class_loader.hpp:183:36:[m[K [01;31m[Kerror: [m[K‘[01m[Kstring[m[K’ in namespace ‘[01m[Kros2_control_demo_example_7::std[m[K’ does not name a type
+[7.952s]   183 |   bool isClassAvailable(const std::[01;31m[Kstring[m[K & class_name) const
+[7.952s]       |                                    [01;31m[K^~~~~~[m[K
+[7.952s] [01m[K/opt/ros/humble/include/class_loader/class_loader/class_loader.hpp:196:14:[m[K [01;31m[Kerror: [m[K‘[01m[Kstring[m[K’ in namespace ‘[01m[Kros2_control_demo_example_7::std[m[K’ does not name a type
+[7.952s]   196 |   const std::[01;31m[Kstring[m[K & getLibraryPath() const;
+[7.952s]       |              [01;31m[K^~~~~~[m[K
+[7.952s] [01m[K/opt/ros/humble/include/class_loader/class_loader/class_loader.hpp:303:39:[m[K [01;31m[Kerror: [m[K‘[01m[Kstring[m[K’ in namespace ‘[01m[Kros2_control_demo_example_7::std[m[K’ does not name a type
+[7.953s]   303 |   Base * createRawInstance(const std::[01;31m[Kstring[m[K & derived_class_name, bool managed)
+[7.953s]       |                                       [01;31m[K^~~~~~[m[K
+[7.953s] [01m[K/opt/ros/humble/include/class_loader/class_loader/class_loader.hpp:362:8:[m[K [01;31m[Kerror: [m[K‘[01m[Kstring[m[K’ in namespace ‘[01m[Kros2_control_demo_example_7::std[m[K’ does not name a type
+[7.953s]   362 |   std::[01;31m[Kstring[m[K library_path_;
+[7.953s]       |        [01;31m[K^~~~~~[m[K
+[7.953s] [01m[K/opt/ros/humble/include/class_loader/class_loader/class_loader.hpp:364:8:[m[K [01;31m[Kerror: [m[K‘[01m[Krecursive_mutex[m[K’ in namespace ‘[01m[Kros2_control_demo_example_7::std[m[K’ does not name a type
+[7.953s]   364 |   std::[01;31m[Krecursive_mutex[m[K load_ref_count_mutex_;
+[7.953s]       |        [01;31m[K^~~~~~~~~~~~~~~[m[K
+[7.953s] [01m[K/opt/ros/humble/include/class_loader/class_loader/class_loader.hpp:366:8:[m[K [01;31m[Kerror: [m[K‘[01m[Krecursive_mutex[m[K’ in namespace ‘[01m[Kros2_control_demo_example_7::std[m[K’ does not name a type
+[7.953s]   366 |   std::[01;31m[Krecursive_mutex[m[K plugin_ref_count_mutex_;
+[7.954s]       |        [01;31m[K^~~~~~~~~~~~~~~[m[K
+[7.954s] [01m[K/opt/ros/humble/include/class_loader/class_loader/class_loader.hpp:[m[K In member function ‘[01m[Kbool ros2_control_demo_example_7::class_loader::ClassLoader::isClassAvailable(const int&) const[m[K’:
+[7.954s] [01m[K/opt/ros/humble/include/class_loader/class_loader/class_loader.hpp:185:10:[m[K [01;31m[Kerror: [m[K‘[01m[Kvector[m[K’ is not a member of ‘[01m[Kros2_control_demo_example_7::std[m[K’
+[7.954s]   185 |     std::[01;31m[Kvector[m[K<std::string> available_classes = getAvailableClasses<Base>();
+[7.954s]       |          [01;31m[K^~~~~~[m[K
+[7.954s] [01m[K/opt/ros/humble/include/class_loader/class_loader/class_loader.hpp:185:10:[m[K [01;36m[Knote: [m[Ksuggested alternatives:
+[7.955s] In file included from [01m[K/usr/include/c++/11/vector:67[m[K,
+[7.955s]                  from [01m[K/home/kenukadc/ros2_ws/src/example_7/hardware/include/ros2_control_demo_example_7/r6bot_hardware.hpp:20[m[K,
+[7.955s]                  from [01m[K/home/kenukadc/ros2_ws/src/example_7/hardware/r6bot_hardware.cpp:15[m[K:
+[7.955s] [01m[K/usr/include/c++/11/bits/stl_vector.h:389:11:[m[K [01;36m[Knote: [m[K  ‘[01m[Kstd::vector[m[K’
+[7.955s]   389 |     class [01;36m[Kvector[m[K : protected _Vector_base<_Tp, _Alloc>
+[7.955s]       |           [01;36m[K^~~~~~[m[K
+[7.955s] In file included from [01m[K/home/kenukadc/ros2_ws/src/example_7/hardware/include/ros2_control_demo_example_7/r6bot_hardware.hpp:20[m[K,
+[7.955s]                  from [01m[K/home/kenukadc/ros2_ws/src/example_7/hardware/r6bot_hardware.cpp:15[m[K:
+[7.955s] [01m[K/usr/include/c++/11/vector:86:13:[m[K [01;36m[Knote: [m[K  ‘[01m[Kstd::pmr::vector[m[K’
+[7.955s]    86 |       using [01;36m[Kvector[m[K = std::vector<_Tp, polymorphic_allocator<_Tp>>;
+[7.955s]       |             [01;36m[K^~~~~~[m[K
+[7.956s] In file included from [01m[K/opt/ros/humble/include/pluginlib/pluginlib/class_list_macros.hpp:40[m[K,
+[7.956s]                  from [01m[K/home/kenukadc/ros2_ws/src/example_7/hardware/r6bot_hardware.cpp:251[m[K:
+[7.956s] [01m[K/opt/ros/humble/include/class_loader/class_loader/class_loader.hpp:185:22:[m[K [01;31m[Kerror: [m[K‘[01m[Kstring[m[K’ is not a member of ‘[01m[Kros2_control_demo_example_7::std[m[K’
+[7.956s]   185 |     std::vector<std::[01;31m[Kstring[m[K> available_classes = getAvailableClasses<Base>();
+[7.956s]       |                      [01;31m[K^~~~~~[m[K
+[7.956s] [01m[K/opt/ros/humble/include/class_loader/class_loader/class_loader.hpp:185:22:[m[K [01;36m[Knote: [m[Ksuggested alternatives:
+[7.956s] In file included from [01m[K/usr/include/c++/11/string:39[m[K,
+[7.956s]                  from [01m[K/home/kenukadc/ros2_ws/src/example_7/hardware/include/ros2_control_demo_example_7/r6bot_hardware.hpp:18[m[K,
+[7.956s]                  from [01m[K/home/kenukadc/ros2_ws/src/example_7/hardware/r6bot_hardware.cpp:15[m[K:
+[7.956s] [01m[K/usr/include/c++/11/bits/stringfwd.h:79:33:[m[K [01;36m[Knote: [m[K  ‘[01m[Kstd::string[m[K’
+[7.956s]    79 |   typedef basic_string<char>    [01;36m[Kstring[m[K;
+[7.956s]       |                                 [01;36m[K^~~~~~[m[K
+[7.956s] In file included from [01m[K/home/kenukadc/ros2_ws/src/example_7/hardware/include/ros2_control_demo_example_7/r6bot_hardware.hpp:18[m[K,
+[7.956s]                  from [01m[K/home/kenukadc/ros2_ws/src/example_7/hardware/r6bot_hardware.cpp:15[m[K:
+[7.956s] [01m[K/usr/include/c++/11/string:67:11:[m[K [01;36m[Knote: [m[K  ‘[01m[Kstd::pmr::string[m[K’
+[7.956s]    67 |     using [01;36m[Kstring[m[K    = basic_string<char>;
+[7.956s]       |           [01;36m[K^~~~~~[m[K
+[7.963s] In file included from [01m[K/opt/ros/humble/include/pluginlib/pluginlib/class_list_macros.hpp:40[m[K,
+[7.963s]                  from [01m[K/home/kenukadc/ros2_ws/src/example_7/hardware/r6bot_hardware.cpp:251[m[K:
+[7.963s] [01m[K/opt/ros/humble/include/class_loader/class_loader/class_loader.hpp:185:30:[m[K [01;31m[Kerror: [m[K‘[01m[Kavailable_classes[m[K’ was not declared in this scope
+[7.963s]   185 |     std::vector<std::string> [01;31m[Kavailable_classes[m[K = getAvailableClasses<Base>();
+[7.963s]       |                              [01;31m[K^~~~~~~~~~~~~~~~~[m[K
+[7.976s] [01m[K/opt/ros/humble/include/class_loader/class_loader/class_loader.hpp:185:50:[m[K [01;31m[Kerror: [m[K‘[01m[KgetAvailableClasses[m[K’ was not declared in this scope
+[7.976s]   185 |     std::vector<std::string> available_classes = [01;31m[KgetAvailableClasses[m[K<Base>();
+[7.976s]       |                                                  [01;31m[K^~~~~~~~~~~~~~~~~~~[m[K
+[7.976s] [01m[K/opt/ros/humble/include/class_loader/class_loader/class_loader.hpp:185:74:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[K>[m[K’ token
+[7.976s]   185 |     std::vector<std::string> available_classes = getAvailableClasses<Base[01;31m[K>[m[K();
+[7.976s]       |                                                                          [01;31m[K^[m[K
+[7.976s] [01m[K/opt/ros/humble/include/class_loader/class_loader/class_loader.hpp:185:76:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[K)[m[K’ token
+[7.977s]   185 |     std::vector<std::string> available_classes = getAvailableClasses<Base>([01;31m[K)[m[K;
+[7.977s]       |                                                                            [01;31m[K^[m[K
+[7.977s] [01m[K/opt/ros/humble/include/class_loader/class_loader/class_loader.hpp:186:17:[m[K [01;31m[Kerror: [m[K‘[01m[Kfind[m[K’ is not a member of ‘[01m[Kros2_control_demo_example_7::std[m[K’; did you mean ‘[01m[Kstd::find[m[K’?
+[7.978s]   186 |     return std::[01;31m[Kfind[m[K(
+[7.978s]       |                 [01;31m[K^~~~[m[K
+[7.978s] In file included from [01m[K/usr/include/c++/11/bits/locale_facets.h:48[m[K,
+[7.979s]                  from [01m[K/usr/include/c++/11/bits/basic_ios.h:37[m[K,
+[7.979s]                  from [01m[K/usr/include/c++/11/ios:44[m[K,
+[7.979s]                  from [01m[K/usr/include/c++/11/istream:38[m[K,
+[7.979s]                  from [01m[K/usr/include/c++/11/sstream:38[m[K,
+[7.980s]                  from [01m[K/opt/ros/humble/include/lifecycle_msgs/lifecycle_msgs/msg/detail/state__traits.hpp:10[m[K,
+[7.980s]                  from [01m[K/opt/ros/humble/include/lifecycle_msgs/lifecycle_msgs/msg/state.hpp:9[m[K,
+[7.980s]                  from [01m[K/opt/ros/humble/include/hardware_interface/hardware_interface/system_interface.hpp:26[m[K,
+[7.980s]                  from [01m[K/home/kenukadc/ros2_ws/src/example_7/hardware/include/ros2_control_demo_example_7/r6bot_hardware.hpp:24[m[K,
+[7.980s]                  from [01m[K/home/kenukadc/ros2_ws/src/example_7/hardware/r6bot_hardware.cpp:15[m[K:
+[7.980s] [01m[K/usr/include/c++/11/bits/streambuf_iterator.h:421:5:[m[K [01;36m[Knote: [m[K‘[01m[Kstd::find[m[K’ declared here
+[7.980s]   421 |     [01;36m[Kfind[m[K(istreambuf_iterator<_CharT> __first,
+[7.980s]       |     [01;36m[K^~~~[m[K
+[7.980s] In file included from [01m[K/opt/ros/humble/include/pluginlib/pluginlib/class_list_macros.hpp:40[m[K,
+[7.980s]                  from [01m[K/home/kenukadc/ros2_ws/src/example_7/hardware/r6bot_hardware.cpp:251[m[K:
+[7.980s] [01m[K/opt/ros/humble/include/class_loader/class_loader/class_loader.hpp:[m[K In member function ‘[01m[Kvoid ros2_control_demo_example_7::class_loader::ClassLoader::onPluginDeletion(Base*)[m[K’:
+[7.981s] [01m[K/opt/ros/humble/include/class_loader/class_loader/class_loader.hpp:270:10:[m[K [01;31m[Kerror: [m[K‘[01m[Klock_guard[m[K’ is not a member of ‘[01m[Kros2_control_demo_example_7::std[m[K’; did you mean ‘[01m[Kstd::lock_guard[m[K’?
+[7.981s]   270 |     std::[01;31m[Klock_guard[m[K<std::recursive_mutex> lock(plugin_ref_count_mutex_);
+[7.981s]       |          [01;31m[K^~~~~~~~~~[m[K
+[7.981s] In file included from [01m[K/usr/include/c++/11/mutex:43[m[K,
+[7.981s]                  from [01m[K/usr/include/c++/11/future:38[m[K,
+[7.981s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:18[m[K,
+[7.981s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+[7.981s]                  from [01m[K/home/kenukadc/ros2_ws/src/example_7/hardware/include/ros2_control_demo_example_7/r6bot_hardware.hpp:27[m[K,
+[7.981s]                  from [01m[K/home/kenukadc/ros2_ws/src/example_7/hardware/r6bot_hardware.cpp:15[m[K:
+[7.981s] [01m[K/usr/include/c++/11/bits/std_mutex.h:223:11:[m[K [01;36m[Knote: [m[K‘[01m[Kstd::lock_guard[m[K’ declared here
+[7.982s]   223 |     class [01;36m[Klock_guard[m[K
+[7.982s]       |           [01;36m[K^~~~~~~~~~[m[K
+[7.982s] In file included from [01m[K/opt/ros/humble/include/pluginlib/pluginlib/class_list_macros.hpp:40[m[K,
+[7.982s]                  from [01m[K/home/kenukadc/ros2_ws/src/example_7/hardware/r6bot_hardware.cpp:251[m[K:
+[7.982s] [01m[K/opt/ros/humble/include/class_loader/class_loader/class_loader.hpp:270:26:[m[K [01;31m[Kerror: [m[K‘[01m[Krecursive_mutex[m[K’ is not a member of ‘[01m[Kros2_control_demo_example_7::std[m[K’; did you mean ‘[01m[Kstd::recursive_mutex[m[K’?
+[7.982s]   270 |     std::lock_guard<std::[01;31m[Krecursive_mutex[m[K> lock(plugin_ref_count_mutex_);
+[7.982s]       |                          [01;31m[K^~~~~~~~~~~~~~~[m[K
+[7.982s] In file included from [01m[K/usr/include/c++/11/future:38[m[K,
+[7.982s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:18[m[K,
+[7.982s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+[7.982s]                  from [01m[K/home/kenukadc/ros2_ws/src/example_7/hardware/include/ros2_control_demo_example_7/r6bot_hardware.hpp:27[m[K,
+[7.982s]                  from [01m[K/home/kenukadc/ros2_ws/src/example_7/hardware/r6bot_hardware.cpp:15[m[K:
+[7.983s] [01m[K/usr/include/c++/11/mutex:94:9:[m[K [01;36m[Knote: [m[K‘[01m[Kstd::recursive_mutex[m[K’ declared here
+[7.983s]    94 |   class [01;36m[Krecursive_mutex[m[K : private __recursive_mutex_base
+[7.983s]       |         [01;36m[K^~~~~~~~~~~~~~~[m[K
+[7.996s] In file included from [01m[K/opt/ros/humble/include/pluginlib/pluginlib/class_list_macros.hpp:40[m[K,
+[7.996s]                  from [01m[K/home/kenukadc/ros2_ws/src/example_7/hardware/r6bot_hardware.cpp:251[m[K:
+[7.996s] [01m[K/opt/ros/humble/include/class_loader/class_loader/class_loader.hpp:270:48:[m[K [01;31m[Kerror: [m[K‘[01m[Kplugin_ref_count_mutex_[m[K’ was not declared in this scope; did you mean ‘[01m[Kplugin_ref_count_[m[K’?
+[7.996s]   270 |     std::lock_guard<std::recursive_mutex> lock([01;31m[Kplugin_ref_count_mutex_[m[K);
+[7.996s]       |                                                [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~[m[K
+[7.996s]       |                                                [32m[Kplugin_ref_count_[m[K
+[7.997s] [01m[K/opt/ros/humble/include/class_loader/class_loader/class_loader.hpp:270:43:[m[K [01;31m[Kerror: [m[Kthere are no arguments to ‘[01m[Klock[m[K’ that depend on a template parameter, so a declaration of ‘[01m[Klock[m[K’ must be available [[01;31m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-fpermissive-fpermissive]8;;[m[K]
+[7.997s]   270 |     std::lock_guard<std::recursive_mutex> [01;31m[Klock[m[K(plugin_ref_count_mutex_);
+[7.997s]       |                                           [01;31m[K^~~~[m[K
+[7.997s] In file included from [01m[K/opt/ros/humble/include/class_loader/class_loader/class_loader.hpp:50[m[K,
+[7.997s]                  from [01m[K/opt/ros/humble/include/pluginlib/pluginlib/class_list_macros.hpp:40[m[K,
+[7.997s]                  from [01m[K/home/kenukadc/ros2_ws/src/example_7/hardware/r6bot_hardware.cpp:251[m[K:
+[7.997s] [01m[K/opt/ros/humble/include/class_loader/class_loader/class_loader.hpp:278:9:[m[K [01;31m[Kerror: [m[Kthere are no arguments to ‘[01m[KgetLibraryPath[m[K’ that depend on a template parameter, so a declaration of ‘[01m[KgetLibraryPath[m[K’ must be available [[01;31m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-fpermissive-fpermissive]8;;[m[K]
+[7.997s]   278 |         [01;31m[KCONSOLE_BRIDGE_logWarn[m[K(
+[7.997s]       |         [01;31m[K^~~~~~~~~~~~~~~~~~~~~~[m[K
+[7.997s] In file included from [01m[K/opt/ros/humble/include/pluginlib/pluginlib/class_list_macros.hpp:40[m[K,
+[7.998s]                  from [01m[K/home/kenukadc/ros2_ws/src/example_7/hardware/r6bot_hardware.cpp:251[m[K:
+[7.998s] [01m[K/opt/ros/humble/include/class_loader/class_loader/class_loader.hpp:[m[K In member function ‘[01m[KBase* ros2_control_demo_example_7::class_loader::ClassLoader::createRawInstance(const int&, bool)[m[K’:
+[7.998s] [01m[K/opt/ros/humble/include/class_loader/class_loader/class_loader.hpp:331:12:[m[K [01;31m[Kerror: [m[K‘[01m[Klock_guard[m[K’ is not a member of ‘[01m[Kros2_control_demo_example_7::std[m[K’; did you mean ‘[01m[Kstd::lock_guard[m[K’?
+[7.998s]   331 |       std::[01;31m[Klock_guard[m[K<std::recursive_mutex> lock(plugin_ref_count_mutex_);
+[7.998s]       |            [01;31m[K^~~~~~~~~~[m[K
+[7.998s] In file included from [01m[K/usr/include/c++/11/mutex:43[m[K,
+[7.998s]                  from [01m[K/usr/include/c++/11/future:38[m[K,
+[7.998s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:18[m[K,
+[7.998s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+[7.998s]                  from [01m[K/home/kenukadc/ros2_ws/src/example_7/hardware/include/ros2_control_demo_example_7/r6bot_hardware.hpp:27[m[K,
+[7.999s]                  from [01m[K/home/kenukadc/ros2_ws/src/example_7/hardware/r6bot_hardware.cpp:15[m[K:
+[7.999s] [01m[K/usr/include/c++/11/bits/std_mutex.h:223:11:[m[K [01;36m[Knote: [m[K‘[01m[Kstd::lock_guard[m[K’ declared here
+[7.999s]   223 |     class [01;36m[Klock_guard[m[K
+[7.999s]       |           [01;36m[K^~~~~~~~~~[m[K
+[7.999s] In file included from [01m[K/opt/ros/humble/include/pluginlib/pluginlib/class_list_macros.hpp:40[m[K,
+[7.999s]                  from [01m[K/home/kenukadc/ros2_ws/src/example_7/hardware/r6bot_hardware.cpp:251[m[K:
+[7.999s] [01m[K/opt/ros/humble/include/class_loader/class_loader/class_loader.hpp:331:28:[m[K [01;31m[Kerror: [m[K‘[01m[Krecursive_mutex[m[K’ is not a member of ‘[01m[Kros2_control_demo_example_7::std[m[K’; did you mean ‘[01m[Kstd::recursive_mutex[m[K’?
+[7.999s]   331 |       std::lock_guard<std::[01;31m[Krecursive_mutex[m[K> lock(plugin_ref_count_mutex_);
+[7.999s]       |                            [01;31m[K^~~~~~~~~~~~~~~[m[K
+[7.999s] In file included from [01m[K/usr/include/c++/11/future:38[m[K,
+[7.999s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:18[m[K,
+[7.999s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+[7.999s]                  from [01m[K/home/kenukadc/ros2_ws/src/example_7/hardware/include/ros2_control_demo_example_7/r6bot_hardware.hpp:27[m[K,
+[7.999s]                  from [01m[K/home/kenukadc/ros2_ws/src/example_7/hardware/r6bot_hardware.cpp:15[m[K:
+[8.000s] [01m[K/usr/include/c++/11/mutex:94:9:[m[K [01;36m[Knote: [m[K‘[01m[Kstd::recursive_mutex[m[K’ declared here
+[8.000s]    94 |   class [01;36m[Krecursive_mutex[m[K : private __recursive_mutex_base
+[8.000s]       |         [01;36m[K^~~~~~~~~~~~~~~[m[K
+[8.009s] In file included from [01m[K/opt/ros/humble/include/pluginlib/pluginlib/class_list_macros.hpp:40[m[K,
+[8.009s]                  from [01m[K/home/kenukadc/ros2_ws/src/example_7/hardware/r6bot_hardware.cpp:251[m[K:
+[8.009s] [01m[K/opt/ros/humble/include/class_loader/class_loader/class_loader.hpp:331:50:[m[K [01;31m[Kerror: [m[K‘[01m[Kplugin_ref_count_mutex_[m[K’ was not declared in this scope; did you mean ‘[01m[Kplugin_ref_count_[m[K’?
+[8.009s]   331 |       std::lock_guard<std::recursive_mutex> lock([01;31m[Kplugin_ref_count_mutex_[m[K);
+[8.009s]       |                                                  [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~[m[K
+[8.009s]       |                                                  [32m[Kplugin_ref_count_[m[K
+[8.009s] [01m[K/opt/ros/humble/include/class_loader/class_loader/class_loader.hpp:331:45:[m[K [01;31m[Kerror: [m[Kthere are no arguments to ‘[01m[Klock[m[K’ that depend on a template parameter, so a declaration of ‘[01m[Klock[m[K’ must be available [[01;31m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-fpermissive-fpermissive]8;;[m[K]
+[8.009s]   331 |       std::lock_guard<std::recursive_mutex> [01;31m[Klock[m[K(plugin_ref_count_mutex_);
+[8.009s]       |                                             [01;31m[K^~~~[m[K
+[8.011s] In file included from [01m[K/opt/ros/humble/include/class_loader/class_loader/class_loader.hpp:56[m[K,
+[8.012s]                  from [01m[K/opt/ros/humble/include/pluginlib/pluginlib/class_list_macros.hpp:40[m[K,
+[8.012s]                  from [01m[K/home/kenukadc/ros2_ws/src/example_7/hardware/r6bot_hardware.cpp:251[m[K:
+[8.012s] [01m[K/home/kenukadc/ros2_ws/src/example_7/hardware/r6bot_hardware.cpp:[m[K In constructor ‘[01m[Kros2_control_demo_example_7::{anonymous}::ProxyExec0::ProxyExec0()[m[K’:
+[8.012s] [01m[K/home/kenukadc/ros2_ws/src/example_7/hardware/r6bot_hardware.cpp:253:1:[m[K [01;31m[Kerror: [m[K‘[01m[Kstring[m[K’ is not a member of ‘[01m[Kros2_control_demo_example_7::std[m[K’
+[8.012s]   253 | [01;31m[KPLUGINLIB_EXPORT_CLASS[m[K(
+[8.013s]       | [01;31m[K^~~~~~~~~~~~~~~~~~~~~~[m[K
+[8.013s] [01m[K/home/kenukadc/ros2_ws/src/example_7/hardware/r6bot_hardware.cpp:253:1:[m[K [01;36m[Knote: [m[Ksuggested alternatives:
+[8.013s] In file included from [01m[K/usr/include/c++/11/string:39[m[K,
+[8.013s]                  from [01m[K/home/kenukadc/ros2_ws/src/example_7/hardware/include/ros2_control_demo_example_7/r6bot_hardware.hpp:18[m[K,
+[8.013s]                  from [01m[K/home/kenukadc/ros2_ws/src/example_7/hardware/r6bot_hardware.cpp:15[m[K:
+[8.013s] [01m[K/usr/include/c++/11/bits/stringfwd.h:79:33:[m[K [01;36m[Knote: [m[K  ‘[01m[Kstd::string[m[K’
+[8.013s]    79 |   typedef basic_string<char>    [01;36m[Kstring[m[K;
+[8.013s]       |                                 [01;36m[K^~~~~~[m[K
+[8.013s] In file included from [01m[K/home/kenukadc/ros2_ws/src/example_7/hardware/include/ros2_control_demo_example_7/r6bot_hardware.hpp:18[m[K,
+[8.013s]                  from [01m[K/home/kenukadc/ros2_ws/src/example_7/hardware/r6bot_hardware.cpp:15[m[K:
+[8.014s] [01m[K/usr/include/c++/11/string:67:11:[m[K [01;36m[Knote: [m[K  ‘[01m[Kstd::pmr::string[m[K’
+[8.014s]    67 |     using [01;36m[Kstring[m[K    = basic_string<char>;
+[8.014s]       |           [01;36m[K^~~~~~[m[K
+[8.014s] In file included from [01m[K/opt/ros/humble/include/class_loader/class_loader/class_loader.hpp:56[m[K,
+[8.014s]                  from [01m[K/opt/ros/humble/include/pluginlib/pluginlib/class_list_macros.hpp:40[m[K,
+[8.014s]                  from [01m[K/home/kenukadc/ros2_ws/src/example_7/hardware/r6bot_hardware.cpp:251[m[K:
+[8.014s] [01m[K/home/kenukadc/ros2_ws/src/example_7/hardware/r6bot_hardware.cpp:253:1:[m[K [01;31m[Kerror: [m[Kinvalid conversion from ‘[01m[Kconst char*[m[K’ to ‘[01m[Kint[m[K’ [[01;31m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-fpermissive-fpermissive]8;;[m[K]
+[8.014s]   253 | [01;31m[KPLUGINLIB_EXPORT_CLASS[m[K(
+[8.014s]       | [01;31m[K^~~~~~~~~~~~~~~~~~~~~~[m[K
+[8.014s]       | [01;31m[K|[m[K
+[8.014s]       | [01;31m[Kconst char*[m[K
+[8.014s] In file included from [01m[K/opt/ros/humble/include/class_loader/class_loader/class_loader.hpp:55[m[K,
+[8.014s]                  from [01m[K/opt/ros/humble/include/pluginlib/pluginlib/class_list_macros.hpp:40[m[K,
+[8.014s]                  from [01m[K/home/kenukadc/ros2_ws/src/example_7/hardware/r6bot_hardware.cpp:251[m[K:
+[8.015s] [01m[K/opt/ros/humble/include/class_loader/class_loader/class_loader_core.hpp:210:41:[m[K [01;36m[Knote: [m[K  initializing argument 1 of ‘[01m[Kvoid ros2_control_demo_example_7::class_loader::impl::registerPlugin(const int&, const int&) [with Derived = ros2_control_demo_example_7::RobotSystem; Base = hardware_interface::SystemInterface][m[K’
+[8.015s]   210 | void registerPlugin([01;36m[Kconst std::string & class_name[m[K, const std::string & base_class_name)
+[8.015s]       |                     [01;36m[K~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~[m[K
+[8.015s] In file included from [01m[K/opt/ros/humble/include/class_loader/class_loader/class_loader.hpp:56[m[K,
+[8.015s]                  from [01m[K/opt/ros/humble/include/pluginlib/pluginlib/class_list_macros.hpp:40[m[K,
+[8.015s]                  from [01m[K/home/kenukadc/ros2_ws/src/example_7/hardware/r6bot_hardware.cpp:251[m[K:
+[8.015s] [01m[K/home/kenukadc/ros2_ws/src/example_7/hardware/r6bot_hardware.cpp:253:1:[m[K [01;31m[Kerror: [m[Kinvalid conversion from ‘[01m[Kconst char*[m[K’ to ‘[01m[Kint[m[K’ [[01;31m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-fpermissive-fpermissive]8;;[m[K]
+[8.015s]   253 | [01;31m[KPLUGINLIB_EXPORT_CLASS[m[K(
+[8.015s]       | [01;31m[K^~~~~~~~~~~~~~~~~~~~~~[m[K
+[8.015s]       | [01;31m[K|[m[K
+[8.015s]       | [01;31m[Kconst char*[m[K
+[8.015s] In file included from [01m[K/opt/ros/humble/include/class_loader/class_loader/class_loader.hpp:55[m[K,
+[8.016s]                  from [01m[K/opt/ros/humble/include/pluginlib/pluginlib/class_list_macros.hpp:40[m[K,
+[8.016s]                  from [01m[K/home/kenukadc/ros2_ws/src/example_7/hardware/r6bot_hardware.cpp:251[m[K:
+[8.016s] [01m[K/opt/ros/humble/include/class_loader/class_loader/class_loader_core.hpp:210:73:[m[K [01;36m[Knote: [m[K  initializing argument 2 of ‘[01m[Kvoid ros2_control_demo_example_7::class_loader::impl::registerPlugin(const int&, const int&) [with Derived = ros2_control_demo_example_7::RobotSystem; Base = hardware_interface::SystemInterface][m[K’
+[8.016s]   210 | void registerPlugin(const std::string & class_name, [01;36m[Kconst std::string & base_class_name[m[K)
+[8.016s]       |                                                     [01;36m[K~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~[m[K
+[8.016s] In file included from [01m[K/opt/ros/humble/include/class_loader/class_loader/class_loader.hpp:56[m[K,
+[8.016s]                  from [01m[K/opt/ros/humble/include/pluginlib/pluginlib/class_list_macros.hpp:40[m[K,
+[8.016s]                  from [01m[K/home/kenukadc/ros2_ws/src/example_7/hardware/r6bot_hardware.cpp:251[m[K:
+[8.016s] [01m[K/home/kenukadc/ros2_ws/src/example_7/hardware/r6bot_hardware.cpp:[m[K At global scope:
+[8.016s] [01m[K/home/kenukadc/ros2_ws/src/example_7/hardware/r6bot_hardware.cpp:253:1:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K}[m[K’ at end of input
+[8.016s]   253 | [01;31m[KPLUGINLIB_EXPORT_CLASS[m[K(
+[8.016s]       | [01;31m[K^~~~~~~~~~~~~~~~~~~~~~[m[K
+[8.016s] [01m[K/home/kenukadc/ros2_ws/src/example_7/hardware/r6bot_hardware.cpp:21:1:[m[K [01;36m[Knote: [m[Kto match this ‘[01m[K{[m[K’
+[8.017s]    21 | [01;36m[K{[m[K
+[8.017s]       | [01;36m[K^[m[K
+[8.199s] In file included from [01m[K/opt/ros/humble/include/class_loader/class_loader/class_loader.hpp:50[m[K,
+[8.199s]                  from [01m[K/opt/ros/humble/include/pluginlib/pluginlib/class_list_macros.hpp:40[m[K,
+[8.200s]                  from [01m[K/home/kenukadc/ros2_ws/src/example_7/hardware/r6bot_hardware.cpp:251[m[K:
+[8.200s] /opt/ros/humble/include/class_loader/class_loader/class_loader_core.hpp: In instantiation of ‘[01m[Kvoid ros2_control_demo_example_7::class_loader::impl::registerPlugin(const int&, const int&) [with Derived = ros2_control_demo_example_7::RobotSystem; Base = hardware_interface::SystemInterface][m[K’:
+[8.200s] [01m[K/home/kenukadc/ros2_ws/src/example_7/hardware/r6bot_hardware.cpp:253:1:[m[K   required from here
+[8.200s] [01m[K/opt/ros/humble/include/class_loader/class_loader/class_loader_core.hpp:215:3:[m[K [01;31m[Kerror: [m[K‘[01m[KgetCurrentlyLoadingLibraryName[m[K’ was not declared in this scope
+[8.200s]   215 |   [01;31m[KCONSOLE_BRIDGE_logDebug[m[K(
+[8.200s]       |   [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~[m[K
+[8.210s] In file included from [01m[K/opt/ros/humble/include/class_loader/class_loader/class_loader.hpp:55[m[K,
+[8.210s]                  from [01m[K/opt/ros/humble/include/pluginlib/pluginlib/class_list_macros.hpp:40[m[K,
+[8.210s]                  from [01m[K/home/kenukadc/ros2_ws/src/example_7/hardware/r6bot_hardware.cpp:251[m[K:
+[8.210s] [01m[K/opt/ros/humble/include/class_loader/class_loader/class_loader_core.hpp:250:36:[m[K [01;31m[Kerror: [m[K‘[01m[KgetPluginBaseToFactoryMapMapMutex[m[K’ was not declared in this scope
+[8.211s]   250 |   [01;31m[KgetPluginBaseToFactoryMapMapMutex()[m[K.lock();
+[8.211s]       |   [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~[m[K
+[10.436s] gmake[2]: *** [CMakeFiles/ros2_control_demo_example_7.dir/build.make:76: CMakeFiles/ros2_control_demo_example_7.dir/hardware/r6bot_hardware.cpp.o] Error 1
+[10.436s] gmake[1]: *** [CMakeFiles/Makefile2:165: CMakeFiles/ros2_control_demo_example_7.dir/all] Error 2
+[10.437s] gmake: *** [Makefile:146: all] Error 2
+[10.441s] Invoked command in '/home/kenukadc/ros2_ws/build/ros2_control_demo_example_7' returned '2': CMAKE_PREFIX_PATH=/home/kenukadc/ros2_ws/install/ros2_control_demo_description:/home/kenukadc/ros2_ws/install/micro_ros_agent:/home/kenukadc/ros2_ws/install/micro_ros_msgs:/home/kenukadc/ros2_ws/install/micro_ros_setup:/home/kenukadc/ros2_ws/install/ros2_control_demos:/home/kenukadc/ros2_ws/install/ros2_control_demo_example_7:/opt/ros/humble /usr/bin/cmake --build /home/kenukadc/ros2_ws/build/ros2_control_demo_example_7 -- -j8 -l8

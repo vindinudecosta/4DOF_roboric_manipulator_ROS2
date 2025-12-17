@@ -1,0 +1,4 @@
+[01m[K/home/kenukadc/ros2_ws/src/example_7/reference_generator/send_trajectory.cpp:[m[K In function ‘[01m[Kint main(int, char**)[m[K’:
+[01m[K/home/kenukadc/ros2_ws/src/example_7/reference_generator/send_trajectory.cpp:153:16:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Ktotal_duration[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+  153 |   const double [01;35m[Ktotal_duration[m[K = 20.0;  // Slow cycle for MG90S safety (2 full infinity waves)
+      |                [01;35m[K^~~~~~~~~~~~~~[m[K

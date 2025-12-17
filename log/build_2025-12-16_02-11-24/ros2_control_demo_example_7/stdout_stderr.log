@@ -1,0 +1,11 @@
+[35m[1mConsolidate compiler generated dependencies of target send_trajectory[0m
+[ 20%] [32mBuilding CXX object CMakeFiles/send_trajectory.dir/reference_generator/send_trajectory.cpp.o[0m
+[ 80%] Built target ros2_control_demo_example_7
+[01m[K/home/kenukadc/ros2_ws/src/example_7/reference_generator/send_trajectory.cpp:[m[K In function ‘[01m[Kint main(int, char**)[m[K’:
+[01m[K/home/kenukadc/ros2_ws/src/example_7/reference_generator/send_trajectory.cpp:367:23:[m[K [01;31m[Kerror: [m[K‘[01m[Kclass KDL::Vector[m[K’ has no member named ‘[01m[KsetZero[m[K’; did you mean ‘[01m[KZero[m[K’?
+  367 |     cart_velocity.rot.[01;31m[KsetZero[m[K();  // No rotation
+      |                       [01;31m[K^~~~~~~[m[K
+      |                       [32m[KZero[m[K
+gmake[2]: *** [CMakeFiles/send_trajectory.dir/build.make:76: CMakeFiles/send_trajectory.dir/reference_generator/send_trajectory.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:139: CMakeFiles/send_trajectory.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

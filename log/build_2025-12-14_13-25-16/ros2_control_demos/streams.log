@@ -1,0 +1,21 @@
+[1.450s] Invoking command in '/home/kenukadc/ros2_ws/build/ros2_control_demos': CMAKE_PREFIX_PATH=/home/kenukadc/ros2_ws/install/ros2_control_demo_example_7:/home/kenukadc/ros2_ws/install/ros2_control_demo_description:/home/kenukadc/ros2_ws/install/ros2_control_demos:/home/kenukadc/ros2_ws/install/micro_ros_setup:/home/kenukadc/ros2_ws/install/micro_ros_agent:/home/kenukadc/ros2_ws/install/micro_ros_msgs:/opt/ros/humble /usr/bin/cmake --build /home/kenukadc/ros2_ws/build/ros2_control_demos -- -j8 -l8
+[1.747s] Invoked command in '/home/kenukadc/ros2_ws/build/ros2_control_demos' returned '0': CMAKE_PREFIX_PATH=/home/kenukadc/ros2_ws/install/ros2_control_demo_example_7:/home/kenukadc/ros2_ws/install/ros2_control_demo_description:/home/kenukadc/ros2_ws/install/ros2_control_demos:/home/kenukadc/ros2_ws/install/micro_ros_setup:/home/kenukadc/ros2_ws/install/micro_ros_agent:/home/kenukadc/ros2_ws/install/micro_ros_msgs:/opt/ros/humble /usr/bin/cmake --build /home/kenukadc/ros2_ws/build/ros2_control_demos -- -j8 -l8
+[1.758s] Invoking command in '/home/kenukadc/ros2_ws/build/ros2_control_demos': CMAKE_PREFIX_PATH=/home/kenukadc/ros2_ws/install/ros2_control_demo_example_7:/home/kenukadc/ros2_ws/install/ros2_control_demo_description:/home/kenukadc/ros2_ws/install/ros2_control_demos:/home/kenukadc/ros2_ws/install/micro_ros_setup:/home/kenukadc/ros2_ws/install/micro_ros_agent:/home/kenukadc/ros2_ws/install/micro_ros_msgs:/opt/ros/humble /usr/bin/cmake --install /home/kenukadc/ros2_ws/build/ros2_control_demos
+[1.819s] -- Install configuration: ""
+[1.829s] -- Execute custom install script
+[1.833s] -- Up-to-date symlink: /home/kenukadc/ros2_ws/install/ros2_control_demos/share/ament_index/resource_index/package_run_dependencies/ros2_control_demos
+[1.836s] -- Up-to-date symlink: /home/kenukadc/ros2_ws/install/ros2_control_demos/share/ament_index/resource_index/parent_prefix_path/ros2_control_demos
+[1.840s] -- Up-to-date symlink: /home/kenukadc/ros2_ws/install/ros2_control_demos/share/ros2_control_demos/environment/ament_prefix_path.sh
+[1.842s] -- Up-to-date symlink: /home/kenukadc/ros2_ws/install/ros2_control_demos/share/ros2_control_demos/environment/ament_prefix_path.dsv
+[1.844s] -- Up-to-date symlink: /home/kenukadc/ros2_ws/install/ros2_control_demos/share/ros2_control_demos/environment/path.sh
+[1.845s] -- Up-to-date symlink: /home/kenukadc/ros2_ws/install/ros2_control_demos/share/ros2_control_demos/environment/path.dsv
+[1.855s] -- Up-to-date symlink: /home/kenukadc/ros2_ws/install/ros2_control_demos/share/ros2_control_demos/local_setup.bash
+[1.857s] -- Up-to-date symlink: /home/kenukadc/ros2_ws/install/ros2_control_demos/share/ros2_control_demos/local_setup.sh
+[1.859s] -- Up-to-date symlink: /home/kenukadc/ros2_ws/install/ros2_control_demos/share/ros2_control_demos/local_setup.zsh
+[1.862s] -- Up-to-date symlink: /home/kenukadc/ros2_ws/install/ros2_control_demos/share/ros2_control_demos/local_setup.dsv
+[1.863s] -- Symlinking: /home/kenukadc/ros2_ws/install/ros2_control_demos/share/ros2_control_demos/package.dsv
+[1.951s] -- Up-to-date symlink: /home/kenukadc/ros2_ws/install/ros2_control_demos/share/ament_index/resource_index/packages/ros2_control_demos
+[1.953s] -- Up-to-date symlink: /home/kenukadc/ros2_ws/install/ros2_control_demos/share/ros2_control_demos/cmake/ros2_control_demosConfig.cmake
+[1.959s] -- Up-to-date symlink: /home/kenukadc/ros2_ws/install/ros2_control_demos/share/ros2_control_demos/cmake/ros2_control_demosConfig-version.cmake
+[1.961s] -- Up-to-date symlink: /home/kenukadc/ros2_ws/install/ros2_control_demos/share/ros2_control_demos/package.xml
+[1.977s] Invoked command in '/home/kenukadc/ros2_ws/build/ros2_control_demos' returned '0': CMAKE_PREFIX_PATH=/home/kenukadc/ros2_ws/install/ros2_control_demo_example_7:/home/kenukadc/ros2_ws/install/ros2_control_demo_description:/home/kenukadc/ros2_ws/install/ros2_control_demos:/home/kenukadc/ros2_ws/install/micro_ros_setup:/home/kenukadc/ros2_ws/install/micro_ros_agent:/home/kenukadc/ros2_ws/install/micro_ros_msgs:/opt/ros/humble /usr/bin/cmake --install /home/kenukadc/ros2_ws/build/ros2_control_demos

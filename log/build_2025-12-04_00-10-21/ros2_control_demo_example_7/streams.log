@@ -1,0 +1,15 @@
+[0.092s] Invoking command in '/home/kenukadc/ros2_ws/build/ros2_control_demo_example_7': CMAKE_PREFIX_PATH=/home/kenukadc/ros2_ws/install/ros2_control_demo_description:/home/kenukadc/ros2_ws/install/ros2_control_demos:/home/kenukadc/ros2_ws/install/ros2_control_demo_example_7:/opt/ros/humble /usr/bin/cmake --build /home/kenukadc/ros2_ws/build/ros2_control_demo_example_7 -- -j8 -l8
+[0.184s] [35m[1mConsolidate compiler generated dependencies of target send_trajectory[0m
+[0.203s] [ 60%] Built target ros2_control_demo_example_7
+[0.214s] [ 80%] [32mBuilding CXX object CMakeFiles/send_trajectory.dir/reference_generator/send_trajectory.cpp.o[0m
+[5.249s] [01m[K/home/kenukadc/ros2_ws/src/example_7/reference_generator/send_trajectory.cpp:[m[K In function ‘[01m[Kint main(int, char**)[m[K’:
+[5.249s] [01m[K/home/kenukadc/ros2_ws/src/example_7/reference_generator/send_trajectory.cpp:87:15:[m[K [01;31m[Kerror: [m[Kinvalid use of member function ‘[01m[Kvoid KDL::Vector::z(double)[m[K’ (did you forget the ‘[01m[K()[m[K’ ?)
+[5.249s]    87 |     [01;31m[Ktwist.vel.z[m[K = 0.0;
+[5.249s]       |     [01;31m[K~~~~~~~~~~^[m[K
+[5.249s] [01m[K/home/kenukadc/ros2_ws/src/example_7/reference_generator/send_trajectory.cpp:88:43:[m[K [01;31m[Kerror: [m[Kinvalid use of member function ‘[01m[Kvoid KDL::Vector::z(double)[m[K’ (did you forget the ‘[01m[K()[m[K’ ?)
+[5.249s]    88 |     twist.rot.x = twist.rot.y = [01;31m[Ktwist.rot.z[m[K = 0.0;
+[5.250s]       |                                 [01;31m[K~~~~~~~~~~^[m[K
+[7.061s] gmake[2]: *** [CMakeFiles/send_trajectory.dir/build.make:76: CMakeFiles/send_trajectory.dir/reference_generator/send_trajectory.cpp.o] Error 1
+[7.061s] gmake[1]: *** [CMakeFiles/Makefile2:139: CMakeFiles/send_trajectory.dir/all] Error 2
+[7.062s] gmake: *** [Makefile:146: all] Error 2
+[7.066s] Invoked command in '/home/kenukadc/ros2_ws/build/ros2_control_demo_example_7' returned '2': CMAKE_PREFIX_PATH=/home/kenukadc/ros2_ws/install/ros2_control_demo_description:/home/kenukadc/ros2_ws/install/ros2_control_demos:/home/kenukadc/ros2_ws/install/ros2_control_demo_example_7:/opt/ros/humble /usr/bin/cmake --build /home/kenukadc/ros2_ws/build/ros2_control_demo_example_7 -- -j8 -l8

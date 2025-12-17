@@ -1,0 +1,5 @@
+[0.050s] Invoking command in '/home/kenukadc/ros2_ws/build/micro_ros_setup': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/kenukadc/ros2_ws/build/micro_ros_setup -- -j8 -l8
+[0.083s] [0mCMake Error: The source directory "/home/kenukadc/ros2_ws/src/micro_ros_setup" does not exist.
+[0.084s] Specify --help for usage, or press the help button on the CMake GUI.[0m
+[0.084s] gmake: *** [Makefile:226: cmake_check_build_system] Error 1
+[0.089s] Invoked command in '/home/kenukadc/ros2_ws/build/micro_ros_setup' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/kenukadc/ros2_ws/build/micro_ros_setup -- -j8 -l8
